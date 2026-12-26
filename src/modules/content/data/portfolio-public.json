@@ -468,12 +468,8 @@
           "description": "Browse by technology, topic, or project name."
         },
         "publications": {
-          "eyebrow": "Research",
+          "eyebrow": "Publications",
           "title": "Published work, presentations, and evolving research interests."
-        },
-        "experience": {
-          "eyebrow": "Experience",
-          "title": "A journey through engineering study, research, and backend work."
         },
         "skills": {
           "eyebrow": "Skills",
@@ -656,6 +652,7 @@
   ],
   "publications": [
     {
+      "category": "Published work",
       "title": "Social Media Use and Well-being Among Students",
       "venue": "Peer-reviewed Academic Publication",
       "year": "2025",
@@ -668,6 +665,7 @@
       ]
     },
     {
+      "category": "Presentations",
       "title": "Presenting Digital Well-being Research at an International Conference",
       "venue": "International Conference Presentation",
       "year": "2025",
@@ -680,6 +678,7 @@
       ]
     },
     {
+      "category": "Evolving research interests",
       "title": "Prompt Search Analysis for AI-assisted Workflows",
       "venue": "Ongoing Independent Research",
       "year": "2026",

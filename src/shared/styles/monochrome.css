@@ -150,15 +150,11 @@ select:focus-visible {
   gap: 0.55rem;
 }
 
-.nav-cta, .btn--solid, button[type="submit"], .achievements-filter--active {
+.btn--solid, button[type="submit"], .achievements-filter--active {
   border: 1px solid var(--text) !important;
   border-radius: 6px;
   background-color: var(--text) !important;
   color: var(--bg) !important;
-}
-
-.nav-cta {
-  padding: 0.65rem 0.85rem;
 }
 
 .nav-theme {
@@ -200,7 +196,7 @@ select:focus-visible {
   padding: 1rem;
 }
 
-.section-heading, .section-heading--experience-page {
+.section-heading {
   max-width: 100%;
   margin-bottom: 1rem;
 }
@@ -272,7 +268,7 @@ select:focus-visible {
   color: var(--text) !important;
 }
 
-.landing-hero__secondary:hover, .nav-cta:hover, .nav-theme:hover {
+.landing-hero__secondary:hover, .nav-theme:hover {
   transform: none;
   opacity: 0.78;
 }
@@ -521,19 +517,13 @@ select:focus-visible {
   padding: 1rem 1.2rem;
 }
 
-.journey-timeline::before,
-.experience-journey::before {
+.journey-timeline::before {
   display: none;
 }
 
 .journey-step {
   grid-template-columns: 80px minmax(0, 1fr);
   gap: 0.75rem;
-}
-
-.experience-journey__step {
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.35fr);
-  gap: 0.9rem;
 }
 
 .achievement-card {
@@ -819,10 +809,6 @@ textarea::placeholder {
   margin: 0;
 }
 
-.section-heading--experience-page {
-  gap: var(--space-3);
-}
-
 .grid, .achievements-stats, .about-journey-panel__grid, .about-lessons-grid, .about-capabilities-grid, .about-next-grid {
   gap: var(--space-3);
 }
@@ -976,19 +962,15 @@ textarea::placeholder {
   padding: var(--space-5) var(--space-6);
 }
 
-.journey-timeline,
-.experience-journey,
-.timeline {
+.journey-timeline {
   gap: var(--space-5);
 }
 
-.journey-step,
-.experience-journey__step {
+.journey-step {
   gap: var(--space-3);
 }
 
-.journey-step__content,
-.experience-journey__card {
+.journey-step__content {
   padding: var(--space-5);
 }
 
@@ -997,15 +979,6 @@ textarea::placeholder {
 }
 
 .journey-step__content h3 {
-  margin-bottom: var(--space-2);
-}
-
-.experience-journey__highlights {
-  gap: var(--space-2);
-  margin: var(--space-3) 0 var(--space-4);
-}
-
-.experience-journey__company {
   margin-bottom: var(--space-2);
 }
 
@@ -1085,19 +1058,15 @@ textarea::placeholder {
     gap: var(--space-2);
   }
 
-  .journey-timeline,
-  .experience-journey,
-  .timeline {
+  .journey-timeline {
     gap: var(--space-4);
   }
 
-  .journey-step,
-  .experience-journey__step {
+  .journey-step {
     gap: var(--space-2);
   }
 
-  .journey-step__content,
-  .experience-journey__card {
+  .journey-step__content {
     padding: var(--space-3);
   }
 

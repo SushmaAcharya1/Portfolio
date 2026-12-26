@@ -1,6 +1,5 @@
 export const navigationLinks = [
-  { label: "Experience", to: "/experience" },
-  { label: "Projects", to: "/projects" },
+  { label: "Publications", to: "/publications" },
   { label: "Blog", to: "/blog" },
   { label: "Achievements", to: "/achievements" },
 ];

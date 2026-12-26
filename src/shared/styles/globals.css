@@ -188,19 +188,6 @@ select {
   gap: 0.8rem;
 }
 
-.nav-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-radius: 14px;
-  background: linear-gradient(135deg, #2f6fff, #4d88ff);
-  color: #fff;
-  font-size: 0.96rem;
-  font-weight: 700;
-  padding: 0.72rem 1.05rem;
-  box-shadow: 0 18px 34px rgba(58, 108, 210, 0.22);
-}
-
 .nav-theme {
   display: inline-flex;
   align-items: center;
@@ -341,7 +328,7 @@ select {
   padding: 1rem 1.45rem;
 }
 
-.landing-hero__secondary:hover, .nav-cta:hover, .nav-theme:hover {
+.landing-hero__secondary:hover, .nav-theme:hover {
   transform: translateY(-2px);
 }
 
@@ -962,30 +949,6 @@ select {
   margin-bottom: 1.75rem;
 }
 
-.section-heading--experience-page {
-  max-width: none;
-  display: flex;
-  align-items: baseline;
-  gap: 0.8rem;
-  flex-wrap: nowrap;
-}
-
-.section-heading--experience-page .eyebrow {
-  margin: 0;
-  flex: 0 0 auto;
-}a
-
-.section-heading--experience-page .section-heading__inline-copy {
-  margin: 0;
-  color: #000;
-  font-family: var(--font-body);
-  font-size: calc(0.8rem + 15px);
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  line-height: 1.4;
-  white-space: nowrap;
-}
-
 .section-heading h2 {
   font-size: clamp(2.2rem, 5vw, 3.4rem);
 }
@@ -1001,18 +964,6 @@ select {
 
 .grid--three {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-}
-
-@media (max-width: 900px) {
-  .section-heading--experience-page {
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 0.25rem 0.75rem;
-  }
-
-  .section-heading__inline-copy {
-    white-space: normal;
-  }
 }
 
 .note,
@@ -1170,111 +1121,6 @@ select:focus {
 .form-card label {
   display: grid;
   gap: 0.45rem;
-}
-
-.timeline {
-  display: grid;
-  gap: 1rem;
-}
-
-.experience-journey {
-  position: relative;
-  display: grid;
-  gap: 1.35rem;
-}
-
-.experience-journey::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 3px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 38%, white), rgba(78, 168, 217, 0.08));
-  transform: translateX(-50%);
-}
-
-.experience-journey__step {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) 110px minmax(0, 1.35fr);
-  gap: 1.25rem;
-  align-items: center;
-}
-
-.experience-journey__label,
-.experience-journey__card {
-  position: relative;
-  z-index: 1;
-}
-
-.experience-journey__label {
-  text-align: right;
-  padding-right: 0.5rem;
-}
-
-.experience-journey__count {
-  display: inline-block;
-  margin-bottom: 0.45rem;
-  color: var(--journey-accent);
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
-.experience-journey__label h3 {
-  margin: 0;
-  font-family: var(--font-body);
-  font-size: clamp(1.7rem, 3vw, 2.4rem);
-  font-weight: 400;
-  line-height: 0.96;
-}
-
-.experience-journey__period {
-  margin: 0.5rem 0 0;
-  color: var(--text-soft);
-  font-size: 0.92rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
-
-.experience-journey__card {
-  border: 1px solid color-mix(in srgb, var(--journey-accent) 20%, var(--line));
-  border-radius: 26px;
-  background:
-    radial-gradient(circle at top right, color-mix(in srgb, var(--journey-glow) 72%, transparent), transparent 38%),
-    linear-gradient(180deg, color-mix(in srgb, var(--surface) 96%, white), var(--surface));
-  padding: 1.35rem;
-  box-shadow: var(--shadow-soft);
-}
-
-.experience-journey__company {
-  margin: 0 0 0.65rem;
-  color: var(--journey-accent);
-  font-size: 0.82rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.experience-journey__summary {
-  margin: 0;
-  color: var(--text);
-  font-size: 1rem;
-  line-height: 1.75;
-}
-
-.experience-journey__highlights {
-  display: grid;
-  gap: 0.7rem;
-  margin: 1rem 0 1.15rem;
-  padding-left: 1.2rem;
-}
-
-.experience-journey__highlights li {
-  color: var(--text-soft);
-  line-height: 1.6;
 }
 
 .skills-preview .grid--three {
@@ -1483,28 +1329,6 @@ select:focus {
     flex-direction: column;
     align-items: flex-start;
   }
-
-  .experience-journey::before {
-    left: 35px;
-    transform: none;
-  }
-
-  .experience-journey__step {
-    grid-template-columns: 70px minmax(0, 1fr);
-    align-items: start;
-  }
-
-  .experience-journey__label {
-    grid-column: 2;
-    text-align: left;
-    padding-right: 0;
-    padding-left: 0.35rem;
-  }
-
-  .experience-journey__card {
-    grid-column: 2;
-    margin-left: 0.35rem;
-  }
 }
 
 @media (max-width: 640px) {
@@ -1556,13 +1380,8 @@ select:focus {
     border-top: 0;
   }
 
-  .brand__meta,
-  .nav-cta span {
+  .brand__meta {
     display: none;
-  }
-
-  .nav-cta {
-    padding-inline: 0.95rem;
   }
 
   .nav {

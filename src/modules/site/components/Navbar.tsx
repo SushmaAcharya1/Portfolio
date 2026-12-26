@@ -70,9 +70,6 @@ export function Navbar() {
         </nav>
 
         <div className="site-header__actions">
-          <Link className="nav-cta" to="/contact">
-            <span>Connect</span>
-          </Link>
           <button
             aria-label={theme === "night" ? "Switch to light theme" : "Switch to dark theme"}
             className="nav-theme"

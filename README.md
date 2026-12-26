@@ -11,7 +11,7 @@ npm run dev
 
 ## Architecture
 
-The project is a modular monolith. Business areas live under `src/modules/` (`profile`, `projects`, `publications`, `experience`, `skills`, `blog`, `journey`, `achievements`, `home`, `site`, and `content`). Each application module exposes its supported API, types, and pages from `index.ts`; other modules import through that public entry point. Cross-cutting UI, theme, hooks, and generic utilities live under `src/shared/` and are exported by `shared/index.ts`. The content editor is in `src/modules/admin/` and is copied to `/admin/` in the static build.
+The project is a modular monolith. Business areas live under `src/modules/` (`profile`, `projects`, `publications`, `experience`, `skills`, `blog`, `journey`, `achievements`, `home`, `site`, and `content`). Modules expose their public interface from `index.ts`; other modules import through that entry point. Experience records remain available to the home-page highlights, but there is no standalone Experience page. Cross-cutting UI, theme, hooks, and generic utilities live under `src/shared/` and are exported by `shared/index.ts`. The content editor is in `src/modules/admin/` and is copied to `/admin/` in the static build.
 
 The app entry and provider wiring stay in `src/App.tsx`; route registration lives in the `site` module. The Vite app, build scripts, and GitHub Pages workflow run from the project root. The Pages build targets `/prot/`, and the admin editor saves to `Sushmaac777/prot` on `main`. There is no runtime backend; the admin editor saves content directly to GitHub’s API.
 

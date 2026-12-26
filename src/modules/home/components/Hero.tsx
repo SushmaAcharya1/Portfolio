@@ -95,11 +95,11 @@ export function Hero({ profile }: { profile: Profile }) {
           </div>
 
           <div className="landing-hero__story-actions">
+            <Link className="landing-hero__secondary" to="/projects">
+              Projects <span aria-hidden="true">→</span>
+            </Link>
             <Link className="landing-hero__secondary" to="/journey">
               Explore My Journey <span aria-hidden="true">→</span>
-            </Link>
-            <Link className="landing-hero__secondary" to="/research">
-              Research <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>
