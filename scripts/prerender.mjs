@@ -64,7 +64,7 @@ try {
     await writeRoute(route);
   }
   await writeRoute("/missing-page", "/404.html");
-  await cp(path.resolve(root, "../admin"), path.join(output, "admin"), { recursive: true, force: true });
+  await cp(path.resolve(root, "src/modules/admin"), path.join(output, "admin"), { recursive: true, force: true });
 
   const assets = path.join(output, "assets");
   for (const file of await readdir(assets)) {
