@@ -6,7 +6,7 @@ export function AboutLessons() {
 
   return (
     <section className="about-subsection">
-      <div className="about-page-heading about-page-heading--center about-page-heading--compact about-page-heading--lessons">
+      <div className="about-page-heading about-page-heading--center about-page-heading--compact">
         <h2>{about.lessonTitle}</h2>
       </div>
 

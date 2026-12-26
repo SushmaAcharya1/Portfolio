@@ -10,7 +10,7 @@
   --text-soft: #555555;
   --accent: #111111;
   --accent-strong: #000000;
-  --type-heading: clamp(2.3rem, 4vw, 3.1rem);
+  --type-heading: 1.5rem;
   --type-subheading: 1.375rem;
   --type-body: 1.05rem;
 }
