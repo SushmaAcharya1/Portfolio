@@ -1,20 +1,14 @@
 import { useContentValue } from "../../hooks/useContentValue";
-import { AboutIcon, aboutToneStyle } from "./AboutVisuals";
+import { aboutToneStyle } from "./AboutVisuals";
 
 export function AboutJourney() {
   const about = useContentValue("aboutPage");
 
   return (
-    <section className="about-journey-panel">
+    <section className="about-journey-panel" id="my-journey">
       <div className="about-page-heading about-page-heading--center">
         <h2>{about.educationTitle}</h2>
         <p>{about.educationDescription}</p>
-      </div>
-
-      <div className="about-journey-panel__track" aria-hidden="true">
-        {about.educationJourney.map((entry) => (
-          <span className="about-journey-panel__marker" key={entry.year} style={aboutToneStyle(entry.tone)} />
-        ))}
       </div>
 
       <div className="about-journey-panel__grid">
@@ -23,9 +17,6 @@ export function AboutJourney() {
             <div className="about-journey-card__header">
               <span className="about-journey-card__year">{entry.year}</span>
 
-              <div className="about-journey-card__icon">
-                <AboutIcon name={entry.icon} />
-              </div>
             </div>
 
             <div className="about-journey-card__copy">

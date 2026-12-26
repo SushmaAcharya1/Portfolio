@@ -7,83 +7,64 @@ class BlogRepository:
     def list(self) -> list[Blog]:
         return [
             Blog(
-                title="Why I’m Moving from Research and Backend Work into QA",
-                slug="why-im-moving-into-qa",
+                title="From Engineering to Computational Social Science",
+                slug="engineering-to-computational-social-science",
                 excerpt=(
-                    "A personal note on how research, engineering, and curiosity about software quality brought me "
-                    "toward QA."
+                    "How computer engineering, data analytics, and academic research led me to my current focus."
                 ),
                 content=(
-                    "My transition into QA does not feel like starting over. It feels like bringing together "
-                    "everything I have already learned: how to ask better questions, how to analyze evidence, how "
-                    "systems behave internally, and how small issues affect user trust."
+                    "My path through computer engineering, data analytics, backend development, and academic research "
+                    "has brought me to computational social science. I am interested in how data and technology can "
+                    "help us understand people, behavior, and society."
                 ),
                 published_at="2026-06-18",
                 reading_time="5 min read",
-                tags=["QA", "Career", "Reflection"],
+                tags=["Computational Social Science", "Research", "Career"],
             ),
             Blog(
-                title="What Research Taught Me About Finding Better Bugs",
-                slug="what-research-taught-me-about-bugs",
+                title="What Research Taught Me About Digital Behavior",
+                slug="research-and-digital-behavior",
                 excerpt=(
-                    "Research trained me to notice patterns, challenge assumptions, and document findings carefully. "
-                    "QA needs the same habits."
+                    "Research has taught me to notice patterns, question assumptions, and interpret evidence in context."
                 ),
                 content=(
-                    "A good bug report is not just a complaint. It is evidence. Research helped me learn how to "
-                    "observe carefully, describe clearly, and support claims with detail, which translates directly "
-                    "into stronger testing work."
+                    "Studying digital behavior takes more than collecting data. Research questions need context, "
+                    "careful interpretation, and clear communication. My academic work has strengthened these habits "
+                    "and continues to shape the questions I want to explore."
                 ),
                 published_at="2026-05-29",
                 reading_time="4 min read",
-                tags=["QA", "Research", "Testing"],
+                tags=["Research", "Digital Behavior", "Social Science"],
             ),
             Blog(
-                title="Testing APIs with a Backend Developer’s Perspective",
-                slug="testing-apis-with-backend-perspective",
+                title="Backend Data for Social Research",
+                slug="backend-data-social-research",
                 excerpt=(
-                    "Understanding backend structure changes the way I think about API validation, edge cases, and "
-                    "reliability."
+                    "Backend experience gives me a useful perspective on how information is structured and moved."
                 ),
                 content=(
-                    "Because I have spent time working with backend logic, I often approach API testing by thinking "
-                    "through data flow, expected failure modes, and how small inconsistencies surface in real usage."
+                    "Working with APIs, databases, and data workflows has given me a practical engineering foundation. "
+                    "I am interested in connecting that foundation with social research, where thoughtful data "
+                    "structures and computational methods can help answer questions about people and society."
                 ),
                 published_at="2026-05-06",
                 reading_time="4 min read",
-                tags=["API Testing", "Backend", "QA"],
+                tags=["Backend", "Research", "Data"],
             ),
             Blog(
-                title="Building a Portfolio That Connects QA, AI, and Research",
-                slug="building-a-portfolio-that-connects-qa-ai-and-research",
+                title="Connecting Engineering, Data, and Research",
+                slug="engineering-data-research",
                 excerpt=(
-                    "A portfolio should not just list tools. It should explain the story that connects your skills "
-                    "and direction."
+                    "A portfolio can show how technical experience and research interests connect over time."
                 ),
                 content=(
-                    "For me, the portfolio is a place to connect computer engineering, data analytics, research, "
-                    "backend development, and the shift into QA. The goal is not to appear scattered, but to show "
-                    "how each step built the next one."
+                    "Computer engineering, data analytics, and academic research each shaped how I approach new "
+                    "questions. My current focus in computational social science brings these interests together to "
+                    "study people, behavior, and technology."
                 ),
                 published_at="2026-04-21",
                 reading_time="5 min read",
-                tags=["Portfolio", "QA", "Career Story"],
-            ),
-            Blog(
-                title="Small QA Automation Projects as a Learning Strategy",
-                slug="small-qa-automation-projects-as-a-learning-strategy",
-                excerpt=(
-                    "Automation becomes easier to learn when it grows from realistic testing habits instead of "
-                    "isolated syntax drills."
-                ),
-                content=(
-                    "I am approaching automation through small, repeatable QA projects: testing APIs, checking core "
-                    "flows, and learning where scripts are genuinely useful. That keeps the learning practical and "
-                    "tied to software quality rather than only tooling."
-                ),
-                published_at="2026-03-14",
-                reading_time="4 min read",
-                tags=["Automation", "QA", "Learning"],
+                tags=["Portfolio", "Research", "Career"],
             ),
         ]
 

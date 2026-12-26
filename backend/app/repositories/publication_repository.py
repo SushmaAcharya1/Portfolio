@@ -32,7 +32,7 @@ class PublicationRepository:
                 year="2026",
                 abstract=(
                     "A developing research direction examining prompt quality, search behavior, and evaluation "
-                    "habits in AI-supported knowledge work and testing contexts."
+                    "habits in AI-supported knowledge work."
                 ),
                 link="https://example.com/publication/prompt-search-analysis",
                 tags=["AI", "Research", "Prompt Engineering"],

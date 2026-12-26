@@ -7,16 +7,16 @@ import type { SkillCategory } from "../types/skill";
 
 export const mockProfile: Profile = {
   name: "Sushma",
-  title: "QA Engineer with AI & Backend Experience",
+  title: "Computer Engineer and Researcher",
   location: "Kathmandu, Nepal",
   summary:
-    "I build and validate reliable software systems through quality assurance, backend engineering, AI applications, and research. I enjoy understanding how systems work, finding where they break, and improving their reliability through thoughtful testing and engineering.",
+    "I am a computer engineer with experience across academic research, data analytics, backend development, and applied AI. My current focus is computational social science research, using data and technology to understand people, behavior, and society.",
   email: "hello@sushma.dev",
-  availability: "Open to QA roles, automation growth, research-informed software, and backend-adjacent teams.",
+  availability: "Open to computational social science research and data-focused collaborations.",
   highlights: [
-    "Brings research discipline and analytical thinking into software quality work.",
-    "Connects backend understanding with user-facing quality and reliability.",
-    "Growing in manual testing, API validation, SQL testing, automation, and AI-supported QA workflows.",
+    "Brings research discipline and analytical thinking to questions about people and society.",
+    "Connects backend development and data workflows with academic research.",
+    "Explores computational methods, digital behavior, and AI-supported work.",
   ],
   social_links: [
     { label: "GitHub", url: "https://github.com/" },
@@ -77,7 +77,7 @@ export const mockProjects: Project[] = [
     year: "2026",
     summary: "An exploratory study of how people search, refine, and evaluate prompts in AI-assisted workflows.",
     description:
-      "This ongoing research interest connects my curiosity about AI with my growing interest in quality. It looks at prompt behavior, clarity, reliability, and how structured evaluation can improve AI-supported work.",
+      "This ongoing inquiry examines how people search, refine, and assess prompts in AI-assisted work, connecting computational methods with human behavior.",
     status: "Ongoing Research",
     stack: ["Prompt Analysis", "Python", "Data Cleaning", "Visualization", "AI"],
     featured: false,
@@ -86,27 +86,12 @@ export const mockProjects: Project[] = [
     ],
   },
   {
-    title: "QA Automation Sandbox",
-    slug: "qa-automation-sandbox",
-    year: "2026",
-    summary: "A learning-focused testing project for practicing API testing, regression thinking, and automation fundamentals.",
-    description:
-      "This sandbox supports my transition into QA by giving me a place to design test cases, document bugs, validate APIs, and gradually build automation habits around real testing scenarios.",
-    status: "In Progress",
-    stack: ["Playwright", "Postman", "JavaScript", "API Testing", "QA"],
-    featured: false,
-    links: [
-      { label: "Practice Log", url: "https://example.com/qa-automation-sandbox" },
-      { label: "Repository", url: "https://github.com/example/qa-automation-sandbox" },
-    ],
-  },
-  {
     title: "Portfolio Website",
     slug: "portfolio-website",
     year: "2026",
-    summary: "A personal portfolio built to present my transition from engineering and research into quality assurance.",
+    summary: "A personal portfolio connecting computer engineering, research, data analytics, backend development, and applied AI.",
     description:
-      "This site is both a portfolio and a narrative project. It connects my academic background, research work, backend experience, QA direction, and interest in AI-powered testing through a structured, modern interface.",
+      "This site connects my academic background, research work, backend experience, and current focus in computational social science through a structured portfolio.",
     status: "Live Project",
     stack: ["React", "TypeScript", "FastAPI", "CSS", "Vite"],
     featured: false,
@@ -141,7 +126,7 @@ export const mockPublications: Publication[] = [
     venue: "Ongoing Independent Research",
     year: "2026",
     abstract:
-      "A developing research direction examining prompt quality, search behavior, and evaluation habits in AI-supported knowledge work and testing contexts.",
+      "A developing research direction examining prompt search behavior and evaluation habits in AI-supported knowledge work.",
     link: "https://example.com/publication/prompt-search-analysis",
     tags: ["AI", "Research", "Prompt Engineering"],
   },
@@ -149,17 +134,6 @@ export const mockPublications: Publication[] = [
 
 export const mockExperience: Experience[] = [
   {
-    role: "QA Engineering Learner",
-    company: "Independent Transition Track",
-    period: "2025 - Present",
-    summary:
-      "Deliberately transitioning into quality assurance through hands-on practice in manual testing, API validation, exploratory testing, and automation fundamentals.",
-    highlights: [
-      "Creating test cases and structured bug reports around project-based learning.",
-      "Using backend understanding to reason more clearly about failures, edge cases, and expected behavior.",
-    ],
-    technologies: ["Manual Testing", "Postman", "API Testing", "Playwright"],
-  },
   {
     role: "Researcher",
     company: "Academic Research Projects",
@@ -177,7 +151,7 @@ export const mockExperience: Experience[] = [
     company: "Project-based Work",
     period: "2023 - 2025",
     summary:
-      "Built backend logic and data workflows through academic and independent software projects, developing a practical understanding of APIs, databases, and debugging.",
+      "Built backend logic and data workflows through academic and independent software projects, developing a practical understanding of APIs and databases.",
     highlights: [
       "Implemented service logic and data handling for structured applications.",
       "Learned to view reliability from the system side as well as from the user side.",
@@ -192,7 +166,7 @@ export const mockExperience: Experience[] = [
       "Contributed to collaborative and volunteer efforts that strengthened communication, coordination, and accountability in group work.",
     highlights: [
       "Supported planning and teamwork across shared responsibilities.",
-      "Built patience, clarity, and responsibility that now shape my QA mindset.",
+      "Built patience, clarity, and responsibility that now support my research and collaborative work.",
     ],
     technologies: ["Communication", "Documentation", "Coordination"],
   },
@@ -200,18 +174,8 @@ export const mockExperience: Experience[] = [
 
 export const mockSkills: SkillCategory[] = [
   {
-    name: "Quality Assurance",
-    description: "Developing a testing mindset that combines structured coverage with curiosity about edge cases and reliability.",
-    items: [
-      { name: "Manual Testing", level: 82 },
-      { name: "Test Case Design", level: 78 },
-      { name: "Bug Reporting", level: 84 },
-      { name: "API Testing", level: 76 },
-    ],
-  },
-  {
     name: "Programming and Backend",
-    description: "Engineering foundations that help me understand systems more deeply while testing them.",
+    description: "Engineering foundations for building data and research workflows.",
     items: [
       { name: "Python", level: 84 },
       { name: "FastAPI", level: 80 },
@@ -231,65 +195,54 @@ export const mockSkills: SkillCategory[] = [
   },
   {
     name: "Tools and Workflow",
-    description: "Practical tools I use for analysis, project work, and steady QA growth.",
+    description: "Practical tools I use for analysis, project work, and research.",
     items: [
-      { name: "Postman", level: 78 },
       { name: "Jupyter", level: 80 },
       { name: "VS Code", level: 88 },
-      { name: "Playwright", level: 64 },
+      { name: "Pandas", level: 82 },
     ],
   },
 ];
 
 export const mockBlogs: Blog[] = [
   {
-    title: "Why I’m Moving from Research and Backend Work into QA",
-    slug: "why-im-moving-into-qa",
-    excerpt: "A personal note on how research, engineering, and curiosity about software quality brought me toward QA.",
+    title: "From Engineering to Computational Social Science",
+    slug: "engineering-to-computational-social-science",
+    excerpt: "How computer engineering, data analytics, and academic research led me to my current focus.",
     content:
-      "My transition into QA does not feel like starting over. It feels like bringing together everything I have already learned: how to ask better questions, how to analyze evidence, how systems behave internally, and how small issues affect user trust.",
+      "My path through computer engineering, data analytics, backend development, and academic research has brought me to computational social science. I am interested in how data and technology can help us understand people, behavior, and society.",
     published_at: "2026-06-18",
     reading_time: "5 min read",
-    tags: ["QA", "Career", "Reflection"],
+    tags: ["Computational Social Science", "Research", "Career"],
   },
   {
-    title: "What Research Taught Me About Finding Better Bugs",
-    slug: "what-research-taught-me-about-bugs",
-    excerpt: "Research trained me to notice patterns, challenge assumptions, and document findings carefully. QA needs the same habits.",
+    title: "What Research Taught Me About Digital Behavior",
+    slug: "research-and-digital-behavior",
+    excerpt: "Research has taught me to notice patterns, question assumptions, and interpret evidence in context.",
     content:
-      "A good bug report is not just a complaint. It is evidence. Research helped me learn how to observe carefully, describe clearly, and support claims with detail, which translates directly into stronger testing work.",
+      "Studying digital behavior takes more than collecting data. Research questions need context, careful interpretation, and clear communication. My academic work has strengthened these habits and continues to shape the questions I want to explore.",
     published_at: "2026-05-29",
     reading_time: "4 min read",
-    tags: ["QA", "Research", "Testing"],
+    tags: ["Research", "Digital Behavior", "Social Science"],
   },
   {
-    title: "Testing APIs with a Backend Developer’s Perspective",
-    slug: "testing-apis-with-backend-perspective",
-    excerpt: "Understanding backend structure changes the way I think about API validation, edge cases, and reliability.",
+    title: "Backend Data for Social Research",
+    slug: "backend-data-social-research",
+    excerpt: "Backend experience gives me a useful perspective on how information is structured and moved.",
     content:
-      "Because I have spent time working with backend logic, I often approach API testing by thinking through data flow, expected failure modes, and how small inconsistencies surface in real usage.",
+      "Working with APIs, databases, and data workflows has given me a practical engineering foundation. I am interested in connecting that foundation with social research, where thoughtful data structures and computational methods can help answer questions about people and society.",
     published_at: "2026-05-06",
     reading_time: "4 min read",
-    tags: ["API Testing", "Backend", "QA"],
+    tags: ["Backend", "Research", "Data"],
   },
   {
-    title: "Building a Portfolio That Connects QA, AI, and Research",
-    slug: "building-a-portfolio-that-connects-qa-ai-and-research",
-    excerpt: "A portfolio should not just list tools. It should explain the story that connects your skills and direction.",
+    title: "Connecting Engineering, Data, and Research",
+    slug: "engineering-data-research",
+    excerpt: "A portfolio can show how technical experience and research interests connect over time.",
     content:
-      "For me, the portfolio is a place to connect computer engineering, data analytics, research, backend development, and the shift into QA. The goal is not to appear scattered, but to show how each step built the next one.",
+      "Computer engineering, data analytics, and academic research each shaped how I approach new questions. My current focus in computational social science brings these interests together to study people, behavior, and technology.",
     published_at: "2026-04-21",
     reading_time: "5 min read",
-    tags: ["Portfolio", "QA", "Career Story"],
-  },
-  {
-    title: "Small QA Automation Projects as a Learning Strategy",
-    slug: "small-qa-automation-projects-as-a-learning-strategy",
-    excerpt: "Automation becomes easier to learn when it grows from realistic testing habits instead of isolated syntax drills.",
-    content:
-      "I am approaching automation through small, repeatable QA projects: testing APIs, checking core flows, and learning where scripts are genuinely useful. That keeps the learning practical and tied to software quality rather than only tooling.",
-    published_at: "2026-03-14",
-    reading_time: "4 min read",
-    tags: ["Automation", "QA", "Learning"],
+    tags: ["Portfolio", "Research", "Career"],
   },
 ];

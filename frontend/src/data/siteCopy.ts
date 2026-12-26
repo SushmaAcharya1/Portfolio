@@ -2,7 +2,7 @@ import type { SiteCopy } from "../types/content";
 
 export const siteCopy: SiteCopy = {
   navigation: {
-    brandMeta: "QA engineer • AI, backend, and research",
+    brandMeta: "Computer Engineer • Researcher",
   },
   home: {
     heroEyebrow: "Portfolio",
@@ -12,14 +12,14 @@ export const siteCopy: SiteCopy = {
     heroPanelLabel: "Based in",
     heroPanelChip: "Independent",
     heroSignature:
-      "Building expertise in software quality assurance through manual testing, API validation, SQL testing, and automation while continuing research in AI and data-driven systems.",
+      "My current focus is computational social science research, building on experience in computer engineering, data analytics, backend development, and applied AI.",
     aboutEyebrow: "About",
-    aboutTitle: "Tracing the journey from computer engineering and research into software quality.",
+    aboutTitle: "Tracing the journey from computer engineering and research into computational social science.",
     aboutNoteLabel: "Current direction",
     highlightsEyebrow: "Snapshot",
     highlightsTitle: "A quick view of the work so far.",
     highlightsDescription:
-      "The combination matters most: software quality, backend engineering, AI curiosity, and research discipline working together.",
+      "The combination matters most: computer engineering, data analysis, AI, and research discipline working together.",
     highlightsItems: [
       {
         value: "1+",
@@ -38,8 +38,8 @@ export const siteCopy: SiteCopy = {
         label: "Experience chapters",
       },
       {
-        value: "QA",
-        label: "Current direction",
+        value: "Computational",
+        label: "Social Science Research",
       },
       {
         value: "AI • Backend • Research",
@@ -47,22 +47,22 @@ export const siteCopy: SiteCopy = {
       },
     ],
     featuredEyebrow: "Selected Work",
-    featuredTitle: "Featured work across QA practice, AI and backend projects, and research.",
+    featuredTitle: "Featured work across data, AI, backend projects, and research.",
     featuredDescription:
-      "A few selected projects that show how testing, analysis, and engineering come together in my work.",
+      "Selected projects showing how data analysis, engineering, and research come together in my work.",
     skillsEyebrow: "Strengths",
-    skillsTitle: "A profile shaped by testing, backend logic, analytics, and research.",
-    skillsDescription: "Not just tools I know, but the different lenses I bring into debugging, validation, and analysis.",
+    skillsTitle: "A profile shaped by backend development, analytics, and research.",
+    skillsDescription: "The technical tools and research habits I bring to questions about people and society.",
     exploreEyebrow: "Browse the Work",
     exploreTitle: "A personal portfolio should feel like an invitation, not a brochure.",
     exploreDescription:
-      "Start with the angle that feels most interesting: the QA journey, the project work, the research background, or the writing.",
+      "Explore the project work, research background, technical experience, or writing.",
     exploreCards: [
       {
         kicker: "01",
-        title: "QA Lens",
-        description: "How I approach testing, reliability, bug thinking, and the transition into QA.",
-        to: "/skills",
+        title: "Research",
+        description: "Research and publications shaped by curiosity about people, technology, and society.",
+        to: "/publications",
       },
       {
         kicker: "02",
@@ -79,19 +79,19 @@ export const siteCopy: SiteCopy = {
       {
         kicker: "04",
         title: "Writing",
-        description: "Short notes on QA learning, AI workflows, and software quality.",
+        description: "Notes on research, AI workflows, and computational social science.",
         to: "/blog",
       },
     ],
     ctaEyebrow: "Next Step",
-    ctaTitle: "I’m currently seeking opportunities to contribute as a QA Engineer.",
+    ctaTitle: "My current focus is computational social science research.",
     ctaDescription:
-      "I want to keep growing in automation testing, software quality, and AI-enabled systems while bringing strong research habits and backend understanding to the team.",
+      "I’m interested in research that uses data and technology to better understand people, behavior, and society.",
     ctaButton: "Get in Touch",
   },
   about: {
     educationEyebrow: "Education",
-    educationTitle: "An engineering foundation strengthened by research and self-directed QA growth.",
+    educationTitle: "An engineering foundation strengthened by research and continuous learning.",
     educationItems: [
       {
         institution: "Bachelor of Computer Engineering",
@@ -101,7 +101,7 @@ export const siteCopy: SiteCopy = {
       {
         institution: "Research and Continuous Learning",
         detail:
-          "Extended that foundation through academic research, data analytics, backend projects, QA learning, and growing interest in AI-powered testing.",
+          "Extended that foundation through academic research, data analytics, backend projects, and applied AI.",
       },
     ],
     timelineEyebrow: "Timeline",
@@ -109,16 +109,16 @@ export const siteCopy: SiteCopy = {
     interestsEyebrow: "Interests",
     interestsTitle: "What I’m excited to keep exploring next.",
     interestsItems: [
-      "Quality assurance that connects user impact with system reliability.",
-      "AI-powered testing, prompt evaluation, and data-informed QA workflows.",
-      "Research-driven software work where analytics, engineering, and communication overlap.",
+      "Computational social science research on people, behavior, and technology.",
+      "AI-assisted work, prompt search, and data-informed research methods.",
+      "Research where analytics, engineering, and communication overlap.",
     ],
   },
   journey: {
     eyebrow: "Journey",
-    title: "Following the path from engineering study into research, backend work, and software quality.",
+    title: "Following the path from engineering study into research and computational social science.",
     description:
-      "This timeline is less about job titles and more about how each chapter shaped the way I learn, build, investigate, and test systems.",
+      "This timeline is less about job titles and more about how each chapter shaped the way I learn, build, and investigate questions about people and technology.",
     milestones: [
       {
         year: "2020",
@@ -140,22 +140,22 @@ export const siteCopy: SiteCopy = {
       },
       {
         year: "2025",
-        title: "Research Presentation and QA Shift",
+        title: "Research Presentation and Graduate Study",
         detail:
-          "Presented work internationally and started intentionally moving toward quality assurance, testing, and reliability-focused practice.",
+          "Presented academic research internationally and continued building my research experience.",
       },
       {
         year: "2026",
-        title: "Building Toward Automation QA",
+        title: "Focusing on Computational Social Science",
         detail:
-          "Expanding into API testing, Playwright, AI evaluation, and research-informed testing workflows with long-term focus on dependable systems.",
+          "Connecting computer engineering, data analysis, and AI with research on people, behavior, and society.",
       },
     ],
   },
   pages: {
     projects: {
       eyebrow: "Projects",
-      title: "Projects that show the path from research and analytics toward QA.",
+      title: "Projects",
       description: "Browse by technology, topic, or project name.",
     },
     publications: {
@@ -164,15 +164,15 @@ export const siteCopy: SiteCopy = {
     },
     experience: {
       eyebrow: "Experience",
-      title: "A journey through engineering study, research, backend work, and QA transition.",
+      title: "A journey through engineering study, research, and backend work.",
     },
     skills: {
       eyebrow: "Skills",
-      title: "A toolkit shaped by engineering, research, analytics, and quality-focused learning.",
+      title: "A toolkit shaped by engineering, research, analytics, and continuous learning.",
     },
     blog: {
       eyebrow: "Blog",
-      title: "Notes on QA learning, research thinking, AI workflows, and software quality.",
+      title: "Things that I learned along with",
     },
     contact: {
       eyebrow: "Contact",
@@ -181,7 +181,7 @@ export const siteCopy: SiteCopy = {
     },
     journey: {
       eyebrow: "Journey",
-      title: "A timeline of how engineering, research, and QA began connecting.",
+      title: "A timeline connecting engineering, research, and computational social science.",
       description: "A quick way to understand how the story has evolved over time.",
     },
     achievements: {

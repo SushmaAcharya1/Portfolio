@@ -1,7 +1,6 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 
 import { Layout } from "../components/layout/Layout";
-import { About } from "../pages/About";
 import { Achievements } from "../pages/Achievements";
 import { Admin } from "../pages/Admin";
 import { Blog } from "../pages/Blog";
@@ -23,7 +22,7 @@ export function AppRoutes() {
       <Routes>
         <Route element={<Layout />} path="/">
           <Route element={<Home />} index />
-          <Route element={<About />} path="about" />
+          <Route element={<Navigate replace to="/" />} path="about" />
           <Route element={<Journey />} path="journey" />
           <Route element={<Projects />} path="projects" />
           <Route element={<ProjectDetailsPage />} path="projects/:slug" />

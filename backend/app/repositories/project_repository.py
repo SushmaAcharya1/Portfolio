@@ -66,9 +66,8 @@ class ProjectRepository:
                 year="2026",
                 summary="An exploratory study of how people search, refine, and evaluate prompts in AI-assisted workflows.",
                 description=(
-                    "This ongoing research interest connects my curiosity about AI with my growing interest in "
-                    "quality. It looks at prompt behavior, clarity, reliability, and how structured evaluation can "
-                    "improve AI-supported work."
+                    "This ongoing inquiry examines how people search, refine, and assess prompts in AI-assisted work, "
+                    "connecting computational methods with human behavior."
                 ),
                 status="Ongoing Research",
                 stack=["Prompt Analysis", "Python", "Data Cleaning", "Visualization", "AI"],
@@ -78,31 +77,13 @@ class ProjectRepository:
                 ],
             ),
             Project(
-                title="QA Automation Sandbox",
-                slug="qa-automation-sandbox",
-                year="2026",
-                summary="A learning-focused testing project for practicing API testing, regression thinking, and automation fundamentals.",
-                description=(
-                    "This sandbox supports my transition into QA by giving me a place to design test cases, document "
-                    "bugs, validate APIs, and gradually build automation habits around real testing scenarios."
-                ),
-                status="In Progress",
-                stack=["Playwright", "Postman", "JavaScript", "API Testing", "QA"],
-                featured=False,
-                links=[
-                    ProjectLink(label="Practice Log", url="https://example.com/qa-automation-sandbox"),
-                    ProjectLink(label="Repository", url="https://github.com/example/qa-automation-sandbox"),
-                ],
-            ),
-            Project(
                 title="Portfolio Website",
                 slug="portfolio-website",
                 year="2026",
-                summary="A personal portfolio built to present my transition from engineering and research into quality assurance.",
+                summary="A personal portfolio connecting computer engineering, research, data analytics, backend development, and applied AI.",
                 description=(
-                    "This site is both a portfolio and a narrative project. It connects my academic background, "
-                    "research work, backend experience, QA direction, and interest in AI-powered testing through a "
-                    "structured, modern interface."
+                    "This site connects my academic background, research work, backend experience, and current focus "
+                    "in computational social science through a structured portfolio."
                 ),
                 status="Live Project",
                 stack=["React", "TypeScript", "FastAPI", "CSS", "Vite"],

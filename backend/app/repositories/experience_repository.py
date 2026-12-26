@@ -5,20 +5,6 @@ class ExperienceRepository:
     def list(self) -> list[Experience]:
         return [
             Experience(
-                role="QA Engineering Learner",
-                company="Independent Transition Track",
-                period="2025 - Present",
-                summary=(
-                    "Deliberately transitioning into quality assurance through hands-on practice in manual testing, "
-                    "API validation, exploratory testing, and automation fundamentals."
-                ),
-                highlights=[
-                    "Creating test cases and structured bug reports around project-based learning.",
-                    "Using backend understanding to reason more clearly about failures, edge cases, and expected behavior.",
-                ],
-                technologies=["Manual Testing", "Postman", "API Testing", "Playwright"],
-            ),
-            Experience(
                 role="Researcher",
                 company="Academic Research Projects",
                 period="2023 - Present",
@@ -38,7 +24,7 @@ class ExperienceRepository:
                 period="2023 - 2025",
                 summary=(
                     "Built backend logic and data workflows through academic and independent software projects, "
-                    "developing a practical understanding of APIs, databases, and debugging."
+                    "developing a practical understanding of APIs, databases, and data workflows."
                 ),
                 highlights=[
                     "Implemented service logic and data handling for structured applications.",
@@ -56,7 +42,7 @@ class ExperienceRepository:
                 ),
                 highlights=[
                     "Supported planning and teamwork across shared responsibilities.",
-                    "Built patience, clarity, and responsibility that now shape my QA mindset.",
+                    "Built patience, clarity, and responsibility that now support my research and collaborative work.",
                 ],
                 technologies=["Communication", "Documentation", "Coordination"],
             ),

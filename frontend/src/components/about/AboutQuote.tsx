@@ -11,8 +11,8 @@ export function AboutQuote() {
           “
         </span>
         <p>
-          <span>{about.quoteLead}</span>
-          <strong>{about.quoteAccent}</strong>
+          {about.quoteLead}
+          {about.quoteAccent ? <strong>{about.quoteAccent}</strong> : null}
         </p>
       </div>
       <AboutMountainScene className="about-quote-banner__scene" compact />

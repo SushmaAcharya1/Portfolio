@@ -32,8 +32,8 @@ const sectionConfig: Array<{
   },
   {
     key: "aboutPage",
-    label: "About Page",
-    description: "About-page intro, education journey, and technical plus non-technical skills.",
+    label: "About sections",
+    description: "About intro, education journey, lessons, capabilities, and next steps shown on Home.",
   },
   {
     key: "projects",
@@ -68,7 +68,7 @@ const sectionConfig: Array<{
   {
     key: "siteCopy",
     label: "Site Copy",
-    description: "Homepage headings, about-page text blocks, CTA copy, footer title and copyright, and shared page labels.",
+    description: "Homepage headings, About section copy, CTA labels, footer title and copyright, and shared page labels.",
   },
 ];
 
@@ -107,13 +107,13 @@ function createDraftsFromContent(content: PortfolioContentMap): Record<Portfolio
 function getSectionHint(key: PortfolioContentKey) {
   switch (key) {
     case "profile":
-      return "Profile updates are split across the public site: name, title, summary, location, and availability show on Home, highlights show on About, and email shows on Contact. The small header subtitle is edited in Site Copy under navigation.brandMeta.";
+      return "Profile updates appear across the public site: name, title, summary, location, availability, and highlights show on Home, and email shows on Contact. The header subtitle is edited in Site Copy under navigation.brandMeta.";
     case "siteCopy":
       return "Site Copy controls the header subtitle, page headings, CTA labels, and the footer title plus copyright line across the site.";
     case "achievements":
       return "Achievements now has its own dedicated editor section, so Site Copy changes will not overwrite this page anymore.";
     case "aboutPage":
-      return "About Page now has its own editor section for the intro story, education journey, and strengths, so it can evolve without depending on generic site copy.";
+      return "The About sections editor controls the intro story, education journey, lessons, capabilities, and next steps shown on Home.";
     default:
       return "Save writes to the backend content store, then the matching public page should reflect the new content.";
   }

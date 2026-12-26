@@ -5,14 +5,12 @@ import { EmptyState } from "../components/common/EmptyState";
 import { Loader } from "../components/common/Loader";
 import { BlogCard } from "../components/blogs/BlogCard";
 import { Filter } from "../components/projects/Filter";
-import { useContentValue } from "../hooks/useContentValue";
 import { useDebounce } from "../hooks/useDebounce";
 import { useFetch } from "../hooks/useFetch";
 import { uniqueTags } from "../utils/helpers";
 
 export function Blog() {
   const { data, loading, error } = useFetch(getBlogs);
-  const copy = useContentValue("siteCopy");
   const [query, setQuery] = useState("");
   const [activeTag, setActiveTag] = useState("");
   const debouncedQuery = useDebounce(query, 150);
@@ -48,9 +46,7 @@ export function Blog() {
   return (
     <div className="page">
       <section className="section">
-        <div className="section-heading section-heading--blog-page">
-          <h2 className="section-heading__inline-copy">{copy.pages.blog.title}</h2>
-        </div>
+        <p className="section-intro">Browse by technology, topic, or project name.</p>
         <Filter
           activeTag={activeTag}
           allOptionLabel="All blog topics"

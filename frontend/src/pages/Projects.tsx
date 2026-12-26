@@ -48,10 +48,7 @@ export function Projects() {
   return (
     <div className="page">
       <section className="section">
-        <div className="section-heading section-heading--projects-page">
-          <h2 className="section-heading__inline-copy">{copy.pages.projects.title}</h2>
-          <p>{copy.pages.projects.description}</p>
-        </div>
+        <p className="section-intro">{copy.pages.projects.description}</p>
         <Filter
           activeTag={activeTag}
           onQueryChange={setQuery}

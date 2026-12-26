@@ -3,10 +3,10 @@ import type { AboutPageContent } from "../types/content";
 export const aboutPage: AboutPageContent = {
   introTitle: "A learning journey built through resilience, scholarships, and steady technical growth.",
   introDescription:
-    "Coming from a full Nepali-medium background, every academic step asked me to adapt faster, work harder, and keep believing that progress could still be earned. That climb shaped not just my grades, but also the discipline, humility, and persistence I now bring into engineering and quality-focused work.",
+    "Coming from a full Nepali-medium background, every academic step asked me to adapt faster, work harder, and keep believing that progress could still be earned. That climb shaped not just my grades, but also the discipline, humility, and persistence I now bring into engineering and research.",
   currentDirectionLabel: "Current direction",
   currentDirectionText:
-    "I am growing at the intersection of QA, software engineering, and research while continuing my master's journey and building a stronger testing mindset every day.",
+    "My current focus is computational social science research, building on computer engineering, data analytics, backend development, and applied AI.",
   introHighlights: [
     {
       label: "SEE",
@@ -30,25 +30,23 @@ export const aboutPage: AboutPageContent = {
     },
   ],
   skillsEyebrow: "Strengths",
-  skillsTitle: "Technical skills and human strengths that shape how I learn, build, and test.",
+  skillsTitle: "Technical skills and human strengths that shape how I learn, build, and research.",
   skillsDescription:
     "I rely on both sides of the toolkit: practical technical ability for systems work, and non-technical strengths that help me stay steady, collaborative, and thoughtful under pressure.",
   skillGroups: [
     {
       title: "Technical DNA",
-      description: "Tools and capabilities I use across QA, backend development, data handling, and research.",
+      description: "Tools and capabilities I use across backend development, data analysis, and research.",
       icon: "code",
       tone: "blue",
       items: [
-        "Manual Testing",
-        "API Testing",
-        "Postman",
-        "Playwright",
         "SQL",
         "Python",
         "FastAPI",
         "React",
         "TypeScript",
+        "Pandas",
+        "Scikit-learn",
         "Research Methods",
         "Data Analysis",
         "Git & GitHub",
@@ -81,7 +79,7 @@ export const aboutPage: AboutPageContent = {
   heroTitleAccent: "to adapt.",
   heroParagraphs: [
     "My journey into software engineering wasn't defined by shortcuts or perfect conditions. Growing up with a full Nepali-medium education meant that every new academic stage demanded extra effort, especially while transitioning into science and engineering. Rather than seeing those challenges as limitations, they became the foundation of how I approach learning today: patiently, consistently, and with curiosity.",
-    "Those experiences eventually led me toward computer engineering, academic research, backend development, and now quality assurance, where I enjoy understanding how software behaves, uncovering hidden issues, and helping build systems people can rely on.",
+    "Those experiences eventually led me toward computer engineering, academic research, backend development, and computational social science, where I use data and technology to understand people, behavior, and society.",
   ],
   heroPathway: [
     {
@@ -103,9 +101,9 @@ export const aboutPage: AboutPageContent = {
       tone: "violet",
     },
     {
-      title: "Quality",
-      subtitle: "Making software reliable and trustworthy",
-      icon: "shield",
+      title: "Computational Social Science",
+      subtitle: "Understanding people and society through data",
+      icon: "search",
       tone: "amber",
     },
   ],
@@ -178,7 +176,7 @@ export const aboutPage: AboutPageContent = {
       tone: "violet",
     },
     {
-      eyebrow: "Quality Assurance",
+      eyebrow: "Research",
       title: "Attention to Detail",
       description: "Every edge case is an opportunity to improve someone's experience.",
       icon: "shield",
@@ -188,27 +186,27 @@ export const aboutPage: AboutPageContent = {
   nextTitle: "What I'm Building Next",
   nextSteps: [
     {
-      title: "Quality Engineering",
+      title: "Computational Social Science",
       description:
-        "Deepening my understanding of QA processes, test design, and product quality from both user and system perspectives.",
-      icon: "shield",
+        "Using data and technology to study people, behavior, and society.",
+      icon: "search",
       tone: "blue",
     },
     {
-      title: "Automation",
+      title: "AI and Data Analysis",
       description:
-        "Building reliable test automation suites with Playwright and API testing to improve efficiency and software reliability.",
-      icon: "bot",
+        "Exploring how computational methods can support thoughtful, evidence-based research.",
+      icon: "chart",
       tone: "green",
     },
     {
       title: "Research & Growth",
       description:
-        "Continuing my master's journey while exploring AI, data-driven testing, and research-informed software solutions.",
+        "Continuing my master's journey while connecting engineering, data, and research.",
       icon: "chart",
       tone: "violet",
     },
   ],
-  quoteLead: "Good software isn't just software that works.",
-  quoteAccent: "It's software people can trust.",
+  quoteLead: "Technology is more meaningful when it helps us understand people, not just process data.",
+  quoteAccent: "",
 };

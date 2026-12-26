@@ -8,7 +8,7 @@ A full-stack portfolio starter built from the provided blueprint. The project in
 
 ## Project Notes
 
-- Public UI routes include `/`, `/about`, `/journey`, `/projects`, `/research`, `/skills`, `/blog`, `/contact`, and `/admin`.
+- Public UI routes include `/`, `/journey`, `/projects`, `/research`, `/skills`, `/blog`, `/contact`, and `/admin`. The old `/about` URL redirects to the landing page, which includes all About sections.
 - The admin login screen is at `/admin`, and the protected content editor is at `/admin/dashboard`.
 - The site now reads its shared copy and editable sections from the backend, so the frontend no longer owns those content blocks as a separate source of truth.
 - The backend persists editable portfolio content in PostgreSQL, and API reads now come from that database on each request.

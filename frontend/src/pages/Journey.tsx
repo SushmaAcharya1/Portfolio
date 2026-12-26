@@ -20,9 +20,6 @@ export function Journey() {
               <div className="journey-step__year">
                 <span>{milestone.year}</span>
               </div>
-              <div className="journey-step__dot" aria-hidden="true">
-                <span />
-              </div>
               <div className="journey-step__content">
                 <p className="journey-step__count">{String(index + 1).padStart(2, "0")}</p>
                 <h3>{milestone.title}</h3>

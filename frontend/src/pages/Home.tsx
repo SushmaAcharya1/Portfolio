@@ -4,9 +4,12 @@ import { getProfile } from "../api/profile";
 import { getPublications } from "../api/publications";
 import { EmptyState } from "../components/common/EmptyState";
 import { Loader } from "../components/common/Loader";
+import { AboutCapabilities } from "../components/about/AboutCapabilities";
+import { AboutJourney } from "../components/about/AboutJourney";
+import { AboutLessons } from "../components/about/AboutLessons";
+import { AboutNext } from "../components/about/AboutNext";
 import { Hero } from "../components/home/Hero";
 import { QuickHighlights } from "../components/home/QuickHighlights";
-import { WhatIDo } from "../components/home/WhatIDo";
 import { useFetch } from "../hooks/useFetch";
 
 export function Home() {
@@ -34,7 +37,12 @@ export function Home() {
     <div className="page landing-page">
       <Hero profile={profile.data} />
       <QuickHighlights experience={experience.data} projects={projects.data} publications={publications.data} />
-      <WhatIDo />
+      <div className="landing-about">
+        <AboutJourney />
+        <AboutLessons />
+        <AboutCapabilities />
+        <AboutNext />
+      </div>
     </div>
   );
 }

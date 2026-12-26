@@ -119,12 +119,12 @@ def _build_default_content() -> dict[str, Any]:
                 "Coming from a full Nepali-medium background, every academic step asked me to adapt faster, work "
                 "harder, and keep believing that progress could still be earned. That climb shaped not just my "
                 "grades, but also the discipline, humility, and persistence I now bring into engineering and "
-                "quality-focused work."
+                "research."
             ),
             "currentDirectionLabel": "Current direction",
             "currentDirectionText": (
-                "I am growing at the intersection of QA, software engineering, and research while continuing my "
-                "master's journey and building a stronger testing mindset every day."
+                "My current focus is computational social science research, building on computer engineering, data "
+                "analytics, backend development, and applied AI."
             ),
             "introHighlights": [
                 {
@@ -149,7 +149,7 @@ def _build_default_content() -> dict[str, Any]:
                 },
             ],
             "skillsEyebrow": "Strengths",
-            "skillsTitle": "Technical skills and human strengths that shape how I learn, build, and test.",
+            "skillsTitle": "Technical skills and human strengths that shape how I learn, build, and research.",
             "skillsDescription": (
                 "I rely on both sides of the toolkit: practical technical ability for systems work, and "
                 "non-technical strengths that help me stay steady, collaborative, and thoughtful under pressure."
@@ -158,20 +158,18 @@ def _build_default_content() -> dict[str, Any]:
                 {
                     "title": "Technical DNA",
                     "description": (
-                        "Tools and capabilities I use across QA, backend development, data handling, and research."
+                        "Tools and capabilities I use across backend development, data analysis, and research."
                     ),
                     "icon": "code",
                     "tone": "blue",
                     "items": [
-                        "Manual Testing",
-                        "API Testing",
-                        "Postman",
-                        "Playwright",
                         "SQL",
                         "Python",
                         "FastAPI",
                         "React",
                         "TypeScript",
+                        "Pandas",
+                        "Scikit-learn",
                         "Research Methods",
                         "Data Analysis",
                         "Git & GitHub",
@@ -214,8 +212,8 @@ def _build_default_content() -> dict[str, Any]:
                 ),
                 (
                     "Those experiences eventually led me toward computer engineering, academic research, backend "
-                    "development, and now quality assurance, where I enjoy understanding how software behaves, "
-                    "uncovering hidden issues, and helping build systems people can rely on."
+                    "development, and computational social science, where I use data and technology to understand "
+                    "people, behavior, and society."
                 ),
             ],
             "heroPathway": [
@@ -238,9 +236,9 @@ def _build_default_content() -> dict[str, Any]:
                     "tone": "violet",
                 },
                 {
-                    "title": "Quality",
-                    "subtitle": "Making software reliable and trustworthy",
-                    "icon": "shield",
+                    "title": "Computational Social Science",
+                    "subtitle": "Understanding people and society through data",
+                    "icon": "search",
                     "tone": "amber",
                 },
             ],
@@ -316,7 +314,7 @@ def _build_default_content() -> dict[str, Any]:
                     "tone": "violet",
                 },
                 {
-                    "eyebrow": "Quality Assurance",
+                    "eyebrow": "Research",
                     "title": "Attention to Detail",
                     "description": "Every edge case is an opportunity to improve someone's experience.",
                     "icon": "shield",
@@ -326,35 +324,28 @@ def _build_default_content() -> dict[str, Any]:
             "nextTitle": "What I'm Building Next",
             "nextSteps": [
                 {
-                    "title": "Quality Engineering",
-                    "description": (
-                        "Deepening my understanding of QA processes, test design, and product quality from both "
-                        "user and system perspectives."
-                    ),
-                    "icon": "shield",
+                    "title": "Computational Social Science",
+                    "description": "Using data and technology to study people, behavior, and society.",
+                    "icon": "search",
                     "tone": "blue",
                 },
                 {
-                    "title": "Automation",
-                    "description": (
-                        "Building reliable test automation suites with Playwright and API testing to improve "
-                        "efficiency and software reliability."
-                    ),
-                    "icon": "bot",
+                    "title": "AI and Data Analysis",
+                    "description": "Exploring how computational methods can support thoughtful, evidence-based research.",
+                    "icon": "chart",
                     "tone": "green",
                 },
                 {
                     "title": "Research & Growth",
                     "description": (
-                        "Continuing my master's journey while exploring AI, data-driven testing, and "
-                        "research-informed software solutions."
+                        "Continuing my master's journey while connecting engineering, data, and research."
                     ),
                     "icon": "chart",
                     "tone": "violet",
                 },
             ],
-            "quoteLead": "Good software isn't just software that works.",
-            "quoteAccent": "It's software people can trust.",
+            "quoteLead": "Technology is more meaningful when it helps us understand people, not just process data.",
+            "quoteAccent": "",
         },
         "projects": _serialize(ProjectRepository().list()),
         "publications": _serialize(PublicationRepository().list()),
@@ -467,7 +458,7 @@ def _build_default_content() -> dict[str, Any]:
         },
         "siteCopy": {
             "navigation": {
-                "brandMeta": "QA engineer • AI, backend, and research",
+                "brandMeta": "Computer Engineer • Researcher",
             },
             "home": {
                 "heroEyebrow": "Portfolio",
@@ -477,17 +468,17 @@ def _build_default_content() -> dict[str, Any]:
                 "heroPanelLabel": "Based in",
                 "heroPanelChip": "Independent",
                 "heroSignature": (
-                    "Building expertise in software quality assurance through manual testing, API validation, SQL "
-                    "testing, and automation while continuing research in AI and data-driven systems."
+                    "My current focus is computational social science research, building on experience in computer "
+                    "engineering, data analytics, backend development, and applied AI."
                 ),
                 "aboutEyebrow": "About",
-                "aboutTitle": "Tracing the journey from computer engineering and research into software quality.",
+                "aboutTitle": "Tracing the journey from computer engineering and research into computational social science.",
                 "aboutNoteLabel": "Current direction",
                 "highlightsEyebrow": "Snapshot",
                 "highlightsTitle": "A quick view of the work so far.",
                 "highlightsDescription": (
-                    "The combination matters most: software quality, backend engineering, AI curiosity, and "
-                    "research discipline working together."
+                    "The combination matters most: computer engineering, data analysis, AI, and research discipline "
+                    "working together."
                 ),
                 "highlightsItems": [
                     {
@@ -507,8 +498,8 @@ def _build_default_content() -> dict[str, Any]:
                         "label": "Experience chapters",
                     },
                     {
-                        "value": "QA",
-                        "label": "Current direction",
+                        "value": "Computational",
+                        "label": "Social Science Research",
                     },
                     {
                         "value": "AI • Backend • Research",
@@ -516,30 +507,24 @@ def _build_default_content() -> dict[str, Any]:
                     },
                 ],
                 "featuredEyebrow": "Selected Work",
-                "featuredTitle": "Featured work across QA practice, AI and backend projects, and research.",
+                "featuredTitle": "Featured work across data, AI, backend projects, and research.",
                 "featuredDescription": (
-                    "A few selected projects that show how testing, analysis, and engineering come together in my "
-                    "work."
+                    "Selected projects showing how data analysis, engineering, and research come together in my work."
                 ),
                 "skillsEyebrow": "Strengths",
-                "skillsTitle": "A profile shaped by testing, backend logic, analytics, and research.",
-                "skillsDescription": (
-                    "Not just tools I know, but the different lenses I bring into debugging, validation, and analysis."
-                ),
+                "skillsTitle": "A profile shaped by backend development, analytics, and research.",
+                "skillsDescription": "The technical tools and research habits I bring to questions about people and society.",
                 "exploreEyebrow": "Browse the Work",
                 "exploreTitle": "A personal portfolio should feel like an invitation, not a brochure.",
                 "exploreDescription": (
-                    "Start with the angle that feels most interesting: the QA journey, the project work, the "
-                    "research background, or the writing."
+                    "Explore the project work, research background, technical experience, or writing."
                 ),
                 "exploreCards": [
                     {
                         "kicker": "01",
-                        "title": "QA Lens",
-                        "description": (
-                            "How I approach testing, reliability, bug thinking, and the transition into QA."
-                        ),
-                        "to": "/skills",
+                        "title": "Research",
+                        "description": "Research and publications shaped by curiosity about people, technology, and society.",
+                        "to": "/publications",
                     },
                     {
                         "kicker": "02",
@@ -560,21 +545,18 @@ def _build_default_content() -> dict[str, Any]:
                     {
                         "kicker": "04",
                         "title": "Writing",
-                        "description": "Short notes on QA learning, AI workflows, and software quality.",
+                        "description": "Notes on research, AI workflows, and computational social science.",
                         "to": "/blog",
                     },
                 ],
                 "ctaEyebrow": "Next Step",
-                "ctaTitle": "I’m currently seeking opportunities to contribute as a QA Engineer.",
-                "ctaDescription": (
-                    "I want to keep growing in automation testing, software quality, and AI-enabled systems while "
-                    "bringing strong research habits and backend understanding to the team."
-                ),
+                "ctaTitle": "My current focus is computational social science research.",
+                "ctaDescription": "I’m interested in research that uses data and technology to better understand people, behavior, and society.",
                 "ctaButton": "Get in Touch",
             },
             "about": {
                 "educationEyebrow": "Education",
-                "educationTitle": "An engineering foundation strengthened by research and self-directed QA growth.",
+                "educationTitle": "An engineering foundation strengthened by research and continuous learning.",
                 "educationItems": [
                     {
                         "institution": "Bachelor of Computer Engineering",
@@ -586,8 +568,8 @@ def _build_default_content() -> dict[str, Any]:
                     {
                         "institution": "Research and Continuous Learning",
                         "detail": (
-                            "Extended that foundation through academic research, data analytics, backend projects, QA "
-                            "learning, and growing interest in AI-powered testing."
+                            "Extended that foundation through academic research, data analytics, backend projects, "
+                            "and applied AI."
                         ),
                     },
                 ],
@@ -596,19 +578,19 @@ def _build_default_content() -> dict[str, Any]:
                 "interestsEyebrow": "Interests",
                 "interestsTitle": "What I’m excited to keep exploring next.",
                 "interestsItems": [
-                    "Quality assurance that connects user impact with system reliability.",
-                    "AI-powered testing, prompt evaluation, and data-informed QA workflows.",
-                    "Research-driven software work where analytics, engineering, and communication overlap.",
+                    "Computational social science research on people, behavior, and technology.",
+                    "AI-assisted work, prompt search, and data-informed research methods.",
+                    "Research where analytics, engineering, and communication overlap.",
                 ],
             },
             "journey": {
                 "eyebrow": "Journey",
                 "title": (
-                    "Following the path from engineering study into research, backend work, and software quality."
+                    "Following the path from engineering study into research and computational social science."
                 ),
                 "description": (
                     "This timeline is less about job titles and more about how each chapter shaped the way I learn, "
-                    "build, investigate, and test systems."
+                    "build, and investigate questions about people and technology."
                 ),
                 "milestones": [
                     {
@@ -637,26 +619,20 @@ def _build_default_content() -> dict[str, Any]:
                     },
                     {
                         "year": "2025",
-                        "title": "Research Presentation and QA Shift",
-                        "detail": (
-                            "Presented work internationally and started intentionally moving toward quality "
-                            "assurance, testing, and reliability-focused practice."
-                        ),
+                        "title": "Research Presentation and Graduate Study",
+                        "detail": "Presented academic research internationally and continued building my research experience.",
                     },
                     {
                         "year": "2026",
-                        "title": "Building Toward Automation QA",
-                        "detail": (
-                            "Expanding into API testing, Playwright, AI evaluation, and research-informed testing "
-                            "workflows with long-term focus on dependable systems."
-                        ),
+                        "title": "Focusing on Computational Social Science",
+                        "detail": "Connecting computer engineering, data analysis, and AI with research on people, behavior, and society.",
                     },
                 ],
             },
             "pages": {
                 "projects": {
                     "eyebrow": "Projects",
-                    "title": "Projects that show the path from research and analytics toward QA.",
+                    "title": "Projects",
                     "description": "Browse by technology, topic, or project name.",
                 },
                 "publications": {
@@ -665,15 +641,15 @@ def _build_default_content() -> dict[str, Any]:
                 },
                 "experience": {
                     "eyebrow": "Experience",
-                    "title": "A journey through engineering study, research, backend work, and QA transition.",
+                    "title": "A journey through engineering study, research, and backend work.",
                 },
                 "skills": {
                     "eyebrow": "Skills",
-                    "title": "A toolkit shaped by engineering, research, analytics, and quality-focused learning.",
+                    "title": "A toolkit shaped by engineering, research, analytics, and continuous learning.",
                 },
                 "blog": {
                     "eyebrow": "Blog",
-                    "title": "Notes on QA learning, research thinking, AI workflows, and software quality.",
+                    "title": "Things that I learned along with",
                 },
                 "contact": {
                     "eyebrow": "Contact",
@@ -682,7 +658,7 @@ def _build_default_content() -> dict[str, Any]:
                 },
                 "journey": {
                     "eyebrow": "Journey",
-                    "title": "A timeline of how engineering, research, and QA began connecting.",
+                    "title": "A timeline connecting engineering, research, and computational social science.",
                     "description": "A quick way to understand how the story has evolved over time.",
                 },
                 "achievements": {

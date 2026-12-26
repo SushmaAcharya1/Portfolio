@@ -1,6 +1,7 @@
 import "./styles/variables.css";
 import "./styles/animations.css";
 import "./styles/globals.css";
+import "./styles/monochrome.css";
 
 import { AuthProvider } from "./context/AuthContext";
 import { ContentProvider } from "./context/ContentContext";
