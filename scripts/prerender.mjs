@@ -8,7 +8,9 @@ import { createServer } from "vite";
 
 const root = process.cwd();
 const output = path.join(root, "dist");
-const base = "/prot";
+const githubRepository = process.env.GITHUB_REPOSITORY;
+const repositoryName = githubRepository?.split("/")[1] || "prot";
+const base = `/${repositoryName}`;
 const snapshot = JSON.parse(await readFile(path.join(root, "src/modules/content/data/portfolio-public.json"), "utf8"));
 const routes = [
   "/",
@@ -64,7 +66,15 @@ try {
     await writeRoute(route);
   }
   await writeRoute("/missing-page", "/404.html");
-  await cp(path.resolve(root, "src/modules/admin"), path.join(output, "admin"), { recursive: true, force: true });
+  const adminOutput = path.join(output, "admin");
+  await cp(path.resolve(root, "src/modules/admin"), adminOutput, { recursive: true, force: true });
+  if (githubRepository) {
+    const configPath = path.join(adminOutput, "config.json");
+    const config = JSON.parse(await readFile(configPath, "utf8"));
+    config.repository = githubRepository;
+    config.branch = process.env.GITHUB_REF_NAME || config.branch;
+    await writeFile(configPath, `${JSON.stringify(config, null, 2)}\n`);
+  }
 
   const assets = path.join(output, "assets");
   for (const file of await readdir(assets)) {
