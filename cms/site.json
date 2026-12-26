@@ -1,0 +1,689 @@
+{
+  "settings": {
+    "brand_name": "Sushma Acharya",
+    "brand_meta": "Computer Engineer · Computational Social Science Researcher",
+    "footer_title": "Researching Language, Technology & Human Behaviour",
+    "footer_description": "Exploring how natural language processing and computational methods can help us understand human behaviour and digital wellbeing. Connecting computer science, research, and human experiences in the digital world.",
+    "copyright": "© Sushma Acharya. All rights reserved.",
+    "copyright_year": "2026"
+  },
+  "profile": {
+    "name": "Sushma Acharya",
+    "title": "Computer Engineer | Computational Social Science Researcher",
+    "location": "Kathmandu, Nepal",
+    "summary": "I am a computer engineer with experience across academic research, data analytics, backend development, and applied AI. My current focus is computational social science research, using data and technology to understand people, behavior, and society.\n\nMy research interests include language, online communication, human behavior, and digital well-being. I am interested in combining computational methods with behavioral insights to explore meaningful questions about human experiences in digital spaces.",
+    "email": "sushma.acharya5858@gmail.com",
+    "availability": "Open to computational social science research and data-focused collaborations.",
+    "social_links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Sushmaac777"
+      },
+      {
+        "label": "Email",
+        "url": "mailto:sushma.acharya5858@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sushmaacharyaa/"
+      }
+    ],
+    "photo": "assets/images/profile-photo.png"
+  },
+  "home": {
+    "headline": [
+      {
+        "text": "Hi, I'm ",
+        "accent": "Sushma Acharya",
+        "suffix": ""
+      },
+      {
+        "text": "I explore",
+        "accent": "Language & Human Behaviour",
+        "suffix": "through computational research."
+      },
+      {
+        "text": "and explore ",
+        "accent": "NLP & Digital Wellbeing",
+        "suffix": ""
+      }
+    ],
+    "primary_action": "Explore My Research",
+    "secondary_action": "Get in Touch",
+    "availability": "Open to Research Collaborations",
+    "callouts": [
+      {
+        "title": "Computer Engineer",
+        "subtitle": "B.E. in Computer Engineering · Pokhara University"
+      },
+      {
+        "title": "Based in",
+        "subtitle": "Nepal · Connecting Technology and Human Behaviour"
+      },
+      {
+        "title": "Researcher",
+        "subtitle": "NLP · Computational Social Science · Digital Wellbeing"
+      },
+      {
+        "title": "Applied AI",
+        "subtitle": "Backend Systems · AI Integration · Data-Driven Research"
+      }
+    ],
+    "highlights": [
+      {
+        "label": "IEEE Publication",
+        "value": "Published Research",
+        "note": "nvestigating Instagram's relationship with loneliness, happiness, and social comparison.",
+        "link": "https://ieeexplore.ieee.org/document/10969409"
+      },
+      {
+        "label": "International Conference",
+        "value": "Abstract Presented",
+        "note": "ICASECW-24",
+        "link": ""
+      },
+      {
+        "label": "Projects",
+        "value": "04",
+        "note": "Technical projects",
+        "link": "https://github.com/Sushmaac777"
+      },
+      {
+        "label": "Experience",
+        "value": "04",
+        "note": "Experience chapters",
+        "link": "experience/index.html"
+      },
+      {
+        "label": "Current Focus",
+        "value": "Computational Social Science",
+        "note": "My current focus is computational social science research, using data and technology to understand people, behavior, and society.",
+        "link": ""
+      }
+    ],
+    "services_title": "Research & Technical Expertise",
+    "services_description": "I combine computational thinking, data-driven analysis, and software development to investigate research questions and build practical AI solutions.",
+    "services": [
+      {
+        "title": "NLP & Computational Research",
+        "description": "Applying natural language processing and machine learning to explore language, online communication, and human behaviour."
+      },
+      {
+        "title": "Applied AI & Backend Development",
+        "description": "Building APIs and integrating AI capabilities to support practical applications."
+      },
+      {
+        "title": "Data Analysis & Research",
+        "description": "Analysing datasets, investigating research questions, and translating computational findings into meaningful insights."
+      }
+    ],
+    "featured_title": "Understanding People Through Data and Language",
+    "featured_description": "My research journey brings together computer science and questions about human experience. I am particularly interested in using NLP and computational methods to study online behaviour, psychological wellbeing, and the ways people express themselves in digital spaces.",
+    "cta_title": "Let's Explore a Research Question Together",
+    "cta_description": "Interested in NLP, computational social science, or digital wellbeing? I'd welcome conversations with researchers and collaborators exploring these areas.",
+    "cta_button": "Connect With Me"
+  },
+  "about": {
+    "heroEyebrow": "About me",
+    "heroTitleLead": "A journey shaped by",
+    "heroTitleAccent": "curiosity, persistence, and discovery.",
+    "heroParagraphs": [
+      "I began my academic journey with a Nepali-medium education and gradually found my way into computer engineering, research, and applied technology. Each transition challenged me to learn beyond what was familiar, strengthening my adaptability, independence, and curiosity.\n\nToday, I bring together experience in academic research, data analytics, backend development, and applied AI as I shape my path toward natural language processing and computational social science. I am particularly interested in understanding how people express themselves, interact, and experience wellbeing in online spaces.\n\nWhat motivates me is the opportunity to connect technical methods with meaningful human questions, using data not merely to identify patterns, but to better understand the experiences behind them."
+    ],
+    "heroPathway": [
+      {
+        "title": "Learning",
+        "subtitle": "Building foundations and adapting to new challenges"
+      },
+      {
+        "title": "Engineering",
+        "subtitle": "Turning computational ideas into practical systems"
+      },
+      {
+        "title": "Research",
+        "subtitle": "Investigating data, digital experiences, and human behaviour"
+      },
+      {
+        "title": "Understanding",
+        "subtitle": "Exploring language, NLP, and computational social science"
+      }
+    ],
+    "educationTitle": "My Academic Journey",
+    "educationDescription": "From foundational learning to engineering and research, each stage has expanded how I think, learn, and approach complex problems.",
+    "educationJourney": [
+      {
+        "year": "2015",
+        "stage": "SEE",
+        "institution": "Kudule Ma. Vi",
+        "detail": "Completed SEE with a 3.30 GPA and finished as batch topper.",
+        "outcome": "Batch Topper",
+        "highlights": [
+          "3.30 GPA"
+        ],
+        "tone": "blue"
+      },
+      {
+        "year": "2017",
+        "stage": "+2 Science",
+        "institution": "Kaski Modernized Academy",
+        "detail": "From 2.66 GPA in grade 11 to 3.29 GPA in grade 12 and graduated among top 3 in class.",
+        "outcome": "Top 3 in Class",
+        "highlights": [
+          "2.66 in Grade 11",
+          "3.29 in Grade 12"
+        ],
+        "tone": "green"
+      },
+      {
+        "year": "2024",
+        "stage": "B.E. in Computer Engineering",
+        "institution": "Everest Engineering College",
+        "detail": "Completed with 3.64 GPA in distinction, PU scholarship received, class topper, and major project award winner.",
+        "outcome": "Distinction & Class Topper",
+        "highlights": [
+          "3.64 GPA",
+          "PU Scholarship",
+          "Major Project Award"
+        ],
+        "tone": "violet"
+      },
+      {
+        "year": "2025 - Present",
+        "stage": "MSc Computer Science",
+        "institution": "Nepal College of Information Technology",
+        "detail": "Started master's in June 2025 with a full Pokhara University scholarship.",
+        "outcome": "Full Scholarship",
+        "highlights": [
+          "Started June 2025",
+          "PU Scholarship"
+        ],
+        "tone": "amber"
+      }
+    ],
+    "lessonTitle": "What Each Stage Taught Me",
+    "lessonItems": [
+      {
+        "eyebrow": "Research",
+        "title": "Adaptability and independent learning",
+        "description": "Consistency and daily effort matter more than talent.",
+        "tone": "blue"
+      },
+      {
+        "eyebrow": "Research and Engineering",
+        "title": "Evidence-based problem-solving",
+        "description": "Investigating problems with evidence, not assumptions, drives meaningful results.",
+        "tone": "violet"
+      },
+      {
+        "eyebrow": "Development",
+        "title": "Systems Thinking",
+        "description": "Understanding how complex systems are designed, built, and maintained.",
+        "tone": "green"
+      },
+      {
+        "eyebrow": "Research publication",
+        "title": "Persistence through unfamiliar challenges",
+        "description": "",
+        "tone": "amber"
+      }
+    ],
+    "skillGroups": [
+      {
+        "title": "Technical Foundations",
+        "description": "Technical friends of mine",
+        "tone": "blue",
+        "items": [
+          "NLP & Machine Learning",
+          "Data Analysis",
+          "Backend Development",
+          "Applied AI"
+        ]
+      },
+      {
+        "title": "Research & Personal Strengths",
+        "description": "Personal qualities strengthened by academic transition, research, teamwork, and long-term self-driven growth.",
+        "tone": "violet",
+        "items": [
+          "Research Design",
+          "Critical Thinking",
+          "Analytical Reasoning",
+          "Academic Writing",
+          "Independent Learning and attention to details",
+          "Communication and collaboration"
+        ]
+      }
+    ],
+    "nextTitle": "What I'm Building Next",
+    "nextSteps": [
+      {
+        "title": "Natural Language Processing",
+        "description": "Developing my understanding of NLP methods for analysing language, emotion, and human expression in digital spaces.",
+        "tone": "Blue"
+      },
+      {
+        "title": "Computational Social Science",
+        "description": "Exploring how computational methods can help investigate online behaviour, social interaction, and digital wellbeing.",
+        "tone": "Violet"
+      }
+    ],
+    "quoteLead": "Every dataset tells us something.",
+    "quoteAccent": "The deeper question is what it can teach us about people."
+  },
+  "pageHeadings": {
+    "projects": {
+      "eyebrow": "Selected Work",
+      "title": "Projects at the Intersection of AI & Research",
+      "description": "A collection of research and technical projects spanning natural language processing, data analysis, machine learning, and applied AI, with an emphasis on solving meaningful problems."
+    },
+    "publications": {
+      "eyebrow": "Academic Contributions",
+      "title": "Research & Publications",
+      "description": "My research explores digital experiences, social comparison, psychological wellbeing, and the potential of computational methods to understand human behaviour. This page brings together my publications, ongoing research, and evolving interests in NLP and computational social science."
+    },
+    "experience": {
+      "eyebrow": "Professional Background",
+      "title": "Experience Across Research & Technology",
+      "description": "My professional journey spans academic research, data analytics, backend development, and applied AI. Each experience has strengthened my ability to approach technical challenges, work with data, and translate ideas into practical solutions."
+    },
+    "skills": {
+      "eyebrow": "Technical & Research Toolkit",
+      "title": "Skills for Research & Intelligent Systems",
+      "description": "My skills combine computer engineering foundations with research methods, data analysis, programming, NLP, machine learning, and AI integration. I continue to develop the tools and methods needed to investigate complex questions about language and human behaviour."
+    },
+    "blog": {
+      "eyebrow": "Notes & Reflections",
+      "title": "Ideas, Research & Learning",
+      "description": "Reflections on research, NLP, digital wellbeing, human behaviour, and the process of learning across disciplines. A space to share ideas, lessons, and questions emerging from my academic and technical journey."
+    },
+    "contact": {
+      "eyebrow": "Connect & Collaborate",
+      "title": "Let's Connect Through Research",
+      "description": "I welcome connections with researchers, academics, and collaborators interested in NLP, computational social science, digital wellbeing, and human-centred AI. I'm always interested in thoughtful conversations and opportunities to explore meaningful research questions."
+    },
+    "journey": {
+      "eyebrow": "Learning in Progress",
+      "title": "My Journey Through Technology & Research",
+      "description": "From a Nepali-medium education to computer engineering, research, and applied AI, my journey has been shaped by curiosity, persistence, and continuous learning. This timeline captures the experiences, milestones, and evolving interests that are shaping my path toward NLP research and computational social science."
+    }
+  },
+  "projects": [
+    {
+      "title": "Social Media and Well-being Research",
+      "slug": "social-media-and-wellbeing-research",
+      "year": "2024",
+      "summary": "A research project examining how social media use relates to well-being, behavior, and digital habits.",
+      "description": "This project brought together research design, literature review, data interpretation, and academic writing. It became a key part of my transition story by sharpening how I investigate evidence and communicate structured findings.",
+      "status": "Published Research",
+      "stack": [
+        "Research Methods",
+        "Survey Analysis",
+        "Statistics",
+        "Academic Writing"
+      ],
+      "featured": true,
+      "links": [],
+      "published": true
+    },
+    {
+      "title": "Drug Prescription Analysis",
+      "slug": "drug-prescription-analysis",
+      "year": "2025",
+      "summary": "A data analytics project studying prescription patterns, trends, and decision support possibilities.",
+      "description": "This work focused on analyzing structured healthcare-related data to identify meaningful patterns, clean inconsistencies, and communicate findings through clear reporting and visual summaries.",
+      "status": "Data Analytics Study",
+      "stack": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "Data Visualization",
+        "Analytics"
+      ],
+      "featured": true,
+      "links": [],
+      "published": true
+    },
+    {
+      "title": "Kidney Disease Prediction Systems project",
+      "slug": "kidney-disease-prediction-systems",
+      "year": "2025",
+      "summary": "A machine learning project focused on predicting chronic kidney disease from structured clinical data.",
+      "description": "This project explored how data preprocessing, feature analysis, and model comparison can support early disease prediction. It strengthened my foundation in data cleaning, evaluation, and interpreting technical results clearly.",
+      "status": "Academic Project",
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "Jupyter",
+        "Machine Learning"
+      ],
+      "featured": true,
+      "links": [],
+      "published": true
+    },
+    {
+      "title": "Prompt Search Analysis",
+      "slug": "prompt-search-analysis",
+      "year": "2026",
+      "summary": "An exploratory study of how people search, refine, and assess prompts in AI-assisted workflows.",
+      "description": "This ongoing inquiry examines how people search, refine, and assess prompts in AI-assisted work, connecting computational methods with human behavior.",
+      "status": "Ongoing Research",
+      "stack": [
+        "Prompt Analysis",
+        "Python",
+        "Data Cleaning",
+        "Visualization",
+        "AI"
+      ],
+      "featured": false,
+      "links": [],
+      "published": true
+    }
+  ],
+  "blogs": [
+    {
+      "title": "From Engineering to Computational Social Science",
+      "slug": "engineering-to-computational-social-science",
+      "excerpt": "How computer engineering, data analytics, and academic research led me to my current focus.",
+      "content": "My path through computer engineering, data analytics, backend development, and academic research has brought me to computational social science. I am interested in how data and technology can help us understand people, behavior, and society.",
+      "published_at": "2026-06-18",
+      "tags": [
+        "Computational Social Science",
+        "Research",
+        "Career"
+      ],
+      "status": "published",
+      "cover_image": ""
+    },
+    {
+      "title": "What Research Taught Me About Digital Behavior",
+      "slug": "research-and-digital-behavior",
+      "excerpt": "Research has taught me to notice patterns, question assumptions, and interpret evidence in context.",
+      "content": "Studying digital behavior takes more than collecting data. Research questions need context, careful interpretation, and clear communication. My academic work has strengthened these habits and continues to shape the questions I want to explore.",
+      "published_at": "2026-05-29",
+      "tags": [
+        "Research",
+        "Digital Behavior",
+        "Social Science"
+      ],
+      "status": "published",
+      "cover_image": ""
+    },
+    {
+      "title": "Backend Data for Social Research",
+      "slug": "backend-data-social-research",
+      "excerpt": "Backend experience gives me a useful perspective on how information is structured and moved.",
+      "content": "Working with APIs, databases, and data workflows has given me a practical engineering foundation. I am interested in connecting that foundation with social research, where thoughtful data structures and computational methods can help answer questions about people and society.",
+      "published_at": "2026-05-06",
+      "tags": [
+        "Backend",
+        "Research",
+        "Data"
+      ],
+      "status": "published",
+      "cover_image": ""
+    },
+    {
+      "title": "Connecting Engineering, Data, and Research",
+      "slug": "engineering-data-research",
+      "excerpt": "A portfolio can show how technical experience and research interests connect over time.",
+      "content": "Computer engineering, data analytics, and academic research each shaped how I approach new questions. My current focus in computational social science brings these interests together to study people, behavior, and technology.",
+      "published_at": "2026-04-21",
+      "tags": [
+        "Portfolio",
+        "Research",
+        "Career"
+      ],
+      "status": "published",
+      "cover_image": ""
+    }
+  ],
+  "publications": [
+    {
+      "title": "Social Media Use and Well-being Among Students",
+      "venue": "Peer-reviewed Academic Publication",
+      "year": "2025",
+      "abstract": "A research paper exploring how social media habits, digital behavior, and well-being intersect in student life, with emphasis on evidence-based interpretation.",
+      "link": "",
+      "tags": [
+        "Research",
+        "Well-being",
+        "Social Media"
+      ]
+    },
+    {
+      "title": "Presenting Digital Well-being Research at an International Conference",
+      "venue": "International Conference Presentation",
+      "year": "2025",
+      "abstract": "A conference presentation built from academic research findings, focusing on structured communication, interpretation of results, and practical relevance.",
+      "link": "",
+      "tags": [
+        "Conference",
+        "Publication",
+        "Presentation"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Researcher",
+      "company": "Academic Research Projects",
+      "period": "2023 - Present",
+      "summary": "Worked on research related to social media, well-being, analytics, and digital behavior, including publication and international presentation.",
+      "highlights": [
+        "Co-authored research and presented findings in an academic setting.",
+        "Strengthened skills in analysis, evidence handling, writing, and structured thinking."
+      ],
+      "technologies": [
+        "Research Methods",
+        "Data Analysis",
+        "Academic Writing",
+        "Visualization"
+      ]
+    },
+    {
+      "role": "Backend Development Contributor",
+      "company": "Project-based Work",
+      "period": "2023 - 2025",
+      "summary": "Built backend logic and data workflows through academic and independent software projects, developing a practical understanding of APIs, databases, and structured data systems.",
+      "highlights": [
+        "Implemented service logic and data handling for structured applications.",
+        "Learned to view reliability from the system side as well as from the user side."
+      ],
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Git"
+      ]
+    },
+    {
+      "role": "Volunteer and Team Contributor",
+      "company": "Student and Community Initiatives",
+      "period": "2021 - 2024",
+      "summary": "Contributed to collaborative and volunteer efforts that strengthened communication, coordination, and accountability in group work.",
+      "highlights": [
+        "Supported planning and teamwork across shared responsibilities.",
+        "Built patience, clarity, and responsibility that now support my research and collaborative work."
+      ],
+      "technologies": [
+        "Communication",
+        "Documentation",
+        "Coordination"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming and Backend",
+      "description": "Engineering foundations for building data and research workflows.",
+      "items": [
+        {
+          "name": "Python",
+          "level": 84
+        },
+        {
+          "name": "FastAPI",
+          "level": 80
+        },
+        {
+          "name": "SQL",
+          "level": 78
+        },
+        {
+          "name": "Git and GitHub",
+          "level": 75
+        }
+      ]
+    },
+    {
+      "name": "AI, Data, and Research",
+      "description": "A blend of research discipline, analytics, and curiosity about AI-assisted workflows.",
+      "items": [
+        {
+          "name": "Data Analytics",
+          "level": 82
+        },
+        {
+          "name": "Machine Learning",
+          "level": 74
+        },
+        {
+          "name": "Research Writing",
+          "level": 86
+        },
+        {
+          "name": "Data Visualization",
+          "level": 72
+        }
+      ]
+    },
+    {
+      "name": "Tools and Workflow",
+      "description": "Practical tools I use for analysis, project work, and research.",
+      "items": [
+        {
+          "name": "Jupyter",
+          "level": 80
+        },
+        {
+          "name": "VS Code",
+          "level": 88
+        },
+        {
+          "name": "Pandas",
+          "level": 82
+        },
+        {
+          "name": "Scikit-learn",
+          "level": 74
+        }
+      ]
+    }
+  ],
+  "journey": [
+    {
+      "year": "2020",
+      "title": "Started Computer Engineering",
+      "detail": "Built the technical foundation in programming, systems thinking, software engineering, and structured problem solving."
+    },
+    {
+      "year": "2022",
+      "title": "Research Became a Serious Thread",
+      "detail": "Developed stronger habits around analysis, evidence, writing, and asking better questions through academic research work."
+    },
+    {
+      "year": "2024",
+      "title": "Graduation and Deeper Project Work",
+      "detail": "Strengthened backend, analytics, and applied AI experience through independent and academic software projects."
+    }
+  ],
+  "achievements": {
+    "title": "Milestones that shape my journey",
+    "description": "A collection of achievements, recognitions, and accomplishments that reflect my dedication to learning, research, and creating impact.",
+    "stats": [
+      {
+        "label": "Major Achievements",
+        "value": "06+"
+      },
+      {
+        "label": "Scholarships",
+        "value": "02"
+      },
+      {
+        "label": "Published Paper",
+        "value": "01"
+      },
+      {
+        "label": "Conference Talk",
+        "value": "01"
+      }
+    ],
+    "entries": [
+      {
+        "description": "Published a research paper on \"Social Media, Loneliness and Social Comparison\" in an international journal.",
+        "filters": [
+          "Research",
+          "Academic"
+        ],
+        "tag": "Research",
+        "title": "Published Research Paper",
+        "tone": "blue",
+        "year": "2025"
+      },
+      {
+        "description": "Presented my research work at the International Conference - ICESA 2025.",
+        "filters": [
+          "Research"
+        ],
+        "tag": "Research",
+        "title": "International Conference Presentation",
+        "tone": "green",
+        "year": "2025"
+      },
+      {
+        "description": "Graduated with a Bachelor's degree in Computer Engineering.",
+        "filters": [
+          "Academic"
+        ],
+        "tag": "Academic",
+        "title": "Bachelor's Degree in Computer Engineering",
+        "tone": "violet",
+        "year": "2024"
+      },
+      {
+        "description": "Worked as a Research Assistant under Professor Shailesh Bahadur Pandey, contributing to multiple research projects.",
+        "filters": [
+          "Professional",
+          "Research"
+        ],
+        "tag": "Professional",
+        "title": "Research Assistant",
+        "tone": "amber",
+        "year": "2023"
+      },
+      {
+        "description": "Received university scholarship for academic excellence.",
+        "filters": [
+          "Academic"
+        ],
+        "tag": "Academic",
+        "title": "University Scholarship Recipient",
+        "tone": "rose",
+        "year": "2022"
+      },
+      {
+        "description": "Coordinated multiple college events and volunteered in technical and social initiatives.",
+        "filters": [
+          "Leadership",
+          "Community"
+        ],
+        "tag": "Leadership",
+        "title": "Volunteer & Event Coordinator",
+        "tone": "cyan",
+        "year": "2021"
+      }
+    ],
+    "quote": "Every achievement is a stepping stone. I believe in continuous learning, meaningful research, and creating solutions that make a difference."
+  },
+  "customPages": []
+}
