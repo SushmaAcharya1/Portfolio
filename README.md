@@ -9,8 +9,6 @@ npm ci
 npm run dev
 ```
 
-The local preview is available at <http://localhost:5173/>. Public content is stored in [`src/modules/content/data/portfolio-public.json`](src/modules/content/data/portfolio-public.json).
-
 ## Architecture
 
 The project is a modular monolith. Business areas live under `src/modules/` (`profile`, `projects`, `publications`, `experience`, `skills`, `blog`, `journey`, `achievements`, `home`, `site`, and `content`). Each application module exposes its supported API, types, and pages from `index.ts`; other modules import through that public entry point. Cross-cutting UI, theme, hooks, and generic utilities live under `src/shared/` and are exported by `shared/index.ts`. The content editor is in `src/modules/admin/` and is copied to `/admin/` in the static build.
