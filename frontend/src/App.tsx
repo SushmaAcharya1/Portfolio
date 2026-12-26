@@ -1,12 +1,11 @@
-import "./styles/variables.css";
-import "./styles/animations.css";
-import "./styles/globals.css";
-import "./styles/monochrome.css";
+import "./shared/styles/variables.css";
+import "./shared/styles/animations.css";
+import "./shared/styles/globals.css";
+import "./shared/styles/monochrome.css";
 
-import { ContentProvider } from "./context/ContentContext";
-import { ThemeProvider } from "./context/ThemeContext";
-import { ErrorBoundary } from "./components/common/ErrorBoundary";
-import { AppRoutes } from "./routes/AppRoutes";
+import { ContentProvider } from "./modules/content";
+import { AppRoutes } from "./modules/site";
+import { ErrorBoundary, ThemeProvider } from "./shared";
 
 export default function App() {
   return (

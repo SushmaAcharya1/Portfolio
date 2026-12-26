@@ -1,5 +1,5 @@
 {
   "repository": "Sushmaac777/prot",
   "branch": "main",
-  "contentPath": "frontend/src/data/portfolio-public.json"
+  "contentPath": "frontend/src/modules/content/data/portfolio-public.json"
 }
