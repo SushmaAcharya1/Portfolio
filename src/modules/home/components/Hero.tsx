@@ -56,15 +56,13 @@ export function Hero({ profile }: { profile: Profile }) {
   const about = useContentValue("aboutPage");
   const [showImageFallback, setShowImageFallback] = useState(false);
   const heroPill = copy.home.heroPill.trim() || "Open to collaborations";
-  const linkedInLink = profile.social_links.find((link) => link.label.toLowerCase().includes("linkedin"))?.url;
-  const hasLinkedInProfile = /linkedin\.com\/(?:in|pub)\//i.test(linkedInLink ?? "");
   const socialLinks = [
     { label: "GitHub", url: "https://github.com/Sushmaac777/" },
     {
       label: "ORCID",
       url: "https://orcid.org/my-orcid?orcid=0009-0008-2691-101X",
     },
-    ...(hasLinkedInProfile && linkedInLink ? [{ label: "LinkedIn", url: linkedInLink }] : []),
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/sushmaacharyaa/" },
     {
       label: "Google Scholar",
       url: "https://scholar.google.com/citations?hl=en&user=qXZWyCEAAAAJ&view_op=list_works&gmla=AD5itAp8QlTuMBb-71uNze_YfkfZ8aDT59i_up-ptpm5PqwbeJMIrxZfEuw10-mnvO_qgA56Fx4M42M2EliVw-y2",
