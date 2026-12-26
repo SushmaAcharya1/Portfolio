@@ -1,0 +1,24 @@
+import "./styles/variables.css";
+import "./styles/animations.css";
+import "./styles/globals.css";
+import "./styles/monochrome.css";
+
+import { ContentProvider } from "./context/ContentContext";
+import { SettingsProvider } from "./context/SettingsContext";
+import { ThemeProvider } from "./context/ThemeContext";
+import { ErrorBoundary } from "./components/common/ErrorBoundary";
+import { AppRoutes } from "./routes/AppRoutes";
+
+export default function App() {
+  return (
+    <ErrorBoundary>
+      <ThemeProvider>
+        <SettingsProvider>
+          <ContentProvider>
+            <AppRoutes />
+          </ContentProvider>
+        </SettingsProvider>
+      </ThemeProvider>
+    </ErrorBoundary>
+  );
+}
