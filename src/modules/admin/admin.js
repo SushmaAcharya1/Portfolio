@@ -10,12 +10,10 @@
   };
   const descriptions = {
     content: "Edit the shared page copy, About sections, and achievement details as JSON.",
-    profile: "Your introduction, contact details, and social links.",
+    profile: "Your introduction, location, and social links.",
     projects: "Edit project details that appear on the website.",
     blogs: "Edit post details and article text that appear on the website.",
     publications: "Manage research, publications, and conference presentations.",
-    experience: "Keep your work history and experience up to date.",
-    skills: "Manage skill categories and your self-assessed levels.",
   };
 
   function element(tag, attributes = {}, text = "") {
@@ -80,9 +78,6 @@
       }
     }
     if (state.invalidFields.size) throw new Error("Fix the invalid JSON section before saving.");
-    if (!/^[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+$/.test(state.content.profile.email)) {
-      throw new Error("Profile: enter a valid email address.");
-    }
     if (new TextEncoder().encode(JSON.stringify(state.content)).length > 2_000_000) throw new Error("The content file is too large.");
   }
   async function github(path, options = {}) {

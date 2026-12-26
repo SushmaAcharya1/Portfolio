@@ -11,11 +11,9 @@
         "siteCopy": { "label": "Shared site copy", "type": "json" }
       }
     },
-    "profile": { "label": "Profile and contact", "type": "json" },
+    "profile": { "label": "Profile", "type": "json" },
     "projects": { "label": "Projects", "type": "json" },
     "publications": { "label": "Publications", "type": "json" },
-    "experience": { "label": "Experience", "type": "json" },
-    "skills": { "label": "Skills", "type": "json" },
     "blogs": { "label": "Blog posts", "type": "json" }
   }
 }

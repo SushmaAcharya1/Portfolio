@@ -56,19 +56,6 @@ export function Hero({ profile }: { profile: Profile }) {
   const about = useContentValue("aboutPage");
   const [showImageFallback, setShowImageFallback] = useState(false);
   const heroPill = copy.home.heroPill.trim() || "Open to collaborations";
-  const socialLinks = [
-    { label: "GitHub", url: "https://github.com/Sushmaac777/" },
-    {
-      label: "ORCID",
-      url: "https://orcid.org/my-orcid?orcid=0009-0008-2691-101X",
-    },
-    { label: "LinkedIn", url: "https://www.linkedin.com/in/sushmaacharyaa/" },
-    {
-      label: "Google Scholar",
-      url: "https://scholar.google.com/citations?hl=en&user=qXZWyCEAAAAJ&view_op=list_works&gmla=AD5itAp8QlTuMBb-71uNze_YfkfZ8aDT59i_up-ptpm5PqwbeJMIrxZfEuw10-mnvO_qgA56Fx4M42M2EliVw-y2",
-    },
-    { label: "Gmail", url: "mailto:sushma.acharya5858@gmail.com" },
-  ];
 
   return (
     <section className="landing-hero">
@@ -121,8 +108,8 @@ export function Hero({ profile }: { profile: Profile }) {
           ) : null}
         </div>
 
-        <nav aria-label="Social and contact links" className="landing-hero__social-links">
-          {socialLinks.map((link) => {
+        <nav aria-label="Social links" className="landing-hero__social-links">
+          {profile.social_links.map((link) => {
             const isEmail = link.url.startsWith("mailto:");
 
             return (

@@ -1,4 +1,3 @@
-import type { Experience } from "../../experience/index";
 import type { Project } from "../../projects/index";
 import type { Publication } from "../../publications/index";
 
@@ -7,11 +6,9 @@ function formatCount(value: number, withPlus = false) {
 }
 
 export function QuickHighlights({
-  experience,
   projects,
   publications,
 }: {
-  experience: Experience[];
   projects: Project[];
   publications: Publication[];
 }) {
@@ -32,11 +29,6 @@ export function QuickHighlights({
       label: "Projects",
       value: formatCount(projects.length, true),
       note: "End-to-End Projects",
-    },
-    {
-      label: "Experience",
-      value: `${Math.max(2, Math.floor(experience.length / 2))}+`,
-      note: "Years in Tech",
     },
     {
       label: "Current Focus",

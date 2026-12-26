@@ -52,12 +52,7 @@ export type AchievementsContent = {
 
 export type SiteCopy = {
   navigation: { brandMeta: string };
-  home: {
-    heroPill: string;
-    skillsEyebrow: string;
-    skillsTitle: string;
-    skillsDescription: string;
-  };
+  home: { heroPill: string };
   journey: {
     eyebrow: string;
     title: string;
@@ -66,7 +61,6 @@ export type SiteCopy = {
   };
   pages: {
     projects: { description: string };
-    contact: { eyebrow: string; title: string; description: string };
     journey: { eyebrow: string; title: string; description: string };
   };
   footer: { title: string; copyright: string };
@@ -83,7 +77,5 @@ export type PortfolioDocument = {
   profile: unknown;
   projects: unknown;
   publications: unknown;
-  experience: unknown;
-  skills: unknown;
   blogs: unknown;
 };

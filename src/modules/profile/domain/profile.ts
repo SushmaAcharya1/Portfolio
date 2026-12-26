@@ -5,12 +5,8 @@ export type SocialLink = {
 
 export type Profile = {
   name: string;
-  title: string;
   location: string;
   summary: string;
-  email: string;
-  availability: string;
-  highlights: string[];
   social_links: SocialLink[];
 };
 

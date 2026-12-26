@@ -81,7 +81,6 @@ a {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
-textarea:focus-visible,
 select:focus-visible {
   outline: 2px solid var(--text) !important;
   outline-offset: 3px;
@@ -189,7 +188,7 @@ select:focus-visible {
   padding: clamp(1.25rem, 2.4vw, 2rem);
 }
 
-.card, .note, .form-card, .prose-card, .project-card, .blog-card, .achievement-card, .journey-step__content, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
+.card, .note, .prose-card, .project-card, .blog-card, .achievement-card, .journey-step__content, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
   border: 1px solid var(--line) !important;
   border-radius: 8px;
   background-color: var(--surface) !important;
@@ -209,7 +208,7 @@ select:focus-visible {
   gap: 0.8rem;
 }
 
-.card:hover, .note:hover, .form-card:hover, .prose-card:hover {
+.card:hover, .note:hover, .prose-card:hover {
   transform: none !important;
 }
 
@@ -538,7 +537,6 @@ select:focus-visible {
 
 .input,
 input,
-textarea,
 select {
   min-height: 42px;
   border: 1px solid var(--line) !important;
@@ -548,8 +546,7 @@ select {
   padding: 0.65rem 0.75rem;
 }
 
-input::placeholder,
-textarea::placeholder {
+input::placeholder {
   color: var(--text-soft) !important;
 }
 
@@ -735,7 +732,7 @@ textarea::placeholder {
   padding: clamp(var(--space-5), 2.8vw, 2.25rem);
 }
 
-.section:not(.contact-layout) > * + *,
+.section > * + *,
 .project-detail > * + * {
   margin-block-start: var(--space-4);
 }
@@ -813,7 +810,7 @@ textarea::placeholder {
   gap: var(--space-3);
 }
 
-.card, .note, .form-card, .prose-card, .project-card, .blog-card, .achievement-card, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
+.card, .note, .prose-card, .project-card, .blog-card, .achievement-card, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
   padding: var(--space-4);
 }
 
@@ -829,8 +826,7 @@ textarea::placeholder {
 
 .project-card__meta,
 .badge-row,
-.button-row,
-.social-links {
+.button-row {
   gap: var(--space-2);
 }
 
@@ -865,32 +861,8 @@ textarea::placeholder {
   margin: 0;
 }
 
-.filter-bar, .contact-layout {
+.filter-bar {
   gap: var(--space-4);
-}
-
-.contact-layout {
-  gap: clamp(var(--space-5), 3vw, 2.5rem);
-}
-
-.contact-layout > div:first-child {
-  margin: 0;
-}
-
-.contact-layout > div:first-child > * + * {
-  margin-block-start: var(--space-3);
-}
-
-.contact-layout .section-heading {
-  margin: 0;
-}
-
-.form-card {
-  gap: var(--space-3);
-}
-
-.form-card label {
-  gap: var(--space-1);
 }
 
 .about-journey-panel {
@@ -982,15 +954,6 @@ textarea::placeholder {
   margin-bottom: var(--space-2);
 }
 
-.skills-preview .stack-list {
-  margin-top: var(--space-4);
-}
-
-.skills-preview .stack-list li {
-  gap: var(--space-3);
-  padding-top: var(--space-2);
-}
-
 .empty-state {
   padding: var(--space-5);
 }
@@ -1021,12 +984,8 @@ textarea::placeholder {
     gap: var(--space-5);
   }
 
-  .card, .note, .form-card, .prose-card, .project-card, .blog-card, .achievement-card, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
+  .card, .note, .prose-card, .project-card, .blog-card, .achievement-card, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
     padding: var(--space-3);
-  }
-
-  .contact-layout {
-    gap: var(--space-5);
   }
 
   .achievements-layout {

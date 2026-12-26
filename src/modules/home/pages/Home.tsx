@@ -1,4 +1,3 @@
-import { getExperience } from "../../experience/index";
 import { getProjects } from "../../projects/index";
 import { getProfile } from "../../profile/index";
 import { getPublications } from "../../publications/index";
@@ -15,9 +14,8 @@ export function Home() {
   const profile = readSafely(getProfile);
   const projects = readSafely(getProjects);
   const publications = readSafely(getPublications);
-  const experience = readSafely(getExperience);
 
-  if (profile.error || projects.error || publications.error || experience.error || !profile.data || !projects.data || !publications.data || !experience.data) {
+  if (profile.error || projects.error || publications.error || !profile.data || !projects.data || !publications.data) {
     return (
       <div className="page">
         <EmptyState
@@ -31,7 +29,7 @@ export function Home() {
   return (
     <div className="page landing-page">
       <Hero profile={profile.data} />
-      <QuickHighlights experience={experience.data} projects={projects.data} publications={publications.data} />
+      <QuickHighlights projects={projects.data} publications={publications.data} />
       <div className="landing-about">
         <AboutJourney />
         <AboutLessons />

@@ -327,107 +327,21 @@
         "brandMeta": "Computer Engineer • Researcher"
       },
       "home": {
-        "heroEyebrow": "Portfolio",
-        "heroPill": "Open for selected collaborations",
-        "heroPrimaryAction": "Explore Projects",
-        "heroSecondaryAction": "Start a Conversation",
-        "heroPanelLabel": "Based in",
-        "heroPanelChip": "Independent",
-        "heroSignature": "My current focus is computational social science research, building on experience in computer engineering, data analytics, backend development, and applied AI.",
-        "aboutEyebrow": "About",
-        "aboutTitle": "Tracing the journey from computer engineering and research into computational social science.",
-        "aboutNoteLabel": "Current direction",
-        "highlightsEyebrow": "Snapshot",
-        "highlightsTitle": "A quick view of the work so far.",
-        "highlightsDescription": "The combination matters most: computer engineering, data analysis, AI, and research discipline working together.",
-        "highlightsItems": [
-          {
-            "value": "1+",
-            "label": "Research publication"
-          },
-          {
-            "value": "1",
-            "label": "International presentation"
-          },
-          {
-            "value": "6+",
-            "label": "Technical projects"
-          },
-          {
-            "value": "4",
-            "label": "Experience chapters"
-          },
-          {
-            "value": "Computational",
-            "label": "Social Science Research"
-          },
-          {
-            "value": "AI • Backend • Research",
-            "label": "Supporting strengths"
-          }
-        ],
-        "featuredEyebrow": "Selected Work",
-        "featuredTitle": "Featured work across data, AI, backend projects, and research.",
-        "featuredDescription": "Selected projects showing how data analysis, engineering, and research come together in my work.",
-        "skillsEyebrow": "Strengths",
-        "skillsTitle": "A profile shaped by backend development, analytics, and research.",
-        "skillsDescription": "The technical tools and research habits I bring to questions about people and society.",
-        "exploreEyebrow": "Browse the Work",
-        "exploreTitle": "A personal portfolio should feel like an invitation, not a brochure.",
-        "exploreDescription": "Explore the project work, research background, technical experience, or writing.",
-        "exploreCards": [
-          {
-            "kicker": "01",
-            "title": "Research",
-            "description": "Research and publications shaped by curiosity about people, technology, and society.",
-            "to": "/publications"
-          },
-          {
-            "kicker": "02",
-            "title": "Projects",
-            "description": "Research, analytics, backend, and portfolio work that show how the path evolved.",
-            "to": "/projects"
-          },
-          {
-            "kicker": "03",
-            "title": "Research",
-            "description": "Publications and inquiry-driven work that shaped my analytical habits.",
-            "to": "/publications"
-          },
-          {
-            "kicker": "04",
-            "title": "Writing",
-            "description": "Notes on research, AI workflows, and computational social science.",
-            "to": "/blog"
-          }
-        ],
-        "ctaEyebrow": "Next Step",
-        "ctaTitle": "My current focus is computational social science research.",
-        "ctaDescription": "I’m interested in research that uses data and technology to better understand people, behavior, and society.",
-        "ctaButton": "Get in Touch"
+        "heroPill": "Open for selected collaborations"
       },
-      "about": {
-        "educationEyebrow": "Education",
-        "educationTitle": "An engineering foundation strengthened by research and continuous learning.",
-        "educationItems": [
-          {
-            "institution": "Bachelor of Computer Engineering",
-            "detail": "Built a foundation in programming, software engineering, databases, networking, and analytical problem solving through formal engineering study."
-          },
-          {
-            "institution": "Research and Continuous Learning",
-            "detail": "Extended that foundation through academic research, data analytics, backend projects, and applied AI."
-          }
-        ],
-        "timelineEyebrow": "Timeline",
-        "timelineTitle": "Recent chapters in the work.",
-        "interestsEyebrow": "Interests",
-        "interestsTitle": "What I’m excited to keep exploring next.",
-        "interestsItems": [
-          "Computational social science research on people, behavior, and technology.",
-          "AI-assisted work, prompt search, and data-informed research methods.",
-          "Research where analytics, engineering, and communication overlap."
-        ]
+      "pages": {
+        "projects": {
+          "description": "Browse by technology, topic, or project name."
+        },
+        "journey": {
+          "eyebrow": "Journey",
+          "title": "A timeline connecting engineering, research, and computational social science.",
+          "description": "A quick way to understand how the story has evolved over time."
+        }
+      },
+      "footer": {
+        "title": "Sushma Portfolio",
+        "copyright": "All rights reserved."
       },
       "journey": {
         "eyebrow": "Journey",
@@ -460,67 +374,33 @@
             "detail": "Connecting computer engineering, data analysis, and AI with research on people, behavior, and society."
           }
         ]
-      },
-      "pages": {
-        "projects": {
-          "eyebrow": "Projects",
-          "title": "Projects",
-          "description": "Browse by technology, topic, or project name."
-        },
-        "skills": {
-          "eyebrow": "Skills",
-          "title": "A toolkit shaped by engineering, research, analytics, and continuous learning."
-        },
-        "blog": {
-          "eyebrow": "Blog",
-          "title": "Things that I learned along with"
-        },
-        "contact": {
-          "eyebrow": "Contact",
-          "title": "Let’s build something thoughtful.",
-          "description": "If you have a project, role, or collaboration in mind, send a note."
-        },
-        "journey": {
-          "eyebrow": "Journey",
-          "title": "A timeline connecting engineering, research, and computational social science.",
-          "description": "A quick way to understand how the story has evolved over time."
-        },
-        "achievements": {
-          "eyebrow": "Achievements",
-          "title": "Recognition, milestones, and markers of steady progress.",
-          "description": "A focused view of academic, research, and professional milestones."
-        }
-      },
-      "footer": {
-        "title": "Sushma Portfolio",
-        "copyright": "All rights reserved."
       }
     }
   },
   "profile": {
     "name": "Sushma Acharya",
-    "title": "Computer Engineer | Computational Social Science Researcher",
     "location": "Kathmandu, Nepal",
     "summary": "I am a computer engineer with experience across academic research, data analytics, backend development, and applied AI. My current focus is computational social science research, using data and technology to understand people, behavior, and society.",
-    "email": "hello@sushma.dev",
-    "availability": "Open to computational social science research and data-focused collaborations.",
-    "highlights": [
-      "Combines research discipline with analytical and computational methods.",
-      "Connects backend understanding with data-driven inquiry into digital behavior.",
-      "Interested in computational social science, AI, and research workflows."
-    ],
     "social_links": [
       {
         "label": "GitHub",
-        "url": "https://github.com/"
+        "url": "https://github.com/Sushmaac777/"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0009-0008-2691-101X"
       },
       {
         "label": "LinkedIn",
-        "url": "https://linkedin.com/"
+        "url": "https://www.linkedin.com/in/sushmaacharyaa/"
       },
       {
-        "label": "Email",
-        "url": "mailto:hello@sushma.dev"
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=qXZWyCEAAAAJ"
+      },
+      {
+        "label": "Gmail",
+        "url": "mailto:sushma.acharya5858@gmail.com"
       }
     ]
   },
@@ -684,123 +564,6 @@
         "AI",
         "Research",
         "Prompt Engineering"
-      ]
-    }
-  ],
-  "experience": [
-    {
-      "role": "Researcher",
-      "company": "Academic Research Projects",
-      "period": "2023 - Present",
-      "summary": "Worked on research related to social media, well-being, analytics, and digital behavior, including publication and international presentation.",
-      "highlights": [
-        "Co-authored research and presented findings in an academic setting.",
-        "Strengthened skills in analysis, evidence handling, writing, and structured thinking."
-      ],
-      "technologies": [
-        "Research Methods",
-        "Data Analysis",
-        "Academic Writing",
-        "Visualization"
-      ]
-    },
-    {
-      "role": "Backend Development Contributor",
-      "company": "Project-based Work",
-      "period": "2023 - 2025",
-      "summary": "Built backend logic and data workflows through academic and independent software projects, developing a practical understanding of APIs, databases, and data workflows.",
-      "highlights": [
-        "Implemented service logic and data handling for structured applications.",
-        "Learned to view reliability from the system side as well as from the user side."
-      ],
-      "technologies": [
-        "Python",
-        "FastAPI",
-        "SQL",
-        "Git"
-      ]
-    },
-    {
-      "role": "Volunteer and Team Contributor",
-      "company": "Student and Community Initiatives",
-      "period": "2021 - 2024",
-      "summary": "Contributed to collaborative and volunteer efforts that strengthened communication, coordination, and accountability in group work.",
-      "highlights": [
-        "Supported planning and teamwork across shared responsibilities.",
-        "Built patience, clarity, and responsibility that now support my research and collaborative work."
-      ],
-      "technologies": [
-        "Communication",
-        "Documentation",
-        "Coordination"
-      ]
-    }
-  ],
-  "skills": [
-    {
-      "name": "Programming and Backend",
-      "description": "Engineering foundations for building data and research workflows.",
-      "items": [
-        {
-          "name": "Python",
-          "level": 84
-        },
-        {
-          "name": "FastAPI",
-          "level": 80
-        },
-        {
-          "name": "SQL",
-          "level": 78
-        },
-        {
-          "name": "Git and GitHub",
-          "level": 75
-        }
-      ]
-    },
-    {
-      "name": "AI, Data, and Research",
-      "description": "A blend of research discipline, analytics, and curiosity about AI-assisted workflows.",
-      "items": [
-        {
-          "name": "Data Analytics",
-          "level": 82
-        },
-        {
-          "name": "Machine Learning",
-          "level": 74
-        },
-        {
-          "name": "Research Writing",
-          "level": 86
-        },
-        {
-          "name": "Data Visualization",
-          "level": 72
-        }
-      ]
-    },
-    {
-      "name": "Tools and Workflow",
-      "description": "Practical tools I use for analysis, project work, and research.",
-      "items": [
-        {
-          "name": "Jupyter",
-          "level": 80
-        },
-        {
-          "name": "VS Code",
-          "level": 88
-        },
-        {
-          "name": "Pandas",
-          "level": 82
-        },
-        {
-          "name": "Scikit-learn",
-          "level": 74
-        }
       ]
     }
   ],

@@ -17,11 +17,9 @@ const routes = [
   "/projects",
   ...snapshot.projects.map((project) => `/projects/${project.slug}`),
   "/publications",
-  "/skills",
   "/achievements",
   "/blog",
   ...snapshot.blogs.map((blog) => `/blog/${blog.slug}`),
-  "/contact",
 ];
 
 const vite = await createServer({
