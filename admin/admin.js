@@ -2,16 +2,17 @@
 
 (() => {
   const $ = (id) => document.getElementById(id);
-  const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+  const local = false;
   const state = {
     mode: local ? "local" : "github", schema: null, config: null,
     content: null, saved: null, revision: "", csrf: "", token: "",
     repository: "", branch: "", section: "dashboard", busy: false, dirty: false,
-    session: null, username: "", fieldId: 0,
+    session: null, username: "", fieldId: 0, invalidFields: new Set(),
   };
   const imagePreviews = new Map();
   const descriptions = {
     settings: "The name, navigation identity, and footer shared across your pages.",
+    content: "Edit the page copy, About sections, and achievement details.",
     profile: "Your introduction, contact details, photo, and social links.",
     home: "Update your headline, highlights, services, and invitation to connect.",
     about: "Tell your story and manage your education, strengths, and next steps.",
@@ -50,9 +51,9 @@
     }
   }
   function markDirty() {
-    state.dirty = JSON.stringify(state.content) !== state.saved;
-    $("save").disabled = state.busy || !state.dirty;
-    $("save-state").textContent = state.dirty ? "Unsaved changes" : "All changes saved";
+    state.dirty = JSON.stringify(state.content) !== state.saved || state.invalidFields.size > 0;
+    $("save").disabled = state.busy || !state.dirty || state.invalidFields.size > 0;
+    $("save-state").textContent = state.invalidFields.size ? "Fix invalid JSON" : state.dirty ? "Unsaved changes" : "All changes saved";
   }
   function getAt(path) { return path.reduce((value, key) => value[key], state.content); }
   function setAt(path, value) {
@@ -75,6 +76,9 @@
     } else if (schema.type === "array") {
       if (!Array.isArray(value) || value.length > (schema.maxItems || 200)) throw new Error(`${path}: too many items or invalid list.`);
       value.forEach((child) => validateShape(child, schema.item, path));
+    } else if (schema.type === "json") {
+      if (value === null || typeof value !== "object") throw new Error(`${path}: enter a JSON object or list.`);
+      if (JSON.stringify(value).length > 2_000_000) throw new Error(`${path}: this section is too large.`);
     } else if (schema.type === "number") {
       if (!Number.isFinite(value) || value < 0 || value > 100) throw new Error(`${path}: enter a number between 0 and 100.`);
     } else if (schema.type === "boolean") {
@@ -97,6 +101,7 @@
   function validateDocument() {
     validateShape(state.content, state.schema);
     for (const group of ["projects", "blogs", "customPages"]) {
+      if (!Array.isArray(state.content[group])) continue;
       const seen = new Set();
       for (const item of state.content[group]) {
         if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.slug) || item.slug.length > 100) {
@@ -106,6 +111,7 @@
         seen.add(item.slug);
       }
     }
+    if (state.invalidFields.size) throw new Error("Fix the invalid JSON section before saving.");
     if (!/^[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+$/.test(state.content.profile.email)) {
       throw new Error("Profile: enter a valid email address.");
     }
@@ -161,6 +167,7 @@
       if (file.encoding !== "base64") file = await github(repositoryPath() + "/git/blobs/" + file.sha);
       state.content = JSON.parse(decode64(file.content));
     }
+    state.invalidFields.clear();
     validateDocument();
     state.saved = JSON.stringify(state.content);
     state.dirty = false;
@@ -226,6 +233,29 @@
   }
   function field(schema, path, initial, expanded = false) {
     const key = path.at(-1);
+    if (schema.type === "json") {
+      const wrapper = element("div", { class: "field field-wide" });
+      const id = "edit-field-" + ++state.fieldId;
+      wrapper.append(element("label", { for: id }, schema.label));
+      const input = element("textarea", { id, rows: "20", spellcheck: "false" });
+      const pathKey = JSON.stringify(path);
+      input.value = JSON.stringify(initial, null, 2);
+      input.addEventListener("input", () => {
+        try {
+          const value = JSON.parse(input.value);
+          validateShape(value, schema, schema.label);
+          state.invalidFields.delete(pathKey);
+          input.removeAttribute("aria-invalid");
+          setAt(path, value);
+        } catch (error) {
+          state.invalidFields.add(pathKey);
+          input.setAttribute("aria-invalid", "true");
+          markDirty();
+        }
+      });
+      wrapper.append(input, element("p", { class: "help" }, "Edit this section as JSON. Keep its existing field names and types. Save is disabled until the JSON is valid."));
+      return wrapper;
+    }
     if (schema.type === "object") {
       const wrapper = element("div", { class: "object-fields" });
       for (const [name, child] of Object.entries(schema.fields)) {
@@ -342,11 +372,14 @@
     if (state.section === "dashboard") {
       heading.append(element("p", { class: "eyebrow" }, "Your portfolio"), element("h1", {}, "Make it yours."), element("p", {}, "Everything you need to keep your website current, in one place."));
       const stats = element("div", { class: "dashboard-grid" });
-      for (const [count, label] of [[state.content.blogs.filter(b => b.status === "published").length, "Published posts"], [state.content.blogs.filter(b => b.status === "draft").length, "Draft posts"], [state.content.projects.length, "Projects"]]) {
+      const blogs = Array.isArray(state.content.blogs) ? state.content.blogs : [];
+      const published = blogs.some((blog) => "status" in blog) ? blogs.filter((blog) => blog.status === "published").length : blogs.length;
+      const drafts = blogs.filter((blog) => blog.status === "draft").length;
+      for (const [count, label] of [[published, "Published posts"], [drafts, "Draft posts"], [state.content.projects.length, "Projects"]]) {
         const card = element("div", { class: "stat-card" }); card.append(element("strong", {}, count), element("p", {}, label)); stats.append(card);
       }
       const welcome = element("section", { class: "welcome-panel" });
-      welcome.append(element("h2", {}, "What would you like to share?"), element("p", {}, "Choose a section to edit your content. Save changes to update the website. A blog post stays off the public pages until you publish it."));
+      welcome.append(element("h2", {}, "What would you like to share?"), element("p", {}, "Choose a section to edit. Saving commits the content to GitHub and starts a new Pages build."));
       const actions = element("div", { class: "button-row" });
       actions.append(button("Manage blog posts", () => { state.section = "blogs"; renderNavigation(); renderEditor(); }, "primary"), button("Edit my profile", () => { state.section = "profile"; renderNavigation(); renderEditor(); }));
       welcome.append(actions); main.append(heading, stats, welcome);
@@ -367,7 +400,7 @@
     if (state.dirty && !confirm("Sign out and discard unsaved changes?")) return;
     try { if (state.mode === "local") await localRequest("logout", {}); }
     catch (error) { if (error.status !== 401) { notice(error.message, true); return; } }
-    state.token = ""; state.csrf = ""; state.content = null; state.saved = null; state.dirty = false;
+    state.token = ""; state.csrf = ""; state.content = null; state.saved = null; state.dirty = false; state.invalidFields.clear();
     $("editor").replaceChildren(); $("section-nav").replaceChildren();
     for (const url of imagePreviews.values()) URL.revokeObjectURL(url);
     imagePreviews.clear();
@@ -409,7 +442,7 @@
       $("repository").value = state.config.repository; $("branch").value = state.config.branch;
       $("github-token").required = true; $("username").required = false; $("password").required = false;
       $("login-submit").textContent = "Connect securely";
-      $("connection-help").textContent = "Posts marked Draft are excluded from the website. Draft source text is stored in your repository and is readable if that repository is public.";
+      $("connection-help").textContent = "Saving commits the public content file to this repository and starts a Pages rebuild. Everything in this file is visible on the website.";
     }
     $("login-form").hidden = false;
   }
@@ -449,7 +482,7 @@
       const content = JSON.parse(await file.text());
       validateShape(content, state.schema);
       if (!confirm("Replace the editor content with this backup? Save changes to apply it to the website.")) return;
-      state.content = content; markDirty(); renderNavigation(); renderEditor(); notice("Backup imported into the editor. Review it, then save.");
+      state.content = content; state.invalidFields.clear(); markDirty(); renderNavigation(); renderEditor(); notice("Backup imported into the editor. Review it, then save.");
     } catch (error) { notice(error.message, true); }
     finally { event.target.value = ""; }
   });

@@ -1,6 +1,6 @@
 # Sushma Acharya Portfolio
 
-The GitHub Pages site is the HTML and CSS rendering of the React/Vite design used on the local site. The build writes complete pages for each route and removes the JavaScript bundle before deployment.
+The public pages are pre-rendered HTML and CSS from the React/Vite design used on the local site. The separate `/admin/` page uses JavaScript to save content through GitHub’s API; Pages does not run a Python backend.
 
 ## Local preview
 
@@ -19,6 +19,6 @@ The `Publish portfolio` workflow builds the HTML/CSS artifact and deploys it whe
 - Repository: <https://github.com/Sushmaac777/prot>
 - Website: <https://sushmaac777.github.io/prot/>
 
-To update public content, edit `frontend/src/data/portfolio-public.json`, commit the change, and push to `main`. The contact form opens an email draft. The backend admin editor is not part of the Pages site.
+Open the hosted website’s `/admin/` page to edit content. Create a fine-grained GitHub token scoped to this repository with **Contents: read and write**, then connect it in the editor. The token stays in memory until sign-out or closing the tab. Saving commits `frontend/src/data/portfolio-public.json` to `main`; the Pages workflow rebuilds the site. The contact form opens an email draft.
 
 The old CMS renderer and local backend files remain in the repository but are not used by the GitHub Pages workflow.
