@@ -55,7 +55,7 @@ This version uses a GitHub Actions build so drafts and local account files are e
 3. Run the **Publish portfolio** workflow from the Actions tab, or push a new commit.
 4. Wait for the deployment to succeed. The Pages settings show the actual website URL.
 
-The current configuration targets `Sushmaac777/Personal-build` on `main`. Its expected address is <https://sushmaac777.github.io/Personal-build/>; adding the workflow does not itself enable or confirm hosting. Keep the repository's existing visibility. GitHub Pages availability for a private repository depends on your GitHub plan.
+The current configuration targets `Sushmaac777/prot` on `main`. Its expected address is <https://sushmaac777.github.io/prot/>. Enable GitHub Actions as the Pages source in repository settings.
 
 Use the included Actions workflow instead of publishing the repository root directly. Only its `_site` artifact is deployed. See [GitHub's custom workflow instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
@@ -65,7 +65,7 @@ Open the hosted website's `/admin/` page. Because GitHub Pages cannot run a pass
 
 1. Create a **fine-grained personal access token** under GitHub **Settings → Developer settings → Personal access tokens**.
 2. Limit its repository access to this portfolio repository. Set **Repository permissions → Contents → Read and write** and choose an expiration.
-3. Enter `Sushmaac777/Personal-build`, branch `main`, and the token in the hosted admin.
+3. Enter `Sushmaac777/prot`, branch `main`, and the token in the hosted admin.
 4. Edit and save. Each save commits the content to GitHub; the Pages workflow then rebuilds and deploys the website. Follow **View progress** to check the deployment.
 
 The token is held in memory, cleared on sign-out, and never put into local storage or committed. Closing or refreshing the tab requires connecting again. Do not enter your GitHub password. Restricted or protected branches may reject direct commits; use a branch on which your account and token can write, and align the workflow's branch trigger.
