@@ -4,6 +4,7 @@ import { Layout } from "./components/Layout";
 import { Achievements } from "../achievements/index";
 import { Blog } from "../blog/index";
 import { BlogDetailsPage } from "../blog/index";
+import { CvPage } from "../cv/index";
 import { Home } from "../home/index";
 import { Journey } from "../journey/index";
 import { NotFound } from "./pages/NotFound";
@@ -24,6 +25,7 @@ export function AppRoutes() {
         <Route element={<Achievements />} path="achievements" />
         <Route element={<Blog />} path="blog" />
         <Route element={<BlogDetailsPage />} path="blog/:slug" />
+        <Route element={<CvPage />} path="cv" />
       </Route>
       <Route element={<NotFound />} path="*" />
     </Routes>

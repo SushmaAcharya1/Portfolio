@@ -19,6 +19,7 @@ const routes = [
   "/publications",
   "/achievements",
   "/blog",
+  "/cv",
   ...snapshot.blogs.map((blog) => `/blog/${blog.slug}`),
 ];
 
