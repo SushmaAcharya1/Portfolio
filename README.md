@@ -13,14 +13,14 @@ npm run dev
 
 The project is a modular monolith. Business areas live under `src/modules/` (`profile`, `projects`, `publications`, `blog`, `journey`, `achievements`, `cv`, `home`, `site`, and `content`). Modules expose their public interface from `index.ts`; other modules import through that entry point. Cross-cutting UI, theme, hooks, and generic utilities live under `src/shared/` and are exported by `shared/index.ts`. The content editor is in `src/modules/admin/` and is copied to `/admin/` in the static build.
 
-The app entry and provider wiring stay in `src/App.tsx`; route registration lives in the `site` module. The Vite app, build scripts, and GitHub Pages workflow run from the project root. The Pages build targets `/prot/`, and the admin editor saves to `Sushmaac777/prot` on `main`. There is no runtime backend; the admin editor saves content directly to GitHub’s API.
+The app entry and provider wiring stay in `src/App.tsx`; route registration lives in the `site` module. The Vite app, build scripts, and GitHub Pages workflow run from the project root. The Pages build targets `/Protofolio/`, and the admin editor saves to `Sushmaac777/Protofolio` on `main`. There is no runtime backend; the admin editor saves content directly to GitHub’s API.
 
 ## Publish on GitHub Pages
 
 The `Publish portfolio` workflow builds the HTML/CSS artifact and deploys it whenever `main` changes. The Pages source is GitHub Actions.
 
-- Repository: <https://github.com/Sushmaac777/prot>
-- Website: <https://sushmaac777.github.io/prot/>
+- Repository: <https://github.com/Sushmaac777/Protofolio>
+- Website: <https://sushmaac777.github.io/Protofolio/>
 
 Open the hosted website’s `/admin/` page to edit content. Create a fine-grained GitHub token scoped to this repository with **Contents: read and write**, then connect it in the editor. The token stays in memory until sign-out or closing the tab. Saving commits `src/modules/content/data/portfolio-public.json` to `main`; the Pages workflow rebuilds the site.
 

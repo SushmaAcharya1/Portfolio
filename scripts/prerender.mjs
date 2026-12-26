@@ -8,7 +8,7 @@ import { createServer } from "vite";
 
 const root = process.cwd();
 const output = path.join(root, "dist");
-const base = "/prot";
+const base = "/Protofolio";
 const snapshot = JSON.parse(await readFile(path.join(root, "src/modules/content/data/portfolio-public.json"), "utf8"));
 const routes = [
   "/",
