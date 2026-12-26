@@ -547,7 +547,6 @@
         "Jupyter",
         "Machine Learning"
       ],
-      "featured": true,
       "links": [
         {
           "label": "Project Notes",
@@ -573,7 +572,6 @@
         "Data Visualization",
         "Analytics"
       ],
-      "featured": true,
       "links": [
         {
           "label": "Case Study",
@@ -598,7 +596,6 @@
         "Statistics",
         "Academic Writing"
       ],
-      "featured": true,
       "links": [
         {
           "label": "Research Summary",
@@ -624,7 +621,6 @@
         "Visualization",
         "AI"
       ],
-      "featured": false,
       "links": [
         {
           "label": "Research Notes",
@@ -646,7 +642,6 @@
         "CSS",
         "Vite"
       ],
-      "featured": false,
       "links": [
         {
           "label": "Live Site",

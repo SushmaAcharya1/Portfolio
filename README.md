@@ -20,5 +20,3 @@ The `Publish portfolio` workflow builds the HTML/CSS artifact and deploys it whe
 - Website: <https://sushmaac777.github.io/prot/>
 
 Open the hosted website’s `/admin/` page to edit content. Create a fine-grained GitHub token scoped to this repository with **Contents: read and write**, then connect it in the editor. The token stays in memory until sign-out or closing the tab. Saving commits `frontend/src/data/portfolio-public.json` to `main`; the Pages workflow rebuilds the site. The contact form opens an email draft.
-
-The old CMS renderer and local backend files remain in the repository but are not used by the GitHub Pages workflow.

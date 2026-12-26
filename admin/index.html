@@ -27,14 +27,7 @@
         <h2 id="login-title">Welcome back.</h2>
         <p id="login-description">Checking your connection…</p>
         <form id="login-form" hidden>
-          <div id="local-fields">
-            <label for="username">Username</label>
-            <input id="username" name="username" autocomplete="username" minlength="3" maxlength="60">
-            <label for="password">Password</label>
-            <input id="password" name="password" type="password" autocomplete="current-password" maxlength="256">
-            <p id="password-help" class="help" hidden>Choose at least 12 characters. This account is for the local admin on this computer.</p>
-          </div>
-          <div id="github-fields" hidden>
+          <div id="github-fields">
             <label for="repository">GitHub repository</label>
             <input id="repository" name="repository" placeholder="owner/repository" autocomplete="off">
             <label for="branch">Branch</label>
@@ -64,16 +57,8 @@
         </header>
         <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
         <main id="editor" tabindex="-1"></main>
-        <footer class="editor-footer"><span id="save-state">All changes saved</span><button id="reload" class="quiet">Reload saved content</button><button id="change-password" class="quiet">Change password</button><label class="quiet import-label" for="import-file">Import backup<input id="import-file" type="file" accept=".json,application/json" hidden></label></footer>
+        <footer class="editor-footer"><span id="save-state">All changes saved</span><button id="reload" class="quiet">Reload saved content</button><label class="quiet import-label" for="import-file">Import backup<input id="import-file" type="file" accept=".json,application/json" hidden></label></footer>
       </div>
     </div>
-    <dialog id="preview-dialog"><button class="dialog-close quiet" id="close-preview">Close preview ×</button><article id="preview-content"></article></dialog>
-    <dialog id="password-dialog">
-      <h2>Change your local password</h2>
-      <form id="password-form"><label for="current-password">Current password</label><input id="current-password" type="password" autocomplete="current-password" required>
-      <label for="new-password">New password</label><input id="new-password" type="password" autocomplete="new-password" minlength="12" maxlength="256" required>
-      <p class="help">Use at least 12 characters. You’ll be signed out after changing it.</p><p id="password-error" class="error" role="alert"></p>
-      <div class="button-row"><button type="submit" class="primary">Update password</button><button id="cancel-password" type="button" class="secondary">Cancel</button></div></form>
-    </dialog>
   </body>
 </html>

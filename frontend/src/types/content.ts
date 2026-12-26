@@ -209,5 +209,3 @@ export type PortfolioContentMap = {
   achievements: AchievementsContent;
   siteCopy: SiteCopy;
 };
-
-export type PortfolioContentKey = keyof PortfolioContentMap;

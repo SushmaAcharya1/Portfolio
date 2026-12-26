@@ -3,21 +3,16 @@ import { useParams } from "react-router-dom";
 import { getBlogBySlug } from "../api/blogs";
 import { BlogDetails } from "../components/blogs/BlogDetails";
 import { EmptyState } from "../components/common/EmptyState";
-import { Loader } from "../components/common/Loader";
 import { useFetch } from "../hooks/useFetch";
 
 export function BlogDetailsPage() {
   const { slug = "" } = useParams();
-  const { data, loading, error } = useFetch(() => getBlogBySlug(slug), [slug]);
-
-  if (loading) {
-    return <Loader label="Loading article" />;
-  }
+  const { data, error } = useFetch(() => getBlogBySlug(slug));
 
   if (error) {
     return (
       <div className="page">
-        <EmptyState title="Could not load article" message="The article details could not be loaded from the backend." />
+        <EmptyState title="Could not load article" message="The article details could not be loaded." />
       </div>
     );
   }

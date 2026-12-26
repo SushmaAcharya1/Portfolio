@@ -3,7 +3,6 @@ import { getProjects } from "../api/projects";
 import { getProfile } from "../api/profile";
 import { getPublications } from "../api/publications";
 import { EmptyState } from "../components/common/EmptyState";
-import { Loader } from "../components/common/Loader";
 import { AboutCapabilities } from "../components/about/AboutCapabilities";
 import { AboutJourney } from "../components/about/AboutJourney";
 import { AboutLessons } from "../components/about/AboutLessons";
@@ -18,16 +17,12 @@ export function Home() {
   const publications = useFetch(getPublications);
   const experience = useFetch(getExperience);
 
-  if (profile.loading || projects.loading || publications.loading || experience.loading) {
-    return <Loader label="Loading portfolio" />;
-  }
-
   if (profile.error || projects.error || publications.error || experience.error || !profile.data || !projects.data || !publications.data || !experience.data) {
     return (
       <div className="page">
         <EmptyState
           title="Could not load portfolio"
-          message="The homepage content could not be loaded from the backend right now."
+          message="The portfolio content could not be loaded right now."
         />
       </div>
     );

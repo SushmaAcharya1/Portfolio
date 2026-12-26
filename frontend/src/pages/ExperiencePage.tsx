@@ -1,22 +1,17 @@
 import { getExperience } from "../api/experience";
 import { EmptyState } from "../components/common/EmptyState";
-import { Loader } from "../components/common/Loader";
 import { ExperienceTimeline } from "../components/experience/Timeline";
 import { useContentValue } from "../hooks/useContentValue";
 import { useFetch } from "../hooks/useFetch";
 
 export function ExperiencePage() {
-  const { data, loading, error } = useFetch(getExperience);
+  const { data, error } = useFetch(getExperience);
   const copy = useContentValue("siteCopy");
-
-  if (loading) {
-    return <Loader label="Loading experience" />;
-  }
 
   if (error || !data) {
     return (
       <div className="page">
-        <EmptyState title="Could not load experience" message="The experience timeline could not be loaded from the backend." />
+        <EmptyState title="Could not load experience" message="The experience timeline could not be loaded." />
       </div>
     );
   }

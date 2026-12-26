@@ -2,7 +2,6 @@ import { useDeferredValue, useMemo, useState } from "react";
 
 import { getBlogs } from "../api/blogs";
 import { EmptyState } from "../components/common/EmptyState";
-import { Loader } from "../components/common/Loader";
 import { BlogCard } from "../components/blogs/BlogCard";
 import { Filter } from "../components/projects/Filter";
 import { useDebounce } from "../hooks/useDebounce";
@@ -10,7 +9,7 @@ import { useFetch } from "../hooks/useFetch";
 import { uniqueTags } from "../utils/helpers";
 
 export function Blog() {
-  const { data, loading, error } = useFetch(getBlogs);
+  const { data, error } = useFetch(getBlogs);
   const [query, setQuery] = useState("");
   const [activeTag, setActiveTag] = useState("");
   const debouncedQuery = useDebounce(query, 150);
@@ -31,14 +30,10 @@ export function Blog() {
     });
   }, [activeTag, data, deferredQuery]);
 
-  if (loading) {
-    return <Loader label="Loading articles" />;
-  }
-
   if (error || !data) {
     return (
       <div className="page">
-        <EmptyState title="Could not load articles" message="The blog content could not be loaded from the backend." />
+        <EmptyState title="Could not load articles" message="The blog content could not be loaded." />
       </div>
     );
   }

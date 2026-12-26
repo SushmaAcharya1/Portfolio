@@ -150,11 +150,7 @@ select:focus-visible {
   gap: 0.55rem;
 }
 
-.nav-cta,
-.landing-hero__primary,
-.btn--solid,
-button[type="submit"],
-.achievements-filter--active {
+.nav-cta, .btn--solid, button[type="submit"], .achievements-filter--active {
   border: 1px solid var(--text) !important;
   border-radius: 6px;
   background-color: var(--text) !important;
@@ -190,66 +186,34 @@ button[type="submit"],
   gap: clamp(1.2rem, 2.2vw, 1.8rem);
 }
 
-.section,
-.landing-hero,
-.achievements-section,
-.about-journey-panel,
-.cta-panel {
+.section, .landing-hero, .achievements-section, .about-journey-panel {
   border: 1px solid var(--line) !important;
   border-radius: 10px;
   background-color: var(--surface) !important;
   padding: clamp(1.25rem, 2.4vw, 2rem);
 }
 
-.card,
-.note,
-.form-card,
-.prose-card,
-.project-card,
-.blog-card,
-.publication-card,
-.skill-card,
-.experience-card,
-.achievement-card,
-.journey-step__content,
-.about-journey-card,
-.about-lesson-card,
-.about-capabilities-card,
-.about-next-card {
+.card, .note, .form-card, .prose-card, .project-card, .blog-card, .achievement-card, .journey-step__content, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
   border: 1px solid var(--line) !important;
   border-radius: 8px;
   background-color: var(--surface) !important;
   padding: 1rem;
 }
 
-.section-heading,
-.section-heading--experience-page,
-.section-heading--projects-page,
-.section-heading--blog-page {
+.section-heading, .section-heading--experience-page {
   max-width: 100%;
   margin-bottom: 1rem;
 }
 
-.section-heading h2,
-.cta-panel h2 {
+.section-heading h2 {
   margin: 0 0 0.5rem;
 }
 
-.grid,
-.copy-grid,
-.browse-deck__grid,
-.achievements-stats {
+.grid, .achievements-stats {
   gap: 0.8rem;
 }
 
-.featured-projects .project-card:nth-child(1),
-.featured-projects .project-card:nth-child(2),
-.featured-projects .project-card:hover,
-.browse-card:hover,
-.card:hover,
-.note:hover,
-.form-card:hover,
-.prose-card:hover {
+.card:hover, .note:hover, .form-card:hover, .prose-card:hover {
   transform: none !important;
 }
 
@@ -281,8 +245,7 @@ button[type="submit"],
   line-height: 1.08;
 }
 
-.landing-hero__title-accent,
-.landing-hero__title-underline {
+.landing-hero__title-accent {
   color: var(--text) !important;
   font-weight: 800 !important;
   text-decoration-color: var(--text) !important;
@@ -296,13 +259,7 @@ button[type="submit"],
   line-height: 1.7;
 }
 
-.landing-hero__actions {
-  gap: 0.65rem;
-}
-
-.landing-hero__primary,
-.landing-hero__secondary,
-.landing-hero__social {
+.landing-hero__secondary {
   min-height: 42px;
   border: 1px solid var(--text) !important;
   border-radius: 6px;
@@ -310,30 +267,14 @@ button[type="submit"],
   transition: background-color 160ms ease, color 160ms ease;
 }
 
-.landing-hero__secondary,
-.landing-hero__social {
+.landing-hero__secondary {
   background-color: var(--surface) !important;
   color: var(--text) !important;
 }
 
-.landing-hero__social {
-  width: 42px;
-  height: 42px;
-  padding: 0;
-}
-
-.landing-hero__primary:hover,
-.landing-hero__secondary:hover,
-.landing-hero__social:hover,
-.nav-cta:hover,
-.nav-theme:hover {
+.landing-hero__secondary:hover, .nav-cta:hover, .nav-theme:hover {
   transform: none;
   opacity: 0.78;
-}
-
-.landing-hero__scroll {
-  gap: 0.45rem;
-  color: var(--text-soft) !important;
 }
 
 .landing-hero__visual {
@@ -552,52 +493,6 @@ button[type="submit"],
   margin: 0;
 }
 
-.about-quote-banner {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: 0;
-  overflow: hidden;
-  border: 1px solid var(--line) !important;
-  border-radius: 8px;
-  padding: 1rem 1.2rem;
-  background-color: var(--surface-muted) !important;
-}
-
-.about-quote-banner__copy {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: flex-start;
-  gap: 0.7rem;
-  max-width: 68%;
-}
-
-.about-quote-banner__mark {
-  color: var(--text) !important;
-  font-weight: 700;
-}
-
-.about-quote-banner__copy p {
-  display: grid;
-  gap: 0.2rem;
-  margin: 0;
-}
-
-.about-quote-banner__copy strong {
-  color: var(--text) !important;
-}
-
-.about-quote-banner__scene {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  width: 42%;
-  height: 100%;
-  filter: grayscale(1);
-  pointer-events: none;
-}
-
 .landing-stats {
   border: 1px solid var(--line) !important;
   border-radius: 8px;
@@ -610,16 +505,7 @@ button[type="submit"],
   padding: 1rem;
 }
 
-.what-i-do__card {
-  min-height: 0;
-  gap: 0.65rem;
-  padding: 1rem;
-}
-
-.browse-card,
-.achievements-stat,
-.achievement-card,
-.achievements-quote {
+.achievements-stat, .achievement-card, .achievements-quote {
   min-height: 0;
 }
 
@@ -655,13 +541,7 @@ button[type="submit"],
   gap: 0.7rem;
 }
 
-.code-input {
-  min-height: 18rem;
-}
-
-.landing-stat__value,
-.highlight-stat__value,
-.achievements-stat__value {
+.landing-stat__value, .achievements-stat__value {
   color: var(--text) !important;
   font-size: var(--type-subheading) !important;
 }
@@ -793,11 +673,7 @@ textarea::placeholder {
     padding: 1rem 0 1.5rem;
   }
 
-  .section,
-  .landing-hero,
-  .achievements-section,
-  .about-journey-panel,
-  .cta-panel {
+  .section, .landing-hero, .achievements-section, .about-journey-panel {
     padding: 1.1rem;
   }
 
@@ -809,15 +685,6 @@ textarea::placeholder {
     padding-top: 1rem;
   }
 
-  .about-quote-banner__copy {
-    max-width: 78%;
-  }
-
-  .landing-hero__actions {
-    align-items: stretch;
-  }
-
-  .landing-hero__primary,
   .landing-hero__secondary {
     flex: 1 1 auto;
   }
@@ -874,13 +741,11 @@ textarea::placeholder {
   gap: clamp(1.75rem, 3vw, 2.5rem);
 }
 
-.section,
-.achievements-section,
-.cta-panel {
+.section, .achievements-section {
   padding: clamp(var(--space-5), 2.8vw, 2.25rem);
 }
 
-.section:not(.contact-layout):not(.browse-deck):not(.cta-panel) > * + *,
+.section:not(.contact-layout) > * + *,
 .project-detail > * + * {
   margin-block-start: var(--space-4);
 }
@@ -891,10 +756,6 @@ textarea::placeholder {
 
 .project-detail__body > * + * {
   margin-block-start: var(--space-3);
-}
-
-.cta-panel {
-  gap: var(--space-4);
 }
 
 .landing-hero {
@@ -945,12 +806,6 @@ textarea::placeholder {
   margin-bottom: 0;
 }
 
-.section-heading:not(.section-heading--experience-page):not(.section-heading--projects-page):not(.section-heading--blog-page),
-.section-heading--projects-page,
-.section-heading--blog-page {
-  margin-bottom: 0;
-}
-
 .section-heading > * + * {
   margin-block-start: var(--space-2);
 }
@@ -968,31 +823,11 @@ textarea::placeholder {
   gap: var(--space-3);
 }
 
-.grid,
-.copy-grid,
-.browse-deck__grid,
-.achievements-stats,
-.about-journey-panel__grid,
-.about-lessons-grid,
-.about-capabilities-grid,
-.about-next-grid {
+.grid, .achievements-stats, .about-journey-panel__grid, .about-lessons-grid, .about-capabilities-grid, .about-next-grid {
   gap: var(--space-3);
 }
 
-.card,
-.note,
-.form-card,
-.prose-card,
-.project-card,
-.blog-card,
-.publication-card,
-.skill-card,
-.experience-card,
-.achievement-card,
-.about-journey-card,
-.about-lesson-card,
-.about-capabilities-card,
-.about-next-card {
+.card, .note, .form-card, .prose-card, .project-card, .blog-card, .achievement-card, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
   padding: var(--space-4);
 }
 
@@ -1002,17 +837,7 @@ textarea::placeholder {
   margin-block-start: var(--space-2);
 }
 
-.card > h2,
-.card > h3,
-.card > p,
-.project-card > h3,
-.project-card > p,
-.blog-card > h3,
-.blog-card > p,
-.publication-card > h3,
-.publication-card > p,
-.prose-card > h1,
-.prose-card > p {
+.card > h2, .card > h3, .card > p, .project-card > h3, .project-card > p, .blog-card > h3, .blog-card > p, .prose-card > h1, .prose-card > p {
   margin-block: 0;
 }
 
@@ -1054,9 +879,7 @@ textarea::placeholder {
   margin: 0;
 }
 
-.filter-bar,
-.contact-layout,
-.admin-layout {
+.filter-bar, .contact-layout {
   gap: var(--space-4);
 }
 
@@ -1186,15 +1009,6 @@ textarea::placeholder {
   margin-bottom: var(--space-2);
 }
 
-.browse-deck {
-  gap: var(--space-5);
-}
-
-.browse-card {
-  gap: var(--space-3);
-  padding: var(--space-4);
-}
-
 .skills-preview .stack-list {
   margin-top: var(--space-4);
 }
@@ -1204,22 +1018,6 @@ textarea::placeholder {
   padding-top: var(--space-2);
 }
 
-.admin-dashboard,
-.admin-editor {
-  gap: var(--space-5);
-}
-
-.admin-sidebar,
-.admin-toolbar {
-  gap: var(--space-3);
-}
-
-.admin-editor__header,
-.admin-toolbar__actions {
-  gap: var(--space-3);
-}
-
-.loader,
 .empty-state {
   padding: var(--space-5);
 }
@@ -1241,11 +1039,7 @@ textarea::placeholder {
     gap: var(--space-5);
   }
 
-  .section,
-  .landing-hero,
-  .achievements-section,
-  .about-journey-panel,
-  .cta-panel {
+  .section, .landing-hero, .achievements-section, .about-journey-panel {
     gap: var(--space-3);
     padding: var(--space-4);
   }
@@ -1254,20 +1048,7 @@ textarea::placeholder {
     gap: var(--space-5);
   }
 
-  .card,
-  .note,
-  .form-card,
-  .prose-card,
-  .project-card,
-  .blog-card,
-  .publication-card,
-  .skill-card,
-  .experience-card,
-  .achievement-card,
-  .about-journey-card,
-  .about-lesson-card,
-  .about-capabilities-card,
-  .about-next-card {
+  .card, .note, .form-card, .prose-card, .project-card, .blog-card, .achievement-card, .about-journey-card, .about-lesson-card, .about-capabilities-card, .about-next-card {
     padding: var(--space-3);
   }
 
@@ -1291,11 +1072,7 @@ textarea::placeholder {
     gap: var(--space-4);
   }
 
-  .section,
-  .landing-hero,
-  .achievements-section,
-  .about-journey-panel,
-  .cta-panel {
+  .section, .landing-hero, .achievements-section, .about-journey-panel {
     gap: var(--space-3);
     padding: var(--space-3);
   }
@@ -1304,14 +1081,7 @@ textarea::placeholder {
     gap: var(--space-4);
   }
 
-  .grid,
-  .copy-grid,
-  .browse-deck__grid,
-  .achievements-stats,
-  .about-journey-panel__grid,
-  .about-lessons-grid,
-  .about-capabilities-grid,
-  .about-next-grid {
+  .grid, .achievements-stats, .about-journey-panel__grid, .about-lessons-grid, .about-capabilities-grid, .about-next-grid {
     gap: var(--space-2);
   }
 

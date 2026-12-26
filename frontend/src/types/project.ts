@@ -11,7 +11,6 @@ export type Project = {
   description: string;
   status: string;
   stack: string[];
-  featured: boolean;
   links: ProjectLink[];
 };
 
