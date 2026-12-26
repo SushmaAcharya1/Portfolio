@@ -39,7 +39,6 @@ try {
   const builtTemplate = await readFile(path.join(output, "index.html"), "utf8");
   const description = snapshot.profile.summary.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
   const template = builtTemplate
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
     .replace(/<link\b[^>]*rel="modulepreload"[^>]*>/gi, "")
     .replace(/<html([^>]*)>/i, '<html$1 data-theme="sunrise">')
     .replace(/<title>[^<]*<\/title>/i, `<title>${snapshot.profile.name} | Portfolio</title>`)
@@ -50,9 +49,8 @@ try {
     const markup = renderToStaticMarkup(
       createElement(StaticRouter, { basename: base, location: `${base}${location}` }, createElement(App)),
     );
-    const html = template
-      .replace('<div id="root"></div>', `<div id="root">${markup}</div>`)
-      .replaceAll('src="/', `src="${base}/`);
+    const routeMarkup = markup.replaceAll('src="/', `src="${base}/`);
+    const html = template.replace('<div id="root"></div>', `<div id="root">${routeMarkup}</div>`);
     const filePath = destination.endsWith(".html")
       ? path.join(output, destination.slice(1))
       : path.join(destination === "/" ? output : path.join(output, destination.slice(1)), "index.html");
@@ -68,12 +66,12 @@ try {
 
   const assets = path.join(output, "assets");
   for (const file of await readdir(assets)) {
-    if (/\.(?:m?js|map)$/i.test(file)) {
+    if (/\.map$/i.test(file)) {
       await rm(path.join(assets, file), { force: true });
     }
   }
   await rm(path.join(output, ".vite"), { recursive: true, force: true });
-  console.log(`Prerendered ${routes.length} public routes as HTML and CSS.`);
+  console.log(`Prerendered ${routes.length} public routes with interactive React assets.`);
 } finally {
   await vite.close();
 }

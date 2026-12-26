@@ -1,6 +1,6 @@
 # Sushma Acharya Portfolio
 
-The public pages are pre-rendered HTML and CSS from the React/Vite site. The `/admin/` editor saves portfolio changes through GitHub’s API.
+The public pages are pre-rendered HTML and CSS and load the React bundle for interactive controls. The `/admin/` editor saves portfolio changes through GitHub’s API.
 
 ## Local preview
 
