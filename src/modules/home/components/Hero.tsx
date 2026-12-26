@@ -61,7 +61,7 @@ export function Hero({ profile }: { profile: Profile }) {
   const socialLinks = [
     { label: "GitHub", url: "https://github.com/Sushmaac777/" },
     {
-      label: "ORCID 0009-0008-2691-101X",
+      label: "ORCID",
       url: "https://orcid.org/my-orcid?orcid=0009-0008-2691-101X",
     },
     ...(hasLinkedInProfile && linkedInLink ? [{ label: "LinkedIn", url: linkedInLink }] : []),
