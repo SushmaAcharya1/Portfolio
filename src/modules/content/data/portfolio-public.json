@@ -467,10 +467,6 @@
           "title": "Projects",
           "description": "Browse by technology, topic, or project name."
         },
-        "publications": {
-          "eyebrow": "Publications",
-          "title": "Published work, presentations, and evolving research interests."
-        },
         "skills": {
           "eyebrow": "Skills",
           "title": "A toolkit shaped by engineering, research, analytics, and continuous learning."

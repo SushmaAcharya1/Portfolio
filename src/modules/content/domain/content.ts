@@ -66,7 +66,6 @@ export type SiteCopy = {
   };
   pages: {
     projects: { description: string };
-    publications: { eyebrow: string; title: string };
     contact: { eyebrow: string; title: string; description: string };
     journey: { eyebrow: string; title: string; description: string };
   };
