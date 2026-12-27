@@ -538,15 +538,6 @@ select {
   box-shadow: var(--shadow-soft);
 }
 
-.journey-step__count {
-  margin: 0 0 0.35rem;
-  color: var(--accent);
-  font-size: 0.76rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
 .journey-step__content h3 {
   margin: 0 0 0.45rem;
   font-family: var(--font-body);

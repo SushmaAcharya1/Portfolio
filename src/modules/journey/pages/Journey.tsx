@@ -15,13 +15,12 @@ export function Journey() {
         />
 
         <div className="journey-timeline">
-          {milestones.map((milestone, index) => (
+          {milestones.map((milestone) => (
             <article className="journey-step" key={`${milestone.year}-${milestone.title}`}>
               <div className="journey-step__year">
                 <span>{milestone.year}</span>
               </div>
               <div className="journey-step__content">
-                <p className="journey-step__count">{String(index + 1).padStart(2, "0")}</p>
                 <h3>{milestone.title}</h3>
                 <p>{milestone.detail}</p>
               </div>
