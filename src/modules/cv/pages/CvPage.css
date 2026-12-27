@@ -30,6 +30,10 @@
   display: none;
 }
 
+.cv-download-link {
+  display: none;
+}
+
 .cv-page-image {
   display: block;
   width: 100%;
@@ -48,5 +52,29 @@
 
   .cv-pages {
     display: grid;
+  }
+
+  .cv-download-link {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-self: start;
+    gap: 0.5rem;
+    padding: 0.55rem 0.85rem;
+    border: 1px solid var(--line) !important;
+    border-radius: 999px;
+    color: var(--text) !important;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .cv-download-link svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
   }
 }
