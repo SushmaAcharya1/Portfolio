@@ -7,10 +7,6 @@
   gap: clamp(1rem, 2vw, 1.5rem);
 }
 
-.cv-original-link {
-  display: none;
-}
-
 .cv-viewer-frame {
   width: 100%;
   max-width: 1040px;
@@ -44,11 +40,6 @@
   .section.cv-panel {
     padding: 1rem;
     border-radius: 18px;
-  }
-
-  .cv-original-link {
-    display: inline-block;
-    justify-self: start;
   }
 
   .cv-viewer--desktop {

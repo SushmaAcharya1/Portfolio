@@ -6,9 +6,6 @@ export function CvPage() {
   return (
     <div className="page cv-page">
       <section aria-label="Sushma Acharya CV" className="section cv-panel">
-        <a className="cv-original-link" href={pdfUrl} rel="noreferrer" target="_blank">
-          Open original PDF
-        </a>
         <div className="cv-viewer-frame">
           <iframe
             className="cv-viewer cv-viewer--desktop"
