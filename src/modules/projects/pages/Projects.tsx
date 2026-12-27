@@ -17,7 +17,7 @@ export function Projects() {
   const deferredQuery = useDeferredValue(debouncedQuery);
 
   const listedProjects = useMemo(
-    () => projects?.filter((project) => project.isPublic !== false) ?? [],
+    () => projects ?? [],
     [projects],
   );
   const tags = useMemo(() => uniqueTags(listedProjects), [listedProjects]);
