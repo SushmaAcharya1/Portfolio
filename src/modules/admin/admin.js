@@ -9,11 +9,14 @@
     username: "", fieldId: 0, invalidFields: new Set(),
   };
   const descriptions = {
-    content: "Edit the copy and details shown on your public pages.",
+    landingPage: "Edit the introduction, research interests, and education shown on the landing page.",
+    achievements: "Edit the awards, milestones, and statistics shown on the Achievements page.",
     profile: "Edit your name, location, and social links shown on the site.",
     projects: "Edit the projects shown on the public website.",
     blogs: "Edit post details and article text that appear on the website.",
     publications: "Manage research, publications, and conference presentations.",
+    siteCopy: "Edit shared navigation, journey, and footer copy.",
+    cv: "Upload the PDF and page images displayed on the CV page.",
   };
 
   function element(tag, attributes = {}, text = "") {
@@ -45,6 +48,7 @@
     $("save-state").textContent = state.invalidFields.size ? "Fix invalid JSON" : state.dirty ? "Unsaved changes" : "All changes saved";
   }
   function getAt(path) { return path.reduce((value, key) => value[key], state.content); }
+  function getSchemaAt(path) { return path.reduce((schema, key) => schema.fields[key], state.schema); }
   function setAt(path, value) {
     const parent = getAt(path.slice(0, -1));
     parent[path.at(-1)] = value;
@@ -158,11 +162,15 @@
   }
   function renderNavigation() {
     const nav = $("section-nav"); nav.replaceChildren();
-    const entries = [["dashboard", "Overview"], ...Object.entries(state.schema.fields).map(([key, schema]) => [key, schema.label])];
+    const entries = [["dashboard", "Overview"], ...state.schema.sections.map(({ id, label }) => [id, label])];
     for (const [key, label] of entries) {
       const node = button(label, () => { state.section = key; renderNavigation(); renderEditor(); $("editor").focus(); }, "section-button");
       if (key === state.section) node.setAttribute("aria-current", "page");
-      if (Array.isArray(state.content?.[key])) node.append(element("span", { class: "section-count" }, state.content[key].length));
+      const section = state.schema.sections.find((item) => item.id === key);
+      if (section?.path) {
+        const value = getAt(section.path);
+        if (Array.isArray(value)) node.append(element("span", { class: "section-count" }, value.length));
+      }
       nav.append(node);
     }
   }
@@ -207,13 +215,24 @@
       const actions = element("div", { class: "button-row" });
       actions.append(
         button("Manage blog posts", () => { state.section = "blogs"; renderNavigation(); renderEditor(); }, "primary"),
+        button("Manage achievements", () => { state.section = "achievements"; renderNavigation(); renderEditor(); }),
         button("Manage publications", () => { state.section = "publications"; renderNavigation(); renderEditor(); }),
         button("Edit my profile", () => { state.section = "profile"; renderNavigation(); renderEditor(); }),
       );
       welcome.append(actions); main.append(heading, stats, welcome);
     } else {
-      heading.append(element("p", { class: "eyebrow" }, "Content editor"), element("h1", {}, state.schema.fields[state.section].label), element("p", {}, descriptions[state.section] || ""));
-      main.append(heading, field(state.schema.fields[state.section], [state.section], state.content[state.section]));
+      const section = state.schema.sections.find((item) => item.id === state.section);
+      heading.append(element("p", { class: "eyebrow" }, "Content editor"), element("h1", {}, section.label), element("p", {}, descriptions[state.section] || ""));
+      if (section.action === "cv-upload") {
+        const repository = state.repository.split("/").map(encodeURIComponent).join("/");
+        const uploadUrl = `https://github.com/${repository}/upload/${encodeURIComponent(state.branch)}/public`;
+        const upload = element("a", { class: "primary cv-upload-link", href: uploadUrl, target: "_blank", rel: "noopener noreferrer" }, "Upload CV files in GitHub ↗");
+        const files = element("ul", { class: "cv-file-list" });
+        for (const filename of ["CV_Ssushma_Acharya.pdf", "CV_page_1.png", "CV_page_2.png"]) files.append(element("li", {}, filename));
+        main.append(heading, element("p", {}, "Upload replacement files to the public folder. Keep the filenames listed below so the CV page can display them."), files, upload);
+      } else {
+        main.append(heading, field(getSchemaAt(section.path), section.path, getAt(section.path)));
+      }
     }
     markDirty();
   }

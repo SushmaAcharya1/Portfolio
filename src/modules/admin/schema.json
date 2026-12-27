@@ -15,5 +15,15 @@
     "projects": { "label": "Projects", "type": "json" },
     "publications": { "label": "Publications", "type": "json" },
     "blogs": { "label": "Blog posts", "type": "json" }
-  }
+  },
+  "sections": [
+    { "id": "landingPage", "label": "Landing page", "path": ["content", "aboutPage"] },
+    { "id": "achievements", "label": "Achievements", "path": ["content", "achievements"] },
+    { "id": "profile", "label": "Profile", "path": ["profile"] },
+    { "id": "projects", "label": "Projects", "path": ["projects"] },
+    { "id": "publications", "label": "Publications", "path": ["publications"] },
+    { "id": "blogs", "label": "Blog posts", "path": ["blogs"] },
+    { "id": "siteCopy", "label": "Shared site copy", "path": ["content", "siteCopy"] },
+    { "id": "cv", "label": "CV", "action": "cv-upload" }
+  ]
 }
