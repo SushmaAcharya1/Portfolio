@@ -34,7 +34,11 @@ const vite = await createServer({
 try {
   const { default: App } = await vite.ssrLoadModule("/src/App.tsx");
   const builtTemplate = await readFile(path.join(output, "index.html"), "utf8");
-  const description = snapshot.profile.summary.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
+  const homepageIntro = snapshot.content.aboutPage.heroParagraphs?.[0] ?? "";
+  const description = homepageIntro
+    .split(/(?<=[.!?])\s+/)[0]
+    .replaceAll("&", "&amp;")
+    .replaceAll('"', "&quot;");
   const template = builtTemplate
     .replace(/<link\b[^>]*rel="modulepreload"[^>]*>/gi, "")
     .replace(/<html([^>]*)>/i, '<html$1 data-theme="sunrise">')
