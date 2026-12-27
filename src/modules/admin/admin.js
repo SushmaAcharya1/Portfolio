@@ -170,18 +170,45 @@
     const main = $("editor"); main.replaceChildren(); state.fieldId = 0;
     const heading = element("div", { class: "page-heading" });
     if (state.section === "dashboard") {
-      heading.append(element("p", { class: "eyebrow" }, "Your portfolio"), element("h1", {}, "Make it yours."), element("p", {}, "Everything you need to keep your website current, in one place."));
-      const stats = element("div", { class: "dashboard-grid" });
+      const profile = state.content.profile || {};
+      const about = state.content.content?.aboutPage || {};
+      const education = Array.isArray(about.educationJourney) ? about.educationJourney : [];
+      const currentStudy = education.at(-1);
       const blogs = Array.isArray(state.content.blogs) ? state.content.blogs : [];
-      const published = blogs.some((blog) => "status" in blog) ? blogs.filter((blog) => blog.status === "published").length : blogs.length;
-      const drafts = blogs.filter((blog) => blog.status === "draft").length;
-      for (const [count, label] of [[published, "Published posts"], [drafts, "Draft posts"], [state.content.projects.length, "Projects"]]) {
+      const latestBlog = [...blogs].sort((a, b) => String(b.published_at || "").localeCompare(String(a.published_at || "")))[0];
+
+      heading.append(element("p", { class: "eyebrow" }, "Your portfolio"), element("h1", {}, profile.name || "Website overview"), element("p", {}, profile.location || "Current content from your website"));
+      const stats = element("div", { class: "dashboard-grid" });
+      for (const [count, label] of [
+        [state.content.projects.length, "Projects"],
+        [state.content.publications.length, "Publications"],
+        [blogs.length, "Blog posts"],
+        [Array.isArray(profile.social_links) ? profile.social_links.length : 0, "Social links"],
+      ]) {
         const card = element("div", { class: "stat-card" }); card.append(element("strong", {}, count), element("p", {}, label)); stats.append(card);
       }
       const welcome = element("section", { class: "welcome-panel" });
-      welcome.append(element("h2", {}, "What would you like to share?"), element("p", {}, "Choose a section to edit. Saving commits the content to GitHub and starts a new Pages build."));
+      welcome.append(element("h2", {}, "Current website content"));
+      if (profile.summary) welcome.append(element("p", {}, profile.summary));
+      const details = element("div", { class: "dashboard-details" });
+      if (currentStudy) {
+        const study = element("div", { class: "dashboard-detail" });
+        study.append(element("span", { class: "eyebrow" }, "Current education"), element("strong", {}, currentStudy.stage || ""), element("p", {}, [currentStudy.institution, currentStudy.detail].filter(Boolean).join(" · ")));
+        details.append(study);
+      }
+      if (latestBlog) {
+        const latest = element("div", { class: "dashboard-detail" });
+        latest.append(element("span", { class: "eyebrow" }, "Latest post"), element("strong", {}, latestBlog.title || "Untitled post"), element("p", {}, latestBlog.published_at || ""));
+        details.append(latest);
+      }
+      if (details.childElementCount) welcome.append(details);
+      welcome.append(element("p", {}, "Choose a section to edit. Saving commits the content to GitHub and starts a new Pages build."));
       const actions = element("div", { class: "button-row" });
-      actions.append(button("Manage blog posts", () => { state.section = "blogs"; renderNavigation(); renderEditor(); }, "primary"), button("Edit my profile", () => { state.section = "profile"; renderNavigation(); renderEditor(); }));
+      actions.append(
+        button("Manage blog posts", () => { state.section = "blogs"; renderNavigation(); renderEditor(); }, "primary"),
+        button("Manage publications", () => { state.section = "publications"; renderNavigation(); renderEditor(); }),
+        button("Edit my profile", () => { state.section = "profile"; renderNavigation(); renderEditor(); }),
+      );
       welcome.append(actions); main.append(heading, stats, welcome);
     } else {
       heading.append(element("p", { class: "eyebrow" }, "Content editor"), element("h1", {}, state.schema.fields[state.section].label), element("p", {}, descriptions[state.section] || ""));
@@ -192,7 +219,7 @@
   function showStudio() {
     $("login-screen").hidden = true; $("studio").hidden = false;
     $("identity").textContent = state.username;
-    $("connection-label").textContent = "GitHub · " + state.repository;
+    $("connection-label").textContent = "GitHub · " + state.repository + " / " + state.branch;
     renderNavigation(); renderEditor();
   }
   async function signOut() {
