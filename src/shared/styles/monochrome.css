@@ -1013,16 +1013,31 @@ input::placeholder {
 
   .landing-hero__social-links {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     width: 100%;
     gap: var(--space-2) var(--space-3);
     margin: var(--space-3) auto 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .landing-hero__social-links::-webkit-scrollbar {
+    display: none;
   }
 
   .landing-hero__social-links a {
+    flex: 0 0 auto;
     gap: var(--space-1);
+    white-space: nowrap;
+  }
+
+  .landing-hero__portrait-shell,
+  .about-capabilities-grid {
+    display: none;
   }
 
   .grid, .achievements-stats, .about-journey-panel__grid, .about-lessons-grid, .about-capabilities-grid, .about-next-grid {
