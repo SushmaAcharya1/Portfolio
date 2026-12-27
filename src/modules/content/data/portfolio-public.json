@@ -193,12 +193,12 @@
       },
       "pages": {
         "projects": {
-          "description": "Selected projects and work examples from my CV and GitHub."
+          "description": "Favourite projects and work"
         },
         "journey": {
           "eyebrow": "Journey",
           "title": "Education, research, and professional experience",
-          "description": "A timeline of the degrees, research, presentations, and professional roles in my CV."
+          "description": "A timeline of the degrees, research, presentations, and professional roles."
         }
       },
       "footer": {
@@ -208,7 +208,7 @@
       "journey": {
         "eyebrow": "Journey",
         "title": "Education, research, and professional experience",
-        "description": "A timeline of the degrees, research, presentations, and professional roles in my CV.",
+        "description": "A timeline of the degrees, research, presentations, and professional roles.",
         "milestones": [
           {
             "year": "2019–2024",
