@@ -172,6 +172,7 @@
     if (state.section === "dashboard") {
       const profile = state.content.profile || {};
       const about = state.content.content?.aboutPage || {};
+      const homepageIntro = Array.isArray(about.heroParagraphs) ? about.heroParagraphs[0] : "";
       const education = Array.isArray(about.educationJourney) ? about.educationJourney : [];
       const currentStudy = education.at(-1);
       const blogs = Array.isArray(state.content.blogs) ? state.content.blogs : [];
@@ -180,7 +181,7 @@
       heading.append(element("p", { class: "eyebrow" }, "Your portfolio"), element("h1", {}, profile.name || "Website overview"), element("p", {}, profile.location || "Current content from your website"));
       const stats = element("div", { class: "dashboard-grid" });
       for (const [count, label] of [
-        [state.content.projects.length, "Projects"],
+        [state.content.projects.length, "Project records"],
         [state.content.publications.length, "Publications"],
         [blogs.length, "Blog posts"],
         [Array.isArray(profile.social_links) ? profile.social_links.length : 0, "Social links"],
@@ -188,8 +189,8 @@
         const card = element("div", { class: "stat-card" }); card.append(element("strong", {}, count), element("p", {}, label)); stats.append(card);
       }
       const welcome = element("section", { class: "welcome-panel" });
-      welcome.append(element("h2", {}, "Current website content"));
-      if (profile.summary) welcome.append(element("p", {}, profile.summary));
+      welcome.append(element("h2", {}, "Homepage introduction"));
+      if (homepageIntro) welcome.append(element("p", {}, homepageIntro));
       const details = element("div", { class: "dashboard-details" });
       if (currentStudy) {
         const study = element("div", { class: "dashboard-detail" });
