@@ -69,20 +69,6 @@ export function Achievements() {
               ))}
             </div>
           </div>
-
-          <blockquote className="achievements-quote">
-            <span className="achievements-quote__mark">“</span>
-            <p>{achievements.quote}</p>
-
-            <div aria-hidden="true" className="achievements-quote__art">
-              <span className="achievements-quote__mountain achievements-quote__mountain--back" />
-              <span className="achievements-quote__mountain achievements-quote__mountain--mid" />
-              <span className="achievements-quote__mountain achievements-quote__mountain--front" />
-              <span className="achievements-quote__trail" />
-              <span className="achievements-quote__flag-pole" />
-              <span className="achievements-quote__flag" />
-            </div>
-          </blockquote>
         </div>
       </section>
     </div>

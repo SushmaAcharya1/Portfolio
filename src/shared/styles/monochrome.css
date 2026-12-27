@@ -1171,6 +1171,10 @@ input::placeholder {
     display: none;
   }
 
+  .landing-hero__paragraph--desktop-only {
+    display: none !important;
+  }
+
   .card.publication-card {
     gap: 0.75rem;
   }

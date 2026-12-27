@@ -68,8 +68,13 @@ export function Hero({ profile }: { profile: Profile }) {
 
         <div className="landing-hero__story">
           <div className="landing-hero__story-copy">
-            {about.heroParagraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+            {about.heroParagraphs.map((paragraph, index) => (
+              <p
+                className={index === 1 ? "landing-hero__paragraph--desktop-only" : undefined}
+                key={paragraph}
+              >
+                {paragraph}
+              </p>
             ))}
           </div>
 
