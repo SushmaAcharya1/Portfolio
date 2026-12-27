@@ -425,7 +425,7 @@
       "slug": "instagram-loneliness-happiness-social-comparison",
       "year": "2025",
       "summary": "First-author research published in the ISACC 2025 IEEE proceedings, pages 845–851.",
-      "description": "“A Data-Driven Analysis on the Impact of Instagram on Loneliness, Happiness, and Social Comparison,” by S. Acharya, G. Shreshta, S. K. Saru, A. Bhandari, and S. B. Pandey. DOI: 10.1109/ISACC65211.2025.10969409.",
+      "description": "“A Data-Driven Analysis on the Impact of Instagram on Loneliness, Happiness, and Social Comparison.” DOI: 10.1109/ISACC65211.2025.10969409.",
       "status": "Published Research",
       "stack": [
         "Social media",
@@ -551,27 +551,12 @@
     {
       "category": "Published work",
       "title": "A Data-Driven Analysis on the Impact of Instagram on Loneliness, Happiness, and Social Comparison",
-      "venue": "Published in ISACC 2025 proceedings, pp. 845–851",
+      "venue": "ISACC 2025",
       "year": "2025",
-      "abstract": "S. Acharya, G. Shreshta, S. K. Saru, A. Bhandari, and S. B. Pandey. First-author research published in IEEE conference proceedings.",
+      "abstract": "First-author paper presented at ISACC 2025 and published in IEEE conference proceedings, pp. 845–851.",
       "link": "https://doi.org/10.1109/ISACC65211.2025.10969409",
       "tags": [
-        "Instagram",
-        "Loneliness",
-        "Happiness",
-        "Social Comparison",
-        "IEEE Proceedings"
-      ]
-    },
-    {
-      "category": "Presentations",
-      "title": "ISACC 2025 Conference Presentation",
-      "venue": "3rd International Conference on Intelligent Systems, Advanced Computing and Communication (ISACC 2025)",
-      "year": "2025",
-      "abstract": "Presented first-author research on Feb. 27–28, 2025, at Assam University, Silchar, India. The research was subsequently published in the IEEE conference proceedings.",
-      "link": "",
-      "tags": [
-        "Conference Presentation",
+        "Social Media",
         "Research",
         "ISACC 2025"
       ]
@@ -579,7 +564,7 @@
     {
       "category": "Presentations",
       "title": "ICASECW-24 Conference Presentation",
-      "venue": "International Conference on Applied Science and Engineering in Changing World (ICASECW-24), Pokhara University",
+      "venue": "ICASECW-24",
       "year": "2024",
       "abstract": "Presented preliminary findings about loneliness and social-media use in Jul. 2024.",
       "link": "",
@@ -595,7 +580,7 @@
       "title": "Social Media Research and ISACC 2025",
       "slug": "social-media-research-isacc-2025",
       "excerpt": "First-author research on Instagram, loneliness, happiness, and social comparison.",
-      "content": "My first-author paper, “A Data-Driven Analysis on the Impact of Instagram on Loneliness, Happiness, and Social Comparison,” was published in the ISACC 2025 IEEE proceedings, pages 845–851. The paper is co-authored with G. Shreshta, S. K. Saru, A. Bhandari, and S. B. Pandey. DOI: 10.1109/ISACC65211.2025.10969409.",
+      "content": "My first-author paper, “A Data-Driven Analysis on the Impact of Instagram on Loneliness, Happiness, and Social Comparison,” was presented at ISACC 2025 and published in the IEEE proceedings, pages 845–851. DOI: 10.1109/ISACC65211.2025.10969409.",
       "published_at": "2026-06-18",
       "reading_time": "5 min read",
       "tags": [

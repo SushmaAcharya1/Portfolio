@@ -13,7 +13,9 @@ export function QuickHighlights({
   publications: Publication[];
 }) {
   const publicationCount = publications.filter((item) => /peer-reviewed|published/i.test(item.venue)).length || 1;
-  const conferenceCount = publications.filter((item) => /conference/i.test(item.venue)).length || 1;
+  const conferenceCount = publications.filter(
+    (item) => item.category === "Presentations" || (item.category === "Published work" && item.venue === "ISACC 2025"),
+  ).length || 1;
   const stats = [
     {
       label: "Research Publication",

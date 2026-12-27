@@ -36,7 +36,7 @@ export function Publications() {
 
   return (
     <div className="page">
-      <section className="section">
+      <section className="section publication-section">
         <p className="section-intro">Browse by publication type, topic, or title.</p>
         <Filter
           activeTag={activeCategory}

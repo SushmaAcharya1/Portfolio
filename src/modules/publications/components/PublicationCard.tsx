@@ -4,18 +4,14 @@ import { Card } from "../../../shared/index";
 
 export function PublicationCard({ publication }: { publication: Publication }) {
   return (
-    <Card>
+    <Card className="publication-card">
       <div className="project-card__meta">
         <Badge>{publication.year}</Badge>
-        <span>{publication.venue}</span>
+        <span className="publication-card__venue">{publication.venue}</span>
       </div>
       <h3>{publication.title}</h3>
-      <p>{publication.abstract}</p>
-      <div className="badge-row">
-        {publication.tags.map((tag) => (
-          <Badge key={tag}>{tag}</Badge>
-        ))}
-      </div>
+      <p className="publication-card__abstract">{publication.abstract}</p>
+      <p className="publication-card__keywords">{publication.tags.join(" • ")}</p>
       {publication.link ? (
         <a className="text-link" href={publication.link} target="_blank" rel="noreferrer">
           Read publication
