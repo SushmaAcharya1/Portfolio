@@ -7,7 +7,7 @@ export function CvPage() {
         <div className="cv-viewer-frame">
           <iframe
             className="cv-viewer"
-            src={`${import.meta.env.BASE_URL}CV_Ssushma_Acharya.pdf?revision=5#toolbar=1&view=Fit`}
+            src={`${import.meta.env.BASE_URL}CV_Ssushma_Acharya.pdf?revision=5#toolbar=1&view=FitH`}
             title="Sushma Acharya CV, two pages"
           />
         </div>

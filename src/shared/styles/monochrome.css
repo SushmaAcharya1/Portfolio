@@ -1123,6 +1123,16 @@ input::placeholder {
 }
 
 @media (max-width: 640px) {
+  :root {
+    --type-heading: 1.25rem;
+    --type-subheading: 1.05rem;
+    --type-body: 0.95rem;
+  }
+
+  body {
+    font-size: 0.95rem;
+  }
+
   .landing-stats,
   .achievements-stats {
     display: none;
