@@ -44,6 +44,10 @@ p {
   text-align: justify !important;
 }
 
+.projects-page p {
+  text-align: left !important;
+}
+
 h1,
 h2 {
   color: var(--text) !important;
@@ -318,6 +322,7 @@ select:focus-visible {
 
 .landing-hero__social-links {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.3rem;
   width: min(100%, 300px);
   margin: 0.8rem auto 0;
@@ -574,6 +579,32 @@ input::placeholder {
   gap: 0.25rem;
 }
 
+.site-footer__social-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-footer__social-link {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border: 1px solid var(--line) !important;
+  border-radius: 50%;
+  color: var(--text) !important;
+}
+
+.site-footer__social-link:hover {
+  border-color: var(--text) !important;
+}
+
+.site-footer__social-icon {
+  display: block;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
 .site-footer__tagline {
   max-width: 42rem;
   margin: 0;
@@ -626,7 +657,7 @@ input::placeholder {
   }
 
   .landing-hero__portrait-shell {
-    width: min(100%, 300px);
+    width: min(100%, 296px);
   }
 }
 
@@ -1020,25 +1051,15 @@ input::placeholder {
   }
 
   .landing-hero__social-links {
-    display: flex;
-    flex-wrap: nowrap;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
-    justify-content: flex-start;
     width: 100%;
     gap: var(--space-2) var(--space-3);
     margin: var(--space-3) auto 0;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-  }
-
-  .landing-hero__social-links::-webkit-scrollbar {
-    display: none;
   }
 
   .landing-hero__social-links a {
-    flex: 0 0 auto;
     gap: var(--space-1);
     white-space: nowrap;
   }
@@ -1158,3 +1179,4 @@ input::placeholder {
     text-align: left;
   }
 }
+

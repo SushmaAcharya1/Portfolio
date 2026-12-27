@@ -1,7 +1,12 @@
 export type AboutPageContent = {
+  currentDirectionLabel: string;
   heroParagraphs: string[];
   educationTitle: string;
   educationDescription: string;
+  researchInterests: Array<{
+    title: string;
+    description: string;
+  }>;
   educationJourney: Array<{
     year: string;
     stage: string;

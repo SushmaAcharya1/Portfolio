@@ -109,7 +109,21 @@
       ],
       "educationEyebrow": "Education",
       "educationTitle": "Education and Research",
-      "educationDescription": "Degrees, research presentations, research work, and peer review listed in my CV.",
+      "educationDescription": "Academic milestones, research, conference presentations, and peer review.",
+      "researchInterests": [
+        {
+          "title": "Computational Social Science",
+          "description": "Using computational methods to study social questions."
+        },
+        {
+          "title": "Social Media and Digital Wellbeing",
+          "description": "Social media and digital wellbeing."
+        },
+        {
+          "title": "NLP for Human Behaviour Analysis",
+          "description": "Applying NLP to the analysis of human behaviour."
+        }
+      ],
       "educationJourney": [
         {
           "year": "2019–2024",
@@ -325,7 +339,7 @@
         "brandMeta": "Computer Engineer • Researcher"
       },
       "home": {
-        "heroPill": "Research in social media and digital wellbeing"
+        "heroPill": "Open for collaboration"
       },
       "pages": {
         "projects": {
@@ -338,7 +352,7 @@
         }
       },
       "footer": {
-        "title": "Sushma Portfolio",
+        "title": "Sushma Acharya",
         "copyright": "All rights reserved."
       },
       "journey": {
@@ -381,24 +395,24 @@
     "summary": "Computer Engineer and M.Sc. Computer Science student with research and professional experience across social-media research, AI/data engineering, backend development, project management, and data visualisation. Research interests include computational social science, social media and digital wellbeing, and NLP for human behaviour analysis.",
     "social_links": [
       {
-        "label": "GitHub",
-        "url": "https://github.com/Sushmaac777/"
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sushmaacharyaa/"
+      },
+      {
+        "label": "Gmail",
+        "url": "mailto:sushma.acharya5858@gmail.com"
       },
       {
         "label": "ORCID",
         "url": "https://orcid.org/0009-0008-2691-101X"
       },
       {
-        "label": "LinkedIn",
-        "url": "https://www.linkedin.com/in/sushmaacharyaa/"
-      },
-      {
         "label": "Google Scholar",
         "url": "https://scholar.google.com/citations?user=qXZWyCEAAAAJ"
       },
       {
-        "label": "Gmail",
-        "url": "mailto:sushma.acharya5858@gmail.com"
+        "label": "GitHub",
+        "url": "https://github.com/Sushmaac777/"
       }
     ]
   },

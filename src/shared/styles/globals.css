@@ -341,8 +341,8 @@ select {
   --landing-hero-orbit-center-y: 44%;
   --landing-hero-orbit-width: clamp(340px, 60%, 450px);
   --landing-hero-orbit-height: clamp(450px, 78%, 570px);
-  --landing-hero-portrait-width: calc(var(--landing-hero-orbit-width) - (var(--landing-hero-inner-ring-inset) * 4));
-  --landing-hero-portrait-height: calc(var(--landing-hero-orbit-height) - (var(--landing-hero-inner-ring-inset) * 4));
+  --landing-hero-portrait-width: calc(var(--landing-hero-orbit-width) - (var(--landing-hero-inner-ring-inset) * 4) - 4px);
+  --landing-hero-portrait-height: calc(var(--landing-hero-orbit-height) - (var(--landing-hero-inner-ring-inset) * 4) - 4px);
 }
 
 .landing-hero__portrait-shell {

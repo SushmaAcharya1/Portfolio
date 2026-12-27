@@ -1,21 +1,14 @@
-import { getProjects } from "../../projects/index";
 import { getProfile } from "../../profile/index";
-import { getPublications } from "../../publications/index";
 import { EmptyState } from "../../../shared/index";
-import { AboutCapabilities } from "../components/AboutCapabilities";
 import { AboutJourney } from "../components/AboutJourney";
-import { AboutLessons } from "../components/AboutLessons";
-import { AboutNext } from "../components/AboutNext";
 import { Hero } from "../components/Hero";
-import { QuickHighlights } from "../components/QuickHighlights";
+import { ResearchInterests } from "../components/ResearchInterests";
 import { readSafely } from "../../../shared/index";
 
 export function Home() {
   const profile = readSafely(getProfile);
-  const projects = readSafely(getProjects);
-  const publications = readSafely(getPublications);
 
-  if (profile.error || projects.error || publications.error || !profile.data || !projects.data || !publications.data) {
+  if (profile.error || !profile.data) {
     return (
       <div className="page">
         <EmptyState
@@ -29,12 +22,9 @@ export function Home() {
   return (
     <div className="page landing-page">
       <Hero profile={profile.data} />
-      <QuickHighlights projects={projects.data} publications={publications.data} />
+      <ResearchInterests />
       <div className="landing-about">
         <AboutJourney />
-        <AboutLessons />
-        <AboutCapabilities />
-        <AboutNext />
       </div>
     </div>
   );

@@ -21,7 +21,9 @@ export function AboutJourney() {
 
             <div className="about-journey-card__copy">
               <h3>{entry.outcome}</h3>
-              <p className="about-journey-card__stage">{entry.stage}</p>
+              {entry.stage !== entry.outcome && (
+                <p className="about-journey-card__stage">{entry.stage}</p>
+              )}
               <p className="about-journey-card__institution">{entry.institution}</p>
               <p className="about-journey-card__detail">{entry.detail}</p>
             </div>
