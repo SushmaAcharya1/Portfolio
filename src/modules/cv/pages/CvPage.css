@@ -32,8 +32,15 @@
     border-radius: 18px;
   }
 
-  .cv-viewer {
+  .cv-viewer-frame {
     height: calc(282.86vw + 5rem);
-    min-height: 960px;
+  }
+
+  .cv-viewer {
+    width: 128.2%;
+    height: 128.2%;
+    min-height: 0;
+    transform: scale(0.78);
+    transform-origin: top left;
   }
 }
