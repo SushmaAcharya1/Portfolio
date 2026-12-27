@@ -23,7 +23,16 @@
   li { margin-bottom: 3pt; }
   .skills p { margin-bottom: 4pt; }
   a { color: #0563c1; text-decoration: none; }
-  @media (max-width: 600px) { main { padding: 24px 16px; } section { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) {
+    main { width: 100%; max-width: none; padding: 16px; }
+    header { overflow-wrap: anywhere; }
+    section { grid-template-columns: 1fr; gap: 4pt; margin-bottom: 14pt; }
+    section h2 { margin-bottom: 2pt; }
+    .row { flex-wrap: wrap; gap: 2pt 10pt; }
+    .row span:last-child { white-space: normal; }
+    p, li { text-align: left; overflow-wrap: anywhere; }
+    ul { padding-left: 20pt; }
+  }
   @media print { @page { size: A4; margin: 0.8in 0.9in 0.75in; } main { max-width: none; padding: 0; } }
 </style>
 </head>
