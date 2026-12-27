@@ -8,13 +8,6 @@ import { useDebounce } from "../../../shared/index";
 import { readSafely } from "../../../shared/index";
 import { uniqueTags } from "../../../shared/index";
 
-const hiddenProjectSlugs = new Set([
-  "fastapi-services-analytics-testing",
-  "data-visualisation-70000-records",
-  "postgresql-etl-rag-document-search",
-  "instagram-loneliness-happiness-social-comparison",
-]);
-
 export function Projects() {
   const { data: projects, error } = readSafely(getProjects);
   const copy = useContentValue("siteCopy");
@@ -24,7 +17,7 @@ export function Projects() {
   const deferredQuery = useDeferredValue(debouncedQuery);
 
   const listedProjects = useMemo(
-    () => projects?.filter((project) => !hiddenProjectSlugs.has(project.slug)) ?? [],
+    () => projects?.filter((project) => project.isPublic !== false) ?? [],
     [projects],
   );
   const tags = useMemo(() => uniqueTags(listedProjects), [listedProjects]);

@@ -11,7 +11,7 @@
   const descriptions = {
     content: "Edit the shared page copy, About sections, and achievement details as JSON.",
     profile: "Your introduction, location, and social links.",
-    projects: "Edit project details that appear on the website.",
+    projects: "Manage project listings. Set isPublic to false to keep a project record off the public Projects page.",
     blogs: "Edit post details and article text that appear on the website.",
     publications: "Manage research, publications, and conference presentations.",
   };
@@ -162,7 +162,12 @@
     for (const [key, label] of entries) {
       const node = button(label, () => { state.section = key; renderNavigation(); renderEditor(); $("editor").focus(); }, "section-button");
       if (key === state.section) node.setAttribute("aria-current", "page");
-      if (Array.isArray(state.content?.[key])) node.append(element("span", { class: "section-count" }, state.content[key].length));
+      if (Array.isArray(state.content?.[key])) {
+        const count = key === "projects"
+          ? state.content.projects.filter((project) => project.isPublic !== false).length
+          : state.content[key].length;
+        node.append(element("span", { class: "section-count" }, count));
+      }
       nav.append(node);
     }
   }
@@ -175,13 +180,15 @@
       const homepageIntro = Array.isArray(about.heroParagraphs) ? about.heroParagraphs[0] : "";
       const education = Array.isArray(about.educationJourney) ? about.educationJourney : [];
       const currentStudy = education.at(-1);
+      const projects = Array.isArray(state.content.projects) ? state.content.projects : [];
+      const publicProjects = projects.filter((project) => project.isPublic !== false);
       const blogs = Array.isArray(state.content.blogs) ? state.content.blogs : [];
       const latestBlog = [...blogs].sort((a, b) => String(b.published_at || "").localeCompare(String(a.published_at || "")))[0];
 
       heading.append(element("p", { class: "eyebrow" }, "Your portfolio"), element("h1", {}, profile.name || "Website overview"), element("p", {}, profile.location || "Current content from your website"));
       const stats = element("div", { class: "dashboard-grid" });
       for (const [count, label] of [
-        [state.content.projects.length, "Project records"],
+        [publicProjects.length, "Public projects"],
         [state.content.publications.length, "Publications"],
         [blogs.length, "Blog posts"],
         [Array.isArray(profile.social_links) ? profile.social_links.length : 0, "Social links"],
