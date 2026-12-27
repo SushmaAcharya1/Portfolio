@@ -284,12 +284,12 @@ select:focus-visible {
   top: auto;
   width: min(100%, 300px);
   height: auto;
-  aspect-ratio: 0.94;
+  aspect-ratio: 1;
   margin: 0 auto;
   transform: none;
   border: 1px solid var(--line) !important;
-  border-radius: 8px;
-  background-color: var(--surface-muted) !important;
+  border-radius: 50%;
+  background-color: #f5efe4 !important;
 }
 
 .landing-hero__portrait-image {
@@ -1011,10 +1011,6 @@ input::placeholder {
     gap: var(--space-4);
   }
 
-  .landing-hero__portrait-shell {
-    display: none;
-  }
-
   .landing-hero__social-links {
     display: flex;
     flex-wrap: wrap;
@@ -1112,6 +1108,15 @@ input::placeholder {
 }
 
 @media (max-width: 640px) {
+  .landing-stats,
+  .achievements-stats {
+    display: none;
+  }
+
+  .landing-hero__story-copy.landing-hero__detail {
+    display: none;
+  }
+
   .card.publication-card {
     gap: 0.75rem;
   }

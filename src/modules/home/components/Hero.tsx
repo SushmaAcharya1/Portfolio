@@ -75,7 +75,7 @@ export function Hero({ profile }: { profile: Profile }) {
 
           <p className="landing-hero__summary">{profile.summary}</p>
 
-          <div className="landing-hero__story-copy">
+          <div className="landing-hero__story-copy landing-hero__detail">
             <p>{about.heroParagraphs.join(" ")}</p>
           </div>
 

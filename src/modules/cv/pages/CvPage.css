@@ -9,6 +9,8 @@
 
 .cv-viewer-frame {
   width: 100%;
+  max-width: 1040px;
+  margin-inline: auto;
   overflow: hidden;
   border: 1px solid #c9cdd1;
   border-radius: 4px;
@@ -18,8 +20,8 @@
 .cv-viewer {
   display: block;
   width: 100%;
-  height: min(84vh, 1080px);
-  min-height: 620px;
+  height: min(88vh, 1122px);
+  min-height: 640px;
   border: 0;
   background: #fff;
 }
@@ -31,8 +33,7 @@
   }
 
   .cv-viewer {
-    height: 76vh;
-    min-height: 480px;
-    max-height: 820px;
+    height: calc(282.86vw + 5rem);
+    min-height: 960px;
   }
 }
