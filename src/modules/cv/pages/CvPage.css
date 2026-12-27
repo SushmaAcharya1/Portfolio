@@ -1,0 +1,38 @@
+.cv-page {
+  gap: 0;
+}
+
+.cv-panel {
+  display: grid;
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.cv-viewer-frame {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #c9cdd1;
+  border-radius: 4px;
+  background: #3b3b3b;
+}
+
+.cv-viewer {
+  display: block;
+  width: 100%;
+  height: min(84vh, 1080px);
+  min-height: 620px;
+  border: 0;
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  .section.cv-panel {
+    padding: 1rem;
+    border-radius: 18px;
+  }
+
+  .cv-viewer {
+    height: 76vh;
+    min-height: 480px;
+    max-height: 820px;
+  }
+}

@@ -4,7 +4,7 @@ import { getPublications } from "../api/publications";
 import { EmptyState, Filter, readSafely, useDebounce } from "../../../shared/index";
 import { PublicationList } from "../components/PublicationList";
 
-const categories = ["Published work", "Presentations", "Evolving research interests"] as const;
+const categories = ["Published work", "Presentations"] as const;
 
 export function Publications() {
   const { data, error } = readSafely(getPublications);

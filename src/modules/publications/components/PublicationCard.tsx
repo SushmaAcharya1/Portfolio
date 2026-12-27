@@ -16,9 +16,11 @@ export function PublicationCard({ publication }: { publication: Publication }) {
           <Badge key={tag}>{tag}</Badge>
         ))}
       </div>
-      <a className="text-link" href={publication.link} target="_blank" rel="noreferrer">
-        Read publication
-      </a>
+      {publication.link ? (
+        <a className="text-link" href={publication.link} target="_blank" rel="noreferrer">
+          Read publication
+        </a>
+      ) : null}
     </Card>
   );
 }

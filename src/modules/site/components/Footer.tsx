@@ -9,7 +9,7 @@ export function Footer() {
       <div className="site-footer__identity">
         <p className="site-footer__title">{copy.footer.title}</p>
         <p className="site-footer__tagline">
-          Technology is more meaningful when it helps us understand people, not just process data.
+          Research interests: Computational Social Science, Social Media and Digital Wellbeing, NLP for Human Behaviour Analysis.
         </p>
       </div>
       <p className="site-footer__copyright">

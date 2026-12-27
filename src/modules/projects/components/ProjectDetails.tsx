@@ -17,23 +17,25 @@ export function ProjectDetails({ project }: { project: Project }) {
             <p>{project.description}</p>
           </div>
           <div className="card">
-            <h2>Stack</h2>
+            <h2>Skills and topics</h2>
             <div className="badge-row">
               {project.stack.map((item) => (
                 <Badge key={item}>{item}</Badge>
               ))}
             </div>
           </div>
-          <div className="card">
-            <h2>Links</h2>
-            <div className="button-row">
-              {project.links.map((link) => (
-                <Button href={link.url} key={link.label} variant="outline">
-                  {link.label}
-                </Button>
-              ))}
+          {project.links.length > 0 ? (
+            <div className="card">
+              <h2>Links</h2>
+              <div className="button-row">
+                {project.links.map((link) => (
+                  <Button href={link.url} key={link.label} variant="outline">
+                    {link.label}
+                  </Button>
+                ))}
+              </div>
             </div>
-          </div>
+          ) : null}
         </div>
       </div>
     </section>

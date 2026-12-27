@@ -18,17 +18,17 @@ export function QuickHighlights({
     {
       label: "Research Publication",
       value: formatCount(publicationCount),
-      note: "Published Paper",
+      note: "First-Author Paper",
     },
     {
-      label: "Conference",
+      label: "Conference Presentations",
       value: formatCount(conferenceCount),
-      note: "International Presentation",
+      note: "ISACC 2025 and ICASECW-24",
     },
     {
-      label: "Projects",
-      value: formatCount(projects.length, true),
-      note: "End-to-End Projects",
+      label: "Projects & Work",
+      value: formatCount(projects.length),
+      note: "CV-Based Highlights",
     },
     {
       label: "Current Focus",
