@@ -1,6 +1,4 @@
 export type AboutPageContent = {
-  heroTitleLead: string;
-  heroTitleAccent: string;
   heroParagraphs: string[];
   educationTitle: string;
   educationDescription: string;

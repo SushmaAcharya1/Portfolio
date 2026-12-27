@@ -40,6 +40,10 @@ body * {
   animation: none !important;
 }
 
+p {
+  text-align: justify !important;
+}
+
 h1,
 h2 {
   color: var(--text) !important;
@@ -426,6 +430,10 @@ select:focus-visible {
   border: 1px solid var(--line) !important;
   border-radius: 10px;
   background-color: var(--surface) !important;
+}
+
+.about-journey-panel p {
+  text-align: left !important;
 }
 
 .about-page-heading {

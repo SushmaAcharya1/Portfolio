@@ -77,11 +77,9 @@
         }
       ],
       "heroEyebrow": "About me",
-      "heroTitleLead": "Computer engineering, data systems, and research meet in",
-      "heroTitleAccent": "computational social science.",
       "heroParagraphs": [
-        "I hold a B.E. in Computer Engineering from Pokhara University, Everest Engineering College (2019–2024; final grade 3.64/4.00), and am pursuing an M.Sc. in Computer Science at Nepal College of Information Technology (2026–Present; first-semester GPA 3.88/4.00).",
-        "My CV includes quantitative research on social-media use, social comparison, and loneliness among university students; presentations at ISACC 2025 and ICASECW-24; a first-author paper in the ISACC 2025 IEEE proceedings; peer review for Current Psychology; and professional experience at Excelerate, Vividia Infosys, and Advanced Autonomics LLC."
+        "I began my academic journey with a Nepali-medium education and gradually found my way into computer engineering, research, and applied technology. Each transition challenged me to learn beyond what was familiar, strengthening my adaptability, independence, and curiosity. Over time, my interests expanded beyond building technical systems toward understanding the people, behaviours, and experiences that technology shapes.",
+        "Today, I bring together my experience in academic research, data analytics, backend development, and applied AI as I shape my path toward Natural Language Processing and Computational Social Science. I am particularly interested in how people express themselves, interact, and experience wellbeing in digital spaces. I hope to connect computational methods with meaningful human questions, using data not merely to identify patterns, but to better understand the experiences behind them."
       ],
       "heroPathway": [
         {

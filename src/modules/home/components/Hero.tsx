@@ -67,16 +67,10 @@ export function Hero({ profile }: { profile: Profile }) {
         </h1>
 
         <div className="landing-hero__story">
-          <div className="landing-hero__story-heading">
-            <h2 className="landing-hero__story-title">
-              {about.heroTitleLead} {about.heroTitleAccent}
-            </h2>
-          </div>
-
-          <p className="landing-hero__summary">{profile.summary}</p>
-
-          <div className="landing-hero__story-copy landing-hero__detail">
-            <p>{about.heroParagraphs.join(" ")}</p>
+          <div className="landing-hero__story-copy">
+            {about.heroParagraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
           </div>
 
           <div className="landing-hero__story-actions">
