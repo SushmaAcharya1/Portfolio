@@ -28,7 +28,7 @@ export function QuickHighlights({
     {
       label: "Projects & Work",
       value: formatCount(projects.length),
-      note: "CV-Based Highlights",
+      note: "From CV and GitHub",
     },
     {
       label: "Current Focus",

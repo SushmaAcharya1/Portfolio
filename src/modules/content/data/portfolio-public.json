@@ -1,20 +1,20 @@
 {
   "content": {
     "aboutPage": {
-      "introTitle": "Computer engineering, data systems, and research on social media and digital wellbeing.",
-      "introDescription": "My CV records a B.E. in Computer Engineering (2019–2024), an M.Sc. in Computer Science (2026–Present), and professional experience in AI/data engineering, AI software engineering, project management, and data visualisation. It also includes quantitative research, conference presentations, a first-author IEEE proceedings paper, and peer review for Current Psychology.",
+      "introTitle": "Computer engineering, AI and data work, and research on social media and wellbeing.",
+      "introDescription": "I earned a B.E. in Computer Engineering from Pokhara University, Everest Engineering College (2019–2024; final grade 3.64/4.00), and am pursuing an M.Sc. in Computer Science at Nepal College of Information Technology (2026–Present; first-semester GPA 3.88/4.00). My experience includes quantitative research, conference presentations, peer review, AI/data engineering, AI software engineering, project management, and data visualisation.",
       "currentDirectionLabel": "Research interests",
       "currentDirectionText": "Computational Social Science, Social Media and Digital Wellbeing, NLP for Human Behaviour Analysis.",
       "introHighlights": [
         {
           "label": "M.Sc.",
           "value": "3.88/4.00",
-          "detail": "First-semester GPA in Computer Science at Nepal College of Information Technology (2026–Present)."
+          "detail": "First-semester GPA, Computer Science, Nepal College of Information Technology (2026–Present)."
         },
         {
           "label": "B.E.",
           "value": "3.64/4.00",
-          "detail": "Final grade in Computer Engineering at Pokhara University, Everest Engineering College (2019–2024)."
+          "detail": "Final grade, Computer Engineering, Pokhara University, Everest Engineering College (2019–2024)."
         },
         {
           "label": "Publication",
@@ -28,26 +28,19 @@
         }
       ],
       "skillsEyebrow": "Skills",
-      "skillsTitle": "Skills listed across programming, AI and NLP, research, statistics, data, and responsible research.",
-      "skillsDescription": "These are the technical, research, and data skills listed in my CV.",
+      "skillsTitle": "Programming, AI and NLP, research, statistics, and data skills.",
+      "skillsDescription": "Skills and methods from my CV, grouped across software, research, and data work.",
       "skillGroups": [
         {
-          "title": "Programming",
-          "description": "Programming languages and tools listed in my CV.",
+          "title": "Programming, AI and NLP",
+          "description": "Languages, tools, and AI methods listed in my CV.",
           "tone": "blue",
           "items": [
             "Python",
             "R",
             "SQL",
             "Git",
-            "GitHub"
-          ]
-        },
-        {
-          "title": "AI and NLP",
-          "description": "Machine learning and language technologies listed in my CV.",
-          "tone": "green",
-          "items": [
+            "GitHub",
             "Machine learning",
             "NLP",
             "Text classification",
@@ -60,8 +53,8 @@
           ]
         },
         {
-          "title": "Research and statistics",
-          "description": "Research design, analysis, and statistical methods listed in my CV.",
+          "title": "Research, statistics and data",
+          "description": "Research methods, data systems, and responsible research skills listed in my CV.",
           "tone": "violet",
           "items": [
             "Quantitative research",
@@ -72,14 +65,7 @@
             "Correlation analysis",
             "Hierarchical clustering",
             "Bayesian networks",
-            "Latent class analysis"
-          ]
-        },
-        {
-          "title": "Data and responsible research",
-          "description": "Data systems, visualisation, and research practices listed in my CV.",
-          "tone": "amber",
-          "items": [
+            "Latent class analysis",
             "PostgreSQL",
             "ETL pipelines",
             "Data visualisation",
@@ -95,7 +81,7 @@
       "heroTitleAccent": "computational social science.",
       "heroParagraphs": [
         "I hold a B.E. in Computer Engineering from Pokhara University, Everest Engineering College (2019–2024; final grade 3.64/4.00), and am pursuing an M.Sc. in Computer Science at Nepal College of Information Technology (2026–Present; first-semester GPA 3.88/4.00).",
-        "My CV includes quantitative research on social-media use, social comparison, and loneliness among university students; presentations at ISACC 2025 and ICASECW-24; a first-author paper in the ISACC 2025 IEEE proceedings; peer review for Current Psychology; and professional experience across AI/data engineering, AI software engineering, project management, and data visualisation."
+        "My CV includes quantitative research on social-media use, social comparison, and loneliness among university students; presentations at ISACC 2025 and ICASECW-24; a first-author paper in the ISACC 2025 IEEE proceedings; peer review for Current Psychology; and professional experience at Excelerate, Vividia Infosys, and Advanced Autonomics LLC."
       ],
       "heroPathway": [
         {
@@ -124,21 +110,48 @@
         }
       ],
       "educationEyebrow": "Education",
-      "educationTitle": "Education",
-      "educationDescription": "B.E. in Computer Engineering (2019–2024) and M.Sc. in Computer Science (2026–Present).",
+      "educationTitle": "Education and Research",
+      "educationDescription": "Degrees, research presentations, research work, and peer review listed in my CV.",
       "educationJourney": [
         {
           "year": "2019–2024",
           "stage": "B.E. in Computer Engineering",
           "institution": "Pokhara University, Everest Engineering College",
-          "detail": "Final grade: 3.64/4.00. Final-year project: Understanding the Relationship Between Social Media Use, Social Anxiety, Loneliness and Happiness Among Undergraduate Students.",
-          "outcome": "Final grade 3.64/4.00",
+          "detail": "Final grade: 3.64/4.00. Full Scholarship. Final-year project: Understanding the Relationship Between Social Media Use, Social Anxiety, Loneliness and Happiness Among Undergraduate Students.",
+          "outcome": "B.E. in Computer Engineering",
           "highlights": [
+            "3.64/4.00",
             "Full Scholarship",
             "Best Major Project Award"
           ],
           "icon": "cap",
           "tone": "violet"
+        },
+        {
+          "year": "Jul. 2024–Feb. 2025",
+          "stage": "Conference Presenter",
+          "institution": "ICASECW-24 and ISACC 2025",
+          "detail": "Presented preliminary findings about loneliness and social-media use at ICASECW-24, then presented first-author research at ISACC 2025.",
+          "outcome": "2 Conference Presentations",
+          "highlights": [
+            "Pokhara University",
+            "Assam University"
+          ],
+          "icon": "mic",
+          "tone": "green"
+        },
+        {
+          "year": "2025–2026",
+          "stage": "Research Trainee and Reviewer",
+          "institution": "SouthAsia Institute for History and Philosophy; Current Psychology (Springer Nature)",
+          "detail": "Conducted quantitative research on social-media use, social comparison, and loneliness among university students. Reviewed an original research article for Current Psychology in 2026.",
+          "outcome": "Research and Peer Review",
+          "highlights": [
+            "Manuscript submitted to Current Psychology",
+            "Reviewer, 2026"
+          ],
+          "icon": "search",
+          "tone": "amber"
         },
         {
           "year": "2026–Present",
@@ -150,10 +163,10 @@
             "Full Scholarship"
           ],
           "icon": "star",
-          "tone": "amber"
+          "tone": "blue"
         }
       ],
-      "lessonTitle": "Selected CV experience",
+      "lessonTitle": "Selected experience",
       "lessonItems": [
         {
           "eyebrow": "Research",
@@ -162,21 +175,21 @@
           "tone": "blue"
         },
         {
-          "eyebrow": "AI/data engineering",
+          "eyebrow": "AI/Data Engineering",
           "title": "ETL and RAG search",
-          "description": "Built multi-tenant PostgreSQL ETL pipelines and a hybrid keyword and semantic RAG document-search system at Vividia Infosys.",
+          "description": "Built multi-tenant PostgreSQL ETL pipelines, FastAPI endpoints, and a hybrid keyword and semantic RAG search system at Vividia Infosys.",
           "tone": "green"
         },
         {
-          "eyebrow": "AI software engineering",
-          "title": "FastAPI and analytics",
-          "description": "Developed backend services, APIs, and analytics pipelines with middleware-based event collection and processing.",
+          "eyebrow": "AI Software Engineering",
+          "title": "Backend APIs and analytics",
+          "description": "Developed FastAPI services and analytics pipelines with middleware-based event collection and processing at Advanced Autonomics LLC.",
           "tone": "violet"
         },
         {
-          "eyebrow": "Data visualisation",
+          "eyebrow": "Data Visualisation",
           "title": "70,000+ records",
-          "description": "Analysed and visualised records using PostgreSQL, Excel, and Looker Studio, and prepared reports and recommendations.",
+          "description": "Analysed and visualised records using PostgreSQL, Excel, and Looker Studio at Excelerate.",
           "tone": "amber"
         }
       ],
@@ -184,17 +197,17 @@
       "nextSteps": [
         {
           "title": "Computational Social Science",
-          "description": "Research interest listed in my CV.",
+          "description": "Using computational methods to study social questions.",
           "tone": "blue"
         },
         {
           "title": "Social Media and Digital Wellbeing",
-          "description": "Research interest listed in my CV.",
+          "description": "Social media and digital wellbeing.",
           "tone": "green"
         },
         {
           "title": "NLP for Human Behaviour Analysis",
-          "description": "Research interest listed in my CV.",
+          "description": "Applying NLP to the analysis of human behaviour.",
           "tone": "violet"
         }
       ],
@@ -203,13 +216,15 @@
     },
     "achievements": {
       "eyebrow": "Achievements",
-      "title": "Honors and CV milestones",
-      "description": "Awards, scholarships, publication, conference presentations, and peer-review experience listed in my CV.",
+      "title": "Achievements and professional milestones",
+      "description": "Awards, scholarships, research publication, conference presentations, and peer review from my CV.",
       "filters": [
         "All Achievements",
         "Research",
         "Academic",
-        "Professional"
+        "Professional",
+        "Leadership",
+        "Teamwork"
       ],
       "stats": [
         {
@@ -247,6 +262,17 @@
           "year": "2025"
         },
         {
+          "description": "Presented first-author research at ISACC 2025 (Feb. 27–28, Assam University, Silchar, India) and preliminary findings about loneliness and social-media use at ICASECW-24 (Jul. 2024, Pokhara University).",
+          "filters": [
+            "Research"
+          ],
+          "icon": "mic",
+          "tag": "Presentations",
+          "title": "Conference Presentations",
+          "tone": "green",
+          "year": "2024–2025"
+        },
+        {
           "description": "Reviewed an original research article on social media use, mental health, and sleep quality among higher vocational college students for Current Psychology (Springer Nature).",
           "filters": [
             "Research",
@@ -259,40 +285,18 @@
           "year": "2026"
         },
         {
-          "description": "Presented first-author research at the 3rd International Conference on Intelligent Systems, Advanced Computing and Communication (ISACC 2025), Assam University, Silchar, India.",
-          "filters": [
-            "Research"
-          ],
-          "icon": "mic",
-          "tag": "Presentation",
-          "title": "ISACC 2025 Conference Presenter",
-          "tone": "green",
-          "year": "Feb. 27–28, 2025"
-        },
-        {
-          "description": "Presented preliminary findings about loneliness and social-media use at the International Conference on Applied Science and Engineering in Changing World (ICASECW-24), Pokhara University.",
-          "filters": [
-            "Research"
-          ],
-          "icon": "mic",
-          "tag": "Presentation",
-          "title": "ICASECW-24 Conference Presenter",
-          "tone": "cyan",
-          "year": "Jul. 2024"
-        },
-        {
-          "description": "Best Major Project Award for B.E. Computer Engineering.",
+          "description": "Received a full scholarship for B.E. Computer Engineering and the Best Major Project Award.",
           "filters": [
             "Academic"
           ],
-          "icon": "trophy",
+          "icon": "cap",
           "tag": "Academic",
-          "title": "Best Major Project Award",
+          "title": "B.E. Scholarship and Major Project Award",
           "tone": "amber",
-          "year": "B.E."
+          "year": "2019–2024"
         },
         {
-          "description": "Full scholarship for M.Sc. Computer Science.",
+          "description": "Received a full scholarship for M.Sc. Computer Science.",
           "filters": [
             "Academic"
           ],
@@ -303,25 +307,16 @@
           "year": "2026–Present"
         },
         {
-          "description": "Full scholarship for B.E. Computer Engineering.",
+          "description": "Recognised as a Star Performer at Excelerate. Also led a six-member international team during the Data Visualisation Associate internship.",
           "filters": [
-            "Academic"
-          ],
-          "icon": "cap",
-          "tag": "Scholarship",
-          "title": "B.E. Full Scholarship",
-          "tone": "violet",
-          "year": "2019–2024"
-        },
-        {
-          "description": "Recognised as a Star Performer at Excelerate.",
-          "filters": [
-            "Professional"
+            "Professional",
+            "Leadership",
+            "Teamwork"
           ],
           "icon": "star",
           "tag": "Professional",
           "title": "Star Performer, Excelerate",
-          "tone": "green",
+          "tone": "cyan",
           "year": "2025"
         }
       ],
@@ -332,26 +327,26 @@
         "brandMeta": "Computer Engineer • Researcher"
       },
       "home": {
-        "heroPill": "Research interests: Social Media and Digital Wellbeing"
+        "heroPill": "Research in social media and digital wellbeing"
       },
       "pages": {
         "projects": {
-          "description": "Selected projects and work examples described in my CV."
+          "description": "Selected projects and work examples from my CV and GitHub."
         },
         "journey": {
-          "eyebrow": "Experience",
+          "eyebrow": "Journey",
           "title": "Education, research, and professional experience",
-          "description": "A timeline of the education, research, presentations, and roles listed in my CV."
+          "description": "A timeline of the degrees, research, presentations, and professional roles in my CV."
         }
       },
       "footer": {
-        "title": "Sushma Acharya",
+        "title": "Sushma Portfolio",
         "copyright": "All rights reserved."
       },
       "journey": {
-        "eyebrow": "Experience",
+        "eyebrow": "Journey",
         "title": "Education, research, and professional experience",
-        "description": "A timeline of the education, research, presentations, and roles listed in my CV.",
+        "description": "A timeline of the degrees, research, presentations, and professional roles in my CV.",
         "milestones": [
           {
             "year": "2019–2024",
@@ -361,47 +356,22 @@
           {
             "year": "B.E.",
             "title": "Final-year project and award",
-            "detail": "Project: Understanding the Relationship Between Social Media Use, Social Anxiety, Loneliness and Happiness Among Undergraduate Students. Received the Best Major Project Award."
+            "detail": "Project: Understanding the Relationship Between Social Media Use, Social Anxiety, Loneliness and Happiness Among Undergraduate Students. Best Major Project Award."
           },
           {
-            "year": "Jul. 2024",
-            "title": "ICASECW-24 Conference Presenter",
-            "detail": "Presented preliminary findings about loneliness and social-media use at Pokhara University."
+            "year": "2024–2025",
+            "title": "Conference presentations and publication",
+            "detail": "Presented at ICASECW-24 and ISACC 2025. The ISACC research was published in IEEE conference proceedings, pages 845–851."
           },
           {
-            "year": "Feb. 27–28, 2025",
-            "title": "ISACC 2025 Conference Presenter",
-            "detail": "Presented first-author research at Assam University, Silchar, India. The research was subsequently published in IEEE conference proceedings."
-          },
-          {
-            "year": "Apr.–Dec. 2025",
-            "title": "Research Trainee",
-            "detail": "SouthAsia Institute for History and Philosophy. Conducted quantitative research on social-media use, social comparison, and loneliness among university students."
-          },
-          {
-            "year": "Sep.–Oct. 2025",
-            "title": "Data Visualisation Associate",
-            "detail": "Excelerate. Led a six-member international team and analysed and visualised 70,000+ records using PostgreSQL, Excel, and Looker Studio."
-          },
-          {
-            "year": "Oct. 2025–Mar. 2026",
-            "title": "AI/Data Engineer",
-            "detail": "Vividia Infosys. Built multi-tenant PostgreSQL ETL pipelines, FastAPI endpoints, and a baseline RAG document-search system."
+            "year": "2025–2026",
+            "title": "Research and professional roles",
+            "detail": "Research Trainee at SouthAsia Institute for History and Philosophy; Data Visualisation Associate at Excelerate; AI/Data Engineer at Vividia Infosys; and Junior AI Software Engineer and Project Manager at Advanced Autonomics LLC."
           },
           {
             "year": "2026–Present",
-            "title": "M.Sc. in Computer Science",
-            "detail": "Nepal College of Information Technology. First-semester GPA: 3.88/4.00. Full Scholarship."
-          },
-          {
-            "year": "2026",
-            "title": "Reviewer, Current Psychology",
-            "detail": "Reviewed an original research article on social media use, mental health, and sleep quality among higher vocational college students."
-          },
-          {
-            "year": "Apr.–Sep. 2026",
-            "title": "Advanced Autonomics LLC",
-            "detail": "Junior AI Software Engineer (Apr.–Jul. 2026) and Project Manager (Jul.–Sep. 2026), remote from Nepal."
+            "title": "M.Sc. and peer review",
+            "detail": "M.Sc. Computer Science at Nepal College of Information Technology, first-semester GPA 3.88/4.00, Full Scholarship. Reviewer for Current Psychology (Springer Nature) in 2026."
           }
         ]
       }
@@ -413,12 +383,20 @@
     "summary": "Computer Engineer and M.Sc. Computer Science student with research and professional experience across social-media research, AI/data engineering, backend development, project management, and data visualisation. Research interests include computational social science, social media and digital wellbeing, and NLP for human behaviour analysis.",
     "social_links": [
       {
+        "label": "GitHub",
+        "url": "https://github.com/Sushmaac777/"
+      },
+      {
         "label": "ORCID",
         "url": "https://orcid.org/0009-0008-2691-101X"
       },
       {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/sushmaacharyaa/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=qXZWyCEAAAAJ"
       },
       {
         "label": "Gmail",
@@ -508,6 +486,65 @@
         "Data visualisation"
       ],
       "links": []
+    },
+    {
+      "title": "Kidney Disease Analysis",
+      "slug": "kidney-disease-analysis",
+      "year": "GitHub",
+      "summary": "R-based analysis of kidney disease data.",
+      "description": "The repository includes a kidney disease dataset, an R analysis script, and a written analysis report.",
+      "status": "Data Analysis Project",
+      "stack": [
+        "R",
+        "Kidney disease data",
+        "Data analysis"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sushmaac777/Kidney_disease_analysis"
+        }
+      ]
+    },
+    {
+      "title": "Drug Prescription Classification with Decision Tree and Pruning",
+      "slug": "drug-prescription-classification-tree-pruning",
+      "year": "GitHub",
+      "summary": "Drug prescription classification using a decision tree with pruning.",
+      "description": "A classification project using a decision tree and pruning for drug prescription data.",
+      "status": "Classification Project",
+      "stack": [
+        "Drug prescription",
+        "Classification",
+        "Decision tree",
+        "Pruning"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sushmaac777/Drug-Prescription-Classification-tree-along-with-pruning"
+        }
+      ]
+    },
+    {
+      "title": "News and Cartoon Scraping from Ekantipur",
+      "slug": "news-and-cartoon-scraping-ekantipur",
+      "year": "GitHub",
+      "summary": "A web scraping project focused on news and cartoons from Ekantipur.",
+      "description": "Scrapes news and cartoon content from Ekantipur.",
+      "status": "Web Scraping Project",
+      "stack": [
+        "Web scraping",
+        "News",
+        "Cartoons",
+        "Ekantipur"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sushmaac777/News-and-Cartoon-scraping-from-Ekantipur"
+        }
+      ]
     }
   ],
   "publications": [
