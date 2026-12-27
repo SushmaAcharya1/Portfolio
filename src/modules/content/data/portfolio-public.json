@@ -1,113 +1,12 @@
 {
   "content": {
     "aboutPage": {
-      "introTitle": "Computer engineering, AI and data work, and research on social media and wellbeing.",
-      "introDescription": "I earned a B.E. in Computer Engineering from Pokhara University, Everest Engineering College (2019–2024; final grade 3.64/4.00), and am pursuing an M.Sc. in Computer Science at Nepal College of Information Technology (2026–Present; first-semester GPA 3.88/4.00). My experience includes quantitative research, conference presentations, peer review, AI/data engineering, AI software engineering, project management, and data visualisation.",
       "currentDirectionLabel": "Research interests",
       "currentDirectionText": "Computational Social Science, Social Media and Digital Wellbeing, NLP for Human Behaviour Analysis.",
-      "introHighlights": [
-        {
-          "label": "M.Sc.",
-          "value": "3.88/4.00",
-          "detail": "First-semester GPA, Computer Science, Nepal College of Information Technology (2026–Present)."
-        },
-        {
-          "label": "B.E.",
-          "value": "3.64/4.00",
-          "detail": "Final grade, Computer Engineering, Pokhara University, Everest Engineering College (2019–2024)."
-        },
-        {
-          "label": "Publication",
-          "value": "ISACC 2025",
-          "detail": "First-author paper in IEEE conference proceedings, pages 845–851."
-        },
-        {
-          "label": "Peer review",
-          "value": "2026",
-          "detail": "Reviewer for Current Psychology (Springer Nature)."
-        }
-      ],
-      "skillsEyebrow": "Skills",
-      "skillsTitle": "Programming, AI and NLP, research, statistics, and data skills.",
-      "skillsDescription": "Skills and methods from my CV, grouped across software, research, and data work.",
-      "skillGroups": [
-        {
-          "title": "Programming, AI and NLP",
-          "description": "Languages, tools, and AI methods listed in my CV.",
-          "tone": "blue",
-          "items": [
-            "Python",
-            "R",
-            "SQL",
-            "Git",
-            "GitHub",
-            "Machine learning",
-            "NLP",
-            "Text classification",
-            "Feature engineering",
-            "Embeddings",
-            "Topic modelling",
-            "LLMs",
-            "RAG",
-            "REST APIs"
-          ]
-        },
-        {
-          "title": "Research, statistics and data",
-          "description": "Research methods, data systems, and responsible research skills listed in my CV.",
-          "tone": "violet",
-          "items": [
-            "Quantitative research",
-            "Literature review",
-            "Survey design",
-            "Exploratory data analysis",
-            "Hypothesis testing",
-            "Correlation analysis",
-            "Hierarchical clustering",
-            "Bayesian networks",
-            "Latent class analysis",
-            "PostgreSQL",
-            "ETL pipelines",
-            "Data visualisation",
-            "Hybrid search",
-            "Data anonymisation",
-            "Research ethics",
-            "Annotation quality assessment"
-          ]
-        }
-      ],
-      "heroEyebrow": "About me",
       "heroParagraphs": [
         "I began my academic journey with a Nepali-medium education and gradually found my way into computer engineering, research, and applied technology. Each transition challenged me to learn beyond what was familiar, strengthening my adaptability, independence, and curiosity. Over time, my interests expanded beyond building technical systems toward understanding the people, behaviours, and experiences that technology shapes.",
         "Today, I bring together my experience in academic research, data analytics, backend development, and applied AI as I shape my path toward Natural Language Processing and Computational Social Science. I am particularly interested in how people express themselves, interact, and experience wellbeing in digital spaces. I hope to connect computational methods with meaningful human questions, using data not merely to identify patterns, but to better understand the experiences behind them."
       ],
-      "heroPathway": [
-        {
-          "title": "Education",
-          "subtitle": "B.E. Computer Engineering and M.Sc. Computer Science",
-          "icon": "book",
-          "tone": "blue"
-        },
-        {
-          "title": "Research",
-          "subtitle": "Social-media use, social comparison, and loneliness",
-          "icon": "search",
-          "tone": "violet"
-        },
-        {
-          "title": "AI and data",
-          "subtitle": "FastAPI, PostgreSQL ETL pipelines, and RAG search",
-          "icon": "code",
-          "tone": "green"
-        },
-        {
-          "title": "Research interests",
-          "subtitle": "Computational social science, digital wellbeing, and NLP",
-          "icon": "search",
-          "tone": "amber"
-        }
-      ],
-      "educationEyebrow": "Education",
       "educationTitle": "Education and Research",
       "educationDescription": "Academic milestones, research, conference presentations, and peer review.",
       "researchInterests": [
@@ -177,57 +76,9 @@
           "icon": "star",
           "tone": "blue"
         }
-      ],
-      "lessonTitle": "Selected experience",
-      "lessonItems": [
-        {
-          "eyebrow": "Research",
-          "title": "Quantitative research",
-          "description": "Studied social-media use, social comparison, and loneliness among university students, contributing to research design and statistical analysis.",
-          "tone": "blue"
-        },
-        {
-          "eyebrow": "AI/Data Engineering",
-          "title": "ETL and RAG search",
-          "description": "Built multi-tenant PostgreSQL ETL pipelines, FastAPI endpoints, and a hybrid keyword and semantic RAG search system at Vividia Infosys.",
-          "tone": "green"
-        },
-        {
-          "eyebrow": "AI Software Engineering",
-          "title": "Backend APIs and analytics",
-          "description": "Developed FastAPI services and analytics pipelines with middleware-based event collection and processing at Advanced Autonomics LLC.",
-          "tone": "violet"
-        },
-        {
-          "eyebrow": "Data Visualisation",
-          "title": "70,000+ records",
-          "description": "Analysed and visualised records using PostgreSQL, Excel, and Looker Studio at Excelerate.",
-          "tone": "amber"
-        }
-      ],
-      "nextTitle": "Research interests",
-      "nextSteps": [
-        {
-          "title": "Computational Social Science",
-          "description": "Using computational methods to study social questions.",
-          "tone": "blue"
-        },
-        {
-          "title": "Social Media and Digital Wellbeing",
-          "description": "Social media and digital wellbeing.",
-          "tone": "green"
-        },
-        {
-          "title": "NLP for Human Behaviour Analysis",
-          "description": "Applying NLP to the analysis of human behaviour.",
-          "tone": "violet"
-        }
-      ],
-      "quoteLead": "Computational Social Science, Social Media and Digital Wellbeing, NLP for Human Behaviour Analysis.",
-      "quoteAccent": ""
+      ]
     },
     "achievements": {
-      "eyebrow": "Achievements",
       "title": "Achievements and professional milestones",
       "description": "Awards, scholarships, research publication, conference presentations, and peer review from my CV.",
       "filters": [
@@ -331,8 +182,7 @@
           "tone": "cyan",
           "year": "2025"
         }
-      ],
-      "quote": "Research interests: Computational Social Science, Social Media and Digital Wellbeing, NLP for Human Behaviour Analysis."
+      ]
     },
     "siteCopy": {
       "navigation": {
@@ -387,7 +237,6 @@
   "profile": {
     "name": "Sushma Acharya",
     "location": "Kathmandu, Nepal",
-    "summary": "Computer Engineer and M.Sc. Computer Science student with research and professional experience across social-media research, AI/data engineering, backend development, project management, and data visualisation. Research interests include computational social science, social media and digital wellbeing, and NLP for human behaviour analysis.",
     "social_links": [
       {
         "label": "LinkedIn",

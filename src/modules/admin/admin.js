@@ -9,8 +9,8 @@
     username: "", fieldId: 0, invalidFields: new Set(),
   };
   const descriptions = {
-    content: "Edit the shared page copy, About sections, and achievement details as JSON.",
-    profile: "Your introduction, location, and social links.",
+    content: "Edit the copy and details shown on your public pages.",
+    profile: "Edit your name, location, and social links shown on the site.",
     projects: "Edit the projects shown on the public website.",
     blogs: "Edit post details and article text that appear on the website.",
     publications: "Manage research, publications, and conference presentations.",

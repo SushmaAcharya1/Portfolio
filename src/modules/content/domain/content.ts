@@ -16,25 +16,6 @@ export type AboutPageContent = {
     highlights: string[];
     tone: string;
   }>;
-  skillGroups: Array<{
-    title: string;
-    description: string;
-    tone: string;
-    items: string[];
-  }>;
-  lessonTitle: string;
-  lessonItems: Array<{
-    eyebrow: string;
-    title: string;
-    description: string;
-    tone: string;
-  }>;
-  nextTitle: string;
-  nextSteps: Array<{
-    title: string;
-    description: string;
-    tone: string;
-  }>;
 };
 
 export type AchievementsContent = {
@@ -50,7 +31,6 @@ export type AchievementsContent = {
     year: string;
     title: string;
   }>;
-  quote: string;
 };
 
 export type SiteCopy = {

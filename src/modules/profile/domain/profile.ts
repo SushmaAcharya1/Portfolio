@@ -6,7 +6,6 @@ export type SocialLink = {
 export type Profile = {
   name: string;
   location: string;
-  summary: string;
   social_links: SocialLink[];
 };
 
